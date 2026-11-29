@@ -1,0 +1,49 @@
+test_both_objectives_and_tie (__main__.SelectorChecks) ... ok
+test_each_seed_flow_constraint_and_empty_trips (__main__.SelectorChecks) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK
+[Reference] MaxPressure on validation seeds
+[Training] baseline_seed_59; progress in /root/autodl-tmp/Unicorn-main/tests/method_comparison/checks/runtime_v2gh8i3k/continuous/cases/baseline_seed_59/train.log
+[Evaluation] baseline_seed_59 final
+[Evaluation] baseline_seed_59 best_att
+[Evaluation] baseline_seed_59: no eligible best_queue
+[Training] disppo_seed_59; progress in /root/autodl-tmp/Unicorn-main/tests/method_comparison/checks/runtime_v2gh8i3k/continuous/cases/disppo_seed_59/train.log
+[Evaluation] disppo_seed_59 final
+[Evaluation] disppo_seed_59 best_att
+[Evaluation] disppo_seed_59: no eligible best_queue
+[Training] joint_seed_59; progress in /root/autodl-tmp/Unicorn-main/tests/method_comparison/checks/runtime_v2gh8i3k/continuous/cases/joint_seed_59/train.log
+[Evaluation] joint_seed_59 final
+[Evaluation] joint_seed_59 best_att
+[Evaluation] joint_seed_59: no eligible best_queue
+[Training] kl2clip_seed_59; progress in /root/autodl-tmp/Unicorn-main/tests/method_comparison/checks/runtime_v2gh8i3k/continuous/cases/kl2clip_seed_59/train.log
+[Evaluation] kl2clip_seed_59 final
+[Evaluation] kl2clip_seed_59 best_att
+[Evaluation] kl2clip_seed_59: no eligible best_queue
+[Training] aes_seed_59; progress in /root/autodl-tmp/Unicorn-main/tests/method_comparison/checks/runtime_v2gh8i3k/continuous/cases/aes_seed_59/train.log
+[Evaluation] aes_seed_59 final
+[Evaluation] aes_seed_59 best_att
+[Evaluation] aes_seed_59: no eligible best_queue
+Report: /root/autodl-tmp/Unicorn-main/tests/method_comparison/checks/runtime_v2gh8i3k/continuous/reports/stage_2/report.md
+{
+  "selector_boundary_tests": 2,
+  "five_methods_real_six_worker_two_updates": true,
+  "paired_initialization_and_first_rollout": {
+    "59": {
+      "common_initial_weights": true,
+      "first_rollout_common_buffers": true
+    }
+  },
+  "available_endpoints_and_no_eligible_queue_paths_verified": true,
+  "method_switches_clocks_and_no_ild_verified": true,
+  "resume_model_adam_rng_ema_and_both_selectors_exact": true,
+  "completed_resume_repairs_missing_final_export": true,
+  "fixed_budget_intermediate_stage_resume_matches_continuous": true,
+  "earlier_stage_weights_and_evaluation_preserved": true,
+  "frozen_configuration_tamper_rejected": true,
+  "production_inputs_unchanged": true,
+  "performance_evidence": false,
+  "wall_seconds": 339.38331731408834
+}

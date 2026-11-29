@@ -1,0 +1,143 @@
+{
+  "status": "no_supported_candidate",
+  "recommended_method": null,
+  "best_observed_disppo": "disppo",
+  "ranked_disppo": [
+    {
+      "method": "disppo",
+      "metrics": {
+        "ATT": 272.66129032258067,
+        "AWT": 144.9516129032258,
+        "Queue Length": 0.8342222222222222,
+        "Trip Completion Rate": 0.10333333333333333,
+        "Speed": 3.2575312441858006,
+        "Trip Delay": 187.26645161290324,
+        "completed_vehicles": 62,
+        "running_at_end": 406,
+        "pending_at_end": 21,
+        "worst20_ATT": 272.66129032258067,
+        "traffic_seed_count": 1,
+        "policy_repetitions": 1
+      },
+      "gates": {
+        "ATT_at_least_1_percent_better_than_baseline": false,
+        "mean_completion_not_lower_than_baseline": true,
+        "each_seed_completion_within_2_percent": true,
+        "queue_within_1_percent": true,
+        "worst20_ATT_within_2_percent": true
+      },
+      "eligible": false
+    },
+    {
+      "method": "disppo_candidate",
+      "metrics": {
+        "ATT": 272.66129032258067,
+        "AWT": 144.9516129032258,
+        "Queue Length": 0.8342222222222222,
+        "Trip Completion Rate": 0.10333333333333333,
+        "Speed": 3.2575312441858006,
+        "Trip Delay": 187.26645161290324,
+        "completed_vehicles": 62,
+        "running_at_end": 406,
+        "pending_at_end": 21,
+        "worst20_ATT": 272.66129032258067,
+        "traffic_seed_count": 1,
+        "policy_repetitions": 1
+      },
+      "gates": {
+        "ATT_at_least_1_percent_better_than_baseline": false,
+        "mean_completion_not_lower_than_baseline": true,
+        "each_seed_completion_within_2_percent": true,
+        "queue_within_1_percent": true,
+        "worst20_ATT_within_2_percent": true,
+        "ATT_at_least_1_percent_better_than_current_DisPPO": false,
+        "completion_within_half_percent_of_current_DisPPO": true
+      },
+      "eligible": false
+    }
+  ],
+  "all_methods": {
+    "baseline": {
+      "ATT": 272.66129032258067,
+      "AWT": 144.9516129032258,
+      "Queue Length": 0.8342222222222222,
+      "Trip Completion Rate": 0.10333333333333333,
+      "Speed": 3.2575312441858006,
+      "Trip Delay": 187.26645161290324,
+      "completed_vehicles": 62,
+      "running_at_end": 406,
+      "pending_at_end": 21,
+      "worst20_ATT": 272.66129032258067,
+      "traffic_seed_count": 1,
+      "policy_repetitions": 1
+    },
+    "scalar_td_lambda": {
+      "ATT": 272.66129032258067,
+      "AWT": 144.9516129032258,
+      "Queue Length": 0.8342222222222222,
+      "Trip Completion Rate": 0.10333333333333333,
+      "Speed": 3.2575312441858006,
+      "Trip Delay": 187.26645161290324,
+      "completed_vehicles": 62,
+      "running_at_end": 406,
+      "pending_at_end": 21,
+      "worst20_ATT": 272.66129032258067,
+      "traffic_seed_count": 1,
+      "policy_repetitions": 1
+    },
+    "disppo": {
+      "ATT": 272.66129032258067,
+      "AWT": 144.9516129032258,
+      "Queue Length": 0.8342222222222222,
+      "Trip Completion Rate": 0.10333333333333333,
+      "Speed": 3.2575312441858006,
+      "Trip Delay": 187.26645161290324,
+      "completed_vehicles": 62,
+      "running_at_end": 406,
+      "pending_at_end": 21,
+      "worst20_ATT": 272.66129032258067,
+      "traffic_seed_count": 1,
+      "policy_repetitions": 1
+    },
+    "disppo_candidate": {
+      "ATT": 272.66129032258067,
+      "AWT": 144.9516129032258,
+      "Queue Length": 0.8342222222222222,
+      "Trip Completion Rate": 0.10333333333333333,
+      "Speed": 3.2575312441858006,
+      "Trip Delay": 187.26645161290324,
+      "completed_vehicles": 62,
+      "running_at_end": 406,
+      "pending_at_end": 21,
+      "worst20_ATT": 272.66129032258067,
+      "traffic_seed_count": 1,
+      "policy_repetitions": 1
+    }
+  },
+  "primary_endpoint": "best_att",
+  "training_seeds": [
+    0
+  ],
+  "limitations": "One training seed and short 400-update budget. This is screening, not proof of improvement at 2500 updates.",
+  "proposal": {
+    "method": "disppo_candidate",
+    "adaptation": "value_loss_scale",
+    "value_multiplier": 3.087548314446726,
+    "huber_kappa": 1.0,
+    "evidence": {
+      "median_quantile_to_hypothetical_mse_gradient_ratio": 0.10489927232265472,
+      "median_residual_above_kappa_fraction": 0.015246206894516945,
+      "interpretation": "Single-worker, trained-policy probes; heuristic calibration, not proof of cause."
+    },
+    "reason": "Investigate weak quantile value gradient with one bounded coefficient change."
+  },
+  "protocol_sha256": "c01d8666c21163958391548984e3cc86910f13812f59ce67be1af5dcff3c1d36",
+  "ranking_rules": {
+    "mean_ATT_improvement": 0.01,
+    "mean_completion_tolerance": 0.0,
+    "per_seed_completion_tolerance": 0.02,
+    "queue_tolerance": 0.01,
+    "worst20_ATT_tolerance": 0.02,
+    "candidate_vs_current_DisPPO_ATT_improvement": 0.01
+  }
+}

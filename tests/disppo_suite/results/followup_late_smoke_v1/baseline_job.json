@@ -1,0 +1,29 @@
+{
+  "output": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/followup_late_smoke_v1",
+  "reference": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_diagnostics_v1",
+  "method": "baseline",
+  "identity": "850a23e1f7ae673395641295e2ccee85c9ddffd5cccd6a4c3eb829ea981ecf57",
+  "cases": [
+    {
+      "traffic_seed": 1400,
+      "anchor_seconds": 2400,
+      "replicate": 0,
+      "future_latent_seed": 61001,
+      "future_action_seed": 71003
+    },
+    {
+      "traffic_seed": 1400,
+      "anchor_seconds": 2400,
+      "replicate": 1,
+      "future_latent_seed": 61102,
+      "future_action_seed": 71106
+    }
+  ],
+  "critic_seed": 190001,
+  "horizons": [
+    40,
+    80
+  ],
+  "critic_draws": 4,
+  "prefix_policy_seed": 21
+}

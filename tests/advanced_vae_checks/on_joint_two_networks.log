@@ -1,0 +1,59 @@
+Training output: /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220
+PPO clipping: fixed_clipping
+Joint training: {'mode': 'joint', 'networks': [{'name': 'grid_network_4_4', 'workers': 1}, {'name': 'arterial_network_4_4', 'workers': 1}], 'worker_networks': ['grid_network_4_4', 'arterial_network_4_4'], 'layout': {'movement_dim': 36, 'max_phases': 8, 'total_agents': 32, 'native': {'grid_network_4_4': {'movement_dim': 36, 'max_phases': 8, 'junctions': 16}, 'arterial_network_4_4': {'movement_dim': 12, 'max_phases': 5, 'junctions': 16}}}}
+PPO variant: unicorn
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Advanced VAE: {'actor_kl_beta': 0.05337935120662157, 'covariance_coefficient': 0.01, 'critic_kl_beta': 0.05419863990588785, 'ema_decay': 0.99, 'free_nats': 0.1, 'initialization_seed': 9017, 'latent_dim': 32, 'log_interval': 50, 'loss_coefficient': 0.001, 'td_discount': 0.9, 'variance_coefficient': 1.0}
+[Validation] Calibrating MaxPressure completion reference on training-network validation seeds
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid4x4 sumocfg file: /grid_network_4_4_0.sumocfg.
+[Metrics] seed=21001 ATT=162.649s AWT=36.742s AQL=0.470veh/intersection completed=97
+[Paper metrics] seed=21001 Queue Length=0.040, Speed=8.553, Intersection Delay=2.010, Trip Completion Rate=0.162, Trip Time=162.649, Trip Delay=61.344
+0 || Episode Length: 40 || Episode Reward: -0.2598958333333333 || Action Change: 0.6296875
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/validation/reference/grid_network_4_4/data/metrics.json
+Generate Arterial4x4 sumocfg file: /arterial_network_4_4_0.sumocfg.
+[Metrics] seed=21001 ATT=168.018s AWT=40.647s AQL=1.769veh/intersection completed=170
+[Paper metrics] seed=21001 Queue Length=0.221, Speed=5.930, Intersection Delay=2.201, Trip Completion Rate=0.283, Trip Time=168.018, Trip Delay=83.726
+0 || Episode Length: 40 || Episode Reward: -1.1531250000000002 || Action Change: 0.3703125
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/validation/reference/arterial_network_4_4/data/metrics.json
+[Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-25 19:33:05,872	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=390840)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=390840)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=390840)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=390840)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=390839)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=390839)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=390839)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=390839)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=390840)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=390839)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=390840)[0m Generate Arterial4x4 sumocfg file: /arterial_network_4_4_1.sumocfg.
+[2m[36m(Runner pid=390839)[0m Generate Grid4x4 sumocfg file: /grid_network_4_4_0.sumocfg.
+[2m[36m(Runner pid=390840)[0m 1 | Reward: -3.325, Length: 40, Run Time: 1.14 s
+[2m[36m(Runner pid=390839)[0m 1 | Reward: -0.7130208333333332, Length: 40, Run Time: 1.63 s
+[Training] completed update 1/1
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid4x4 sumocfg file: /grid_network_4_4_0.sumocfg.
+[Metrics] seed=21001 ATT=211.742s AWT=86.247s AQL=1.161veh/intersection completed=89
+[Paper metrics] seed=21001 Queue Length=0.095, Speed=6.355, Intersection Delay=15.242, Trip Completion Rate=0.148, Trip Time=211.742, Trip Delay=111.388
+0 || Episode Length: 40 || Episode Reward: -0.6526041666666667 || Action Change: 0.8453125
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/validation/update_00000001/grid_network_4_4/data/metrics.json
+Generate Arterial4x4 sumocfg file: /arterial_network_4_4_0.sumocfg.
+[Metrics] seed=21001 ATT=391.933s AWT=266.567s AQL=5.111veh/intersection completed=30
+[Paper metrics] seed=21001 Queue Length=0.768, Speed=2.125, Intersection Delay=35.417, Trip Completion Rate=0.050, Trip Time=391.933, Trip Delay=308.322
+0 || Episode Length: 40 || Episode Reward: -3.086458333333333 || Action Change: 0.771875
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/validation/update_00000001/arterial_network_4_4/data/metrics.json
+[Validation] update=1 eligible=True Queue Length=0.43164496527777774 best_update=1 reason=None
+[Checkpoint] committed update=1 -> /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/models/checkpoints/checkpoint_00000001.pkl
+[Training] finished (max_episodes); best update=1; see /tmp/unicorn-advanced-real-s_dvzt52/joint/train_outputs/Unicorn/Unicorn_20261125_193255_911220/validation/selection.json

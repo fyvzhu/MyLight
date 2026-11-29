@@ -1,0 +1,21 @@
+{
+  "version": "disppo_four_candidates_2500_v1",
+  "method": "disppo",
+  "eta": 0.0,
+  "value_multiplier": 1.0,
+  "cost_horizons": [
+    40,
+    80
+  ],
+  "congestion_percentile": 0.8,
+  "congestion_weight": 3.0,
+  "mean_gradient_ratio": 0.1,
+  "scale_decay": 0.99,
+  "scale_floor": 0.25,
+  "scale_ceiling": 20.0,
+  "cost_budget_per_junction": 46.37096296296297,
+  "cost_gae_lambda": 0.95,
+  "cost_value_coefficient": 0.5,
+  "dual_learning_rate": 0.05,
+  "dual_max": 10.0
+}

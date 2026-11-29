@@ -1,0 +1,8 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Worker 0 || Reset Environment
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-ild-check-bbvmcphh/source/train_outputs/Unicorn/Unicorn_20261126_131530_319480/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+ Retrying in 1 seconds
+1 | Reward: -125.42952380952384, Length: 240, Run Time: 17.56 s

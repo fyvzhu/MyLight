@@ -1,0 +1,94 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Probe disppo_candidate] 1/15 traffic=44001 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44001 ATT=479.728s AWT=264.209s AQL=13.606veh/intersection completed=3639
+[Paper metrics] seed=44001 Queue Length=1.787, Speed=4.359, Intersection Delay=23.975, Trip Completion Rate=1.011, Trip Time=479.728, Trip Delay=375.941
+0 || Episode Length: 240 || Episode Reward: -53.623809523809506 || Action Change: 0.6646666666666672
+[Probe result] ATT=479.728, completed=3639, running=87, pending=0
+[Probe disppo_candidate] 2/15 traffic=44001 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44001 ATT=418.342s AWT=212.616s AQL=11.194veh/intersection completed=3642
+[Paper metrics] seed=44001 Queue Length=1.437, Speed=4.919, Intersection Delay=27.680, Trip Completion Rate=1.012, Trip Time=418.342, Trip Delay=316.769
+0 || Episode Length: 240 || Episode Reward: -46.309523809523796 || Action Change: 0.6370000000000003
+[Probe result] ATT=418.342, completed=3642, running=50, pending=34
+[Probe disppo_candidate] 3/15 traffic=44001 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44001 ATT=424.223s AWT=211.507s AQL=11.583veh/intersection completed=3690
+[Paper metrics] seed=44001 Queue Length=1.453, Speed=4.321, Intersection Delay=19.211, Trip Completion Rate=1.025, Trip Time=424.223, Trip Delay=321.770
+0 || Episode Length: 240 || Episode Reward: -47.46952380952379 || Action Change: 0.6401666666666663
+[Probe result] ATT=424.223, completed=3690, running=36, pending=0
+[Probe disppo_candidate] 4/15 traffic=44002 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44002 ATT=477.746s AWT=262.075s AQL=13.213veh/intersection completed=3463
+[Paper metrics] seed=44002 Queue Length=1.735, Speed=3.904, Intersection Delay=29.243, Trip Completion Rate=0.962, Trip Time=477.746, Trip Delay=372.620
+0 || Episode Length: 240 || Episode Reward: -50.58571428571426 || Action Change: 0.6470000000000008
+[Probe result] ATT=477.746, completed=3463, running=199, pending=64
+[Probe disppo_candidate] 5/15 traffic=44002 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44002 ATT=380.882s AWT=182.005s AQL=9.912veh/intersection completed=3698
+[Paper metrics] seed=44002 Queue Length=1.249, Speed=4.955, Intersection Delay=20.911, Trip Completion Rate=1.027, Trip Time=380.882, Trip Delay=281.289
+0 || Episode Length: 240 || Episode Reward: -41.54666666666666 || Action Change: 0.6053333333333332
+[Probe result] ATT=380.882, completed=3698, running=28, pending=0
+[Probe disppo_candidate] 6/15 traffic=44002 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44002 ATT=525.188s AWT=294.198s AQL=15.622veh/intersection completed=3393
+[Paper metrics] seed=44002 Queue Length=2.043, Speed=3.597, Intersection Delay=39.858, Trip Completion Rate=0.943, Trip Time=525.188, Trip Delay=418.517
+0 || Episode Length: 240 || Episode Reward: -58.92476190476193 || Action Change: 0.6653333333333339
+[Probe result] ATT=525.188, completed=3393, running=173, pending=160
+[Probe disppo_candidate] 7/15 traffic=44003 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44003 ATT=406.494s AWT=201.794s AQL=10.970veh/intersection completed=3677
+[Paper metrics] seed=44003 Queue Length=1.379, Speed=4.527, Intersection Delay=20.566, Trip Completion Rate=1.021, Trip Time=406.494, Trip Delay=307.811
+0 || Episode Length: 240 || Episode Reward: -43.28095238095238 || Action Change: 0.6471666666666671
+[Probe result] ATT=406.494, completed=3677, running=49, pending=0
+[Probe disppo_candidate] 8/15 traffic=44003 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44003 ATT=425.647s AWT=218.983s AQL=11.323veh/intersection completed=3578
+[Paper metrics] seed=44003 Queue Length=1.462, Speed=4.290, Intersection Delay=22.468, Trip Completion Rate=0.994, Trip Time=425.647, Trip Delay=323.987
+0 || Episode Length: 240 || Episode Reward: -44.0295238095238 || Action Change: 0.6295000000000002
+[Probe result] ATT=425.647, completed=3578, running=58, pending=90
+[Probe disppo_candidate] 9/15 traffic=44003 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44003 ATT=394.069s AWT=194.146s AQL=10.484veh/intersection completed=3712
+[Paper metrics] seed=44003 Queue Length=1.339, Speed=4.625, Intersection Delay=21.483, Trip Completion Rate=1.031, Trip Time=394.069, Trip Delay=293.836
+0 || Episode Length: 240 || Episode Reward: -43.03809523809525 || Action Change: 0.6338333333333341
+[Probe result] ATT=394.069, completed=3712, running=14, pending=0
+[Probe disppo_candidate] 10/15 traffic=44004 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44004 ATT=480.738s AWT=254.768s AQL=13.234veh/intersection completed=3502
+[Paper metrics] seed=44004 Queue Length=1.681, Speed=3.966, Intersection Delay=20.098, Trip Completion Rate=0.973, Trip Time=480.738, Trip Delay=375.311
+0 || Episode Length: 240 || Episode Reward: -53.24666666666666 || Action Change: 0.6595000000000002
+[Probe result] ATT=480.738, completed=3502, running=196, pending=28
+[Probe disppo_candidate] 11/15 traffic=44004 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44004 ATT=458.593s AWT=238.061s AQL=12.509veh/intersection completed=3585
+[Paper metrics] seed=44004 Queue Length=1.588, Speed=4.244, Intersection Delay=18.648, Trip Completion Rate=0.996, Trip Time=458.593, Trip Delay=353.798
+0 || Episode Length: 240 || Episode Reward: -50.75809523809526 || Action Change: 0.6601666666666668
+[Probe result] ATT=458.593, completed=3585, running=107, pending=34
+[Probe disppo_candidate] 12/15 traffic=44004 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44004 ATT=397.698s AWT=187.054s AQL=10.646veh/intersection completed=3725
+[Paper metrics] seed=44004 Queue Length=1.294, Speed=4.729, Intersection Delay=13.497, Trip Completion Rate=1.035, Trip Time=397.698, Trip Delay=296.984
+0 || Episode Length: 240 || Episode Reward: -44.382857142857134 || Action Change: 0.6336666666666669
+[Probe result] ATT=397.698, completed=3725, running=1, pending=0
+[Probe disppo_candidate] 13/15 traffic=44005 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44005 ATT=457.611s AWT=237.873s AQL=13.050veh/intersection completed=3702
+[Paper metrics] seed=44005 Queue Length=1.638, Speed=4.377, Intersection Delay=21.169, Trip Completion Rate=1.028, Trip Time=457.611, Trip Delay=354.631
+0 || Episode Length: 240 || Episode Reward: -52.121904761904716 || Action Change: 0.675166666666667
+[Probe result] ATT=457.611, completed=3702, running=24, pending=0
+[Probe disppo_candidate] 14/15 traffic=44005 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44005 ATT=379.912s AWT=186.173s AQL=9.983veh/intersection completed=3726
+[Paper metrics] seed=44005 Queue Length=1.285, Speed=5.003, Intersection Delay=17.288, Trip Completion Rate=1.035, Trip Time=379.912, Trip Delay=281.097
+0 || Episode Length: 240 || Episode Reward: -42.32857142857139 || Action Change: 0.643333333333334
+[Probe result] ATT=379.912, completed=3726, running=0, pending=0
+[Probe disppo_candidate] 15/15 traffic=44005 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/screening/disppo_candidate/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=44005 ATT=386.285s AWT=185.912s AQL=10.258veh/intersection completed=3726
+[Paper metrics] seed=44005 Queue Length=1.285, Speed=4.804, Intersection Delay=18.179, Trip Completion Rate=1.035, Trip Time=386.285, Trip Delay=287.174
+0 || Episode Length: 240 || Episode Reward: -43.402857142857094 || Action Change: 0.624166666666667
+[Probe result] ATT=386.285, completed=3726, running=0, pending=0

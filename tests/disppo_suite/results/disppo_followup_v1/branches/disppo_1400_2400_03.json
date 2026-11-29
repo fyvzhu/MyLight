@@ -1,0 +1,70 @@
+{
+  "prefix_matches_original_actions_rewards_and_physical_states": true,
+  "prefix_fingerprint": "3041d0fdb1c96844df48d8546bd2a516729f26174c690436a76bd1f33f8e2f61",
+  "actor_embedding_sha256": "1b8bd67ff8d127268204915abfdaca1bf1eab11e02d01e21245c3e006cf69f41",
+  "reference": {
+    "40": {
+      "mean_network_reward_return": -8.278578742168666,
+      "future_mean_outstanding_vehicles": 1216.685,
+      "discounted_omitted_tail_mass": 0.12851215656510312
+    },
+    "80": {
+      "mean_network_reward_return": -9.102064022067863,
+      "future_mean_outstanding_vehicles": 1000.2408333333333,
+      "discounted_omitted_tail_mass": 0.01651537438501358
+    }
+  },
+  "prediction_mean_network_return": -5.133505344390869,
+  "critic_latent_std_network_mean": 0.0023444208782166243,
+  "prefix_policy_seed": 21,
+  "actual_simulation_end": 3615,
+  "tls_order": [
+    "nt1",
+    "nt2",
+    "nt3",
+    "nt4",
+    "nt5",
+    "nt6",
+    "nt7",
+    "nt8",
+    "nt9",
+    "nt10",
+    "nt11",
+    "nt12",
+    "nt13",
+    "nt14",
+    "nt15",
+    "nt16",
+    "nt17",
+    "nt18",
+    "nt19",
+    "nt20",
+    "nt21",
+    "nt22",
+    "nt23",
+    "nt24",
+    "nt25"
+  ],
+  "limits": [
+    "Traffic generation and simulator seed remain fixed; variation isolates future policy randomness, not all environment uncertainty.",
+    "Current neighbor actions are sampled per branch; Critic predictions condition on that branch's executed neighbors.",
+    "Across models, prefixes lead to different states; this is not a same-state cross-model Critic contest.",
+    "Finite returns are samples, not exact continuing-value targets."
+  ],
+  "status": "passed",
+  "identity": "f250b8b9634f959548b817762768bb91536ea7e70ee953c5f1f66082960b3e24",
+  "case": {
+    "traffic_seed": 1400,
+    "anchor_seconds": 2400,
+    "replicate": 3,
+    "future_latent_seed": 61304,
+    "future_action_seed": 71312
+  },
+  "method": "disppo",
+  "arrays_sha256": "b4a0e117ee39b507288be9739e7a64debdde2e8b461d18241ab3b707a18beaab",
+  "optimizer_updates": 0,
+  "weights_unchanged": true,
+  "ray_started": false,
+  "cuda_initialized": false,
+  "wall_seconds": 29.805840842425823
+}

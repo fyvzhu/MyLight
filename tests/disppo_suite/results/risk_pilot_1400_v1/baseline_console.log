@@ -1,0 +1,92 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Trial] 1/4 baseline_1400_21_21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_pilot_1400_v1/workspace/baseline/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] baseline_1400_21_21 simulation=300/4800s decisions=20
+[Progress] baseline_1400_21_21 simulation=600/4800s decisions=40
+[Progress] baseline_1400_21_21 simulation=900/4800s decisions=60
+[Progress] baseline_1400_21_21 simulation=1200/4800s decisions=80
+[Progress] baseline_1400_21_21 simulation=1500/4800s decisions=100
+[Progress] baseline_1400_21_21 simulation=1800/4800s decisions=120
+[Progress] baseline_1400_21_21 simulation=2100/4800s decisions=140
+[Progress] baseline_1400_21_21 simulation=2400/4800s decisions=160
+[Progress] baseline_1400_21_21 simulation=2700/4800s decisions=180
+[Progress] baseline_1400_21_21 simulation=3000/4800s decisions=200
+[Progress] baseline_1400_21_21 simulation=3300/4800s decisions=220
+[Progress] baseline_1400_21_21 simulation=3600/4800s decisions=240
+[Progress] baseline_1400_21_21 simulation=3900/4800s decisions=260
+[Progress] baseline_1400_21_21 simulation=4200/4800s decisions=280
+[Progress] baseline_1400_21_21 simulation=4500/4800s decisions=300
+[Progress] baseline_1400_21_21 simulation=4800/4800s decisions=320
+[Metrics] seed=1400 ATT=380.385s AWT=191.970s AQL=7.445veh/intersection completed=3726
+[Paper metrics] seed=1400 Queue Length=0.994, Speed=4.170, Intersection Delay=17.044, Trip Completion Rate=0.776, Trip Time=380.385, Trip Delay=280.547
+0 || Episode Length: 320 || Episode Reward: -41.66000000000005 || Action Change: 0.401875000000001
+[Saved] baseline_1400_21_21 24.8s
+[Trial] 2/4 baseline_1400_21_121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_pilot_1400_v1/workspace/baseline/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] baseline_1400_21_121 simulation=300/4800s decisions=20
+[Progress] baseline_1400_21_121 simulation=600/4800s decisions=40
+[Progress] baseline_1400_21_121 simulation=900/4800s decisions=60
+[Progress] baseline_1400_21_121 simulation=1200/4800s decisions=80
+[Progress] baseline_1400_21_121 simulation=1500/4800s decisions=100
+[Progress] baseline_1400_21_121 simulation=1800/4800s decisions=120
+[Progress] baseline_1400_21_121 simulation=2100/4800s decisions=140
+[Progress] baseline_1400_21_121 simulation=2400/4800s decisions=160
+[Progress] baseline_1400_21_121 simulation=2700/4800s decisions=180
+[Progress] baseline_1400_21_121 simulation=3000/4800s decisions=200
+[Progress] baseline_1400_21_121 simulation=3300/4800s decisions=220
+[Progress] baseline_1400_21_121 simulation=3600/4800s decisions=240
+[Progress] baseline_1400_21_121 simulation=3900/4800s decisions=260
+[Progress] baseline_1400_21_121 simulation=4200/4800s decisions=280
+[Progress] baseline_1400_21_121 simulation=4500/4800s decisions=300
+[Progress] baseline_1400_21_121 simulation=4800/4800s decisions=320
+[Metrics] seed=1400 ATT=370.711s AWT=182.211s AQL=7.116veh/intersection completed=3726
+[Paper metrics] seed=1400 Queue Length=0.944, Speed=3.886, Intersection Delay=16.742, Trip Completion Rate=0.776, Trip Time=370.711, Trip Delay=270.267
+0 || Episode Length: 320 || Episode Reward: -41.34 || Action Change: 0.396875000000002
+[Saved] baseline_1400_21_121 23.8s
+[Trial] 3/4 baseline_1400_121_21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_pilot_1400_v1/workspace/baseline/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] baseline_1400_121_21 simulation=300/4800s decisions=20
+[Progress] baseline_1400_121_21 simulation=600/4800s decisions=40
+[Progress] baseline_1400_121_21 simulation=900/4800s decisions=60
+[Progress] baseline_1400_121_21 simulation=1200/4800s decisions=80
+[Progress] baseline_1400_121_21 simulation=1500/4800s decisions=100
+[Progress] baseline_1400_121_21 simulation=1800/4800s decisions=120
+[Progress] baseline_1400_121_21 simulation=2100/4800s decisions=140
+[Progress] baseline_1400_121_21 simulation=2400/4800s decisions=160
+[Progress] baseline_1400_121_21 simulation=2700/4800s decisions=180
+[Progress] baseline_1400_121_21 simulation=3000/4800s decisions=200
+[Progress] baseline_1400_121_21 simulation=3300/4800s decisions=220
+[Progress] baseline_1400_121_21 simulation=3600/4800s decisions=240
+[Progress] baseline_1400_121_21 simulation=3900/4800s decisions=260
+[Progress] baseline_1400_121_21 simulation=4200/4800s decisions=280
+[Progress] baseline_1400_121_21 simulation=4500/4800s decisions=300
+[Progress] baseline_1400_121_21 simulation=4800/4800s decisions=320
+[Metrics] seed=1400 ATT=368.838s AWT=186.063s AQL=7.112veh/intersection completed=3726
+[Paper metrics] seed=1400 Queue Length=0.963, Speed=4.035, Intersection Delay=20.899, Trip Completion Rate=0.776, Trip Time=368.838, Trip Delay=269.725
+0 || Episode Length: 320 || Episode Reward: -40.019999999999996 || Action Change: 0.4043750000000005
+[Saved] baseline_1400_121_21 24.8s
+[Trial] 4/4 baseline_1400_121_121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_pilot_1400_v1/workspace/baseline/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] baseline_1400_121_121 simulation=300/4800s decisions=20
+[Progress] baseline_1400_121_121 simulation=600/4800s decisions=40
+[Progress] baseline_1400_121_121 simulation=900/4800s decisions=60
+[Progress] baseline_1400_121_121 simulation=1200/4800s decisions=80
+[Progress] baseline_1400_121_121 simulation=1500/4800s decisions=100
+[Progress] baseline_1400_121_121 simulation=1800/4800s decisions=120
+[Progress] baseline_1400_121_121 simulation=2100/4800s decisions=140
+[Progress] baseline_1400_121_121 simulation=2400/4800s decisions=160
+[Progress] baseline_1400_121_121 simulation=2700/4800s decisions=180
+[Progress] baseline_1400_121_121 simulation=3000/4800s decisions=200
+[Progress] baseline_1400_121_121 simulation=3300/4800s decisions=220
+[Progress] baseline_1400_121_121 simulation=3600/4800s decisions=240
+[Progress] baseline_1400_121_121 simulation=3900/4800s decisions=260
+[Progress] baseline_1400_121_121 simulation=4200/4800s decisions=280
+[Progress] baseline_1400_121_121 simulation=4500/4800s decisions=300
+[Progress] baseline_1400_121_121 simulation=4800/4800s decisions=320
+[Metrics] seed=1400 ATT=369.911s AWT=178.470s AQL=7.067veh/intersection completed=3726
+[Paper metrics] seed=1400 Queue Length=0.926, Speed=4.045, Intersection Delay=13.217, Trip Completion Rate=0.776, Trip Time=369.911, Trip Delay=269.926
+0 || Episode Length: 320 || Episode Reward: -40.12761904761902 || Action Change: 0.4165000000000022
+[Saved] baseline_1400_121_121 25.1s

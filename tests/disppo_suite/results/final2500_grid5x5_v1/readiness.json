@@ -1,0 +1,35 @@
+{
+  "status": "passed",
+  "checks": {
+    "cpu_exact_resume": "tests/disppo_suite/results/final2500_check_20261128_190127/results.json",
+    "real_ray_four_parallel": "tests/disppo_suite/results/final2500_check_20261128_190400/results.json",
+    "checkpoint_rotation": "tests/disppo_suite/results/final2500_rotation_check/results.json",
+    "scheduler_failure_isolation": "tests/disppo_suite/results/final2500_scheduler_failure_check/results.json",
+    "full_gpu_batch": "tests/disppo_suite/results/final2500_gpu_check/results.json",
+    "six_worker_layout": "tests/disppo_suite/results/final2500_grid5x5_v1/six_worker_layout_check.json"
+  },
+  "check_sha256": {
+    "cpu_exact_resume": "528c1689bbfcc27fb5dd1f5ad915d20cf9e2b14055e57f0f1e390df00824db52",
+    "real_ray_four_parallel": "428247661c2343cc6ebbea85d54374463c27bc08cef411ed63e46a4a88c3e99c",
+    "checkpoint_rotation": "d1883d9254586ceca6362a914fd7839bb5840025a02e48c73f51113afd1ad273",
+    "scheduler_failure_isolation": "b745a2ec2a3622fddb1c23ccbdaa19fbccc61f199b29565cf884f8899fe46d44",
+    "full_gpu_batch": "9fc3938de6a102bf349e5bd95d77083559cc9da1e0ed968f1128c261b791909a",
+    "six_worker_layout": "3e1df2f62712795ba1a195fb2b5fa47c32587a5907788328216fc91edc28826b"
+  },
+  "updates_per_arm": 2500,
+  "arms": [
+    "baseline",
+    "disppo",
+    "congestion_weighted",
+    "mean_consistency",
+    "adaptive_scale",
+    "cost_constrained"
+  ],
+  "candidate_parallelism": 4,
+  "checkpoint_interval": 50,
+  "single_recovery_point_per_arm": true,
+  "long_training_started": false,
+  "gpu_check_note": "One synthetic full-size update, not a bound on all later GPU allocations.",
+  "production_code_modified": false,
+  "protocol_sha256": "c016583daa3b70522593acb0af401340dd1037973eff55da687ada83ec49e058"
+}

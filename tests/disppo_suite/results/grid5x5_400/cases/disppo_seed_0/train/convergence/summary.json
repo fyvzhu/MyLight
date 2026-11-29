@@ -1,0 +1,112 @@
+{
+  "format_version": "trex_validation_convergence_v1",
+  "reference": "https://doi.org/10.1186/s12544-026-00841-1",
+  "method": "Frozen-policy validation ATT; trailing full windows, terminal reference mean and minimum stable update span",
+  "analysis_config": {
+    "smoothing_window": 3,
+    "final_window": 5,
+    "relative_tolerance": 0.05,
+    "minimum_stable_updates": 500
+  },
+  "metadata": {
+    "algorithm": "Unicorn",
+    "run_name": "train",
+    "training_seed": 0,
+    "training_mode": "single",
+    "networks": [
+      "grid_network_5_5"
+    ],
+    "worker_plan": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 6
+      }
+    ],
+    "completed_updates": 400,
+    "budget_updates": 400,
+    "validation_interval": 50,
+    "validation_seeds": [
+      22001,
+      22002,
+      22003,
+      22004,
+      22005
+    ],
+    "validation_policy_seed": 2026,
+    "validation_max_steps": 3600,
+    "training_status": "budget_exhausted",
+    "stop_reason": "max_episodes",
+    "ppo_variant": "disppo",
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "advanced_vae": false
+  },
+  "resolution_updates": 50,
+  "overall": {
+    "status": "insufficient_data",
+    "reason": "Insufficient observation span to confirm sustained stability",
+    "estimated_convergence_update": null,
+    "confirmation_update": null,
+    "analysis_end_update": 400,
+    "validation_points": 8,
+    "invalid_points": 0,
+    "initial_reference_update": 150,
+    "initial_att": 531.8225290510203,
+    "final_reference_att": 422.51247714542086,
+    "final_smoothed_att": 399.6424945638996,
+    "best_smoothed_att": 399.6424945638996,
+    "best_smoothed_update": 400,
+    "tolerance_band": [
+      401.3868532881498,
+      443.63810100269194
+    ],
+    "observed_stable_updates": null,
+    "CR": null,
+    "FPD": 0.0,
+    "smoothed_att": [
+      null,
+      null,
+      531.8225290510203,
+      466.01533253953676,
+      430.98893914928635,
+      414.2094923442467,
+      401.70612713013503,
+      399.6424945638996
+    ]
+  },
+  "networks": {
+    "grid_network_5_5": {
+      "status": "insufficient_data",
+      "reason": "Insufficient observation span to confirm sustained stability",
+      "estimated_convergence_update": null,
+      "confirmation_update": null,
+      "analysis_end_update": 400,
+      "validation_points": 8,
+      "invalid_points": 0,
+      "initial_reference_update": 150,
+      "initial_att": 531.8225290510203,
+      "final_reference_att": 422.51247714542086,
+      "final_smoothed_att": 399.6424945638996,
+      "best_smoothed_att": 399.6424945638996,
+      "best_smoothed_update": 400,
+      "tolerance_band": [
+        401.3868532881498,
+        443.63810100269194
+      ],
+      "observed_stable_updates": null,
+      "CR": null,
+      "FPD": 0.0,
+      "smoothed_att": [
+        null,
+        null,
+        531.8225290510203,
+        466.01533253953676,
+        430.98893914928635,
+        414.2094923442467,
+        401.70612713013503,
+        399.6424945638996
+      ]
+    }
+  },
+  "interpretation": "converged means empirical stability, which can also be suboptimal or degraded; inspect final ATT, CR sign and completion flow. Null is not zero. No automatic change to max_episodes or early stopping."
+}

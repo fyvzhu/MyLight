@@ -1,0 +1,20 @@
+{
+  "output": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/followup_late_smoke_v1",
+  "reference": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_diagnostics_v1",
+  "options": {
+    "traffic_seeds": [
+      1400
+    ],
+    "anchors": [
+      2400
+    ],
+    "horizons": [
+      40,
+      80
+    ],
+    "max_replicates": 4,
+    "critic_draws": 4,
+    "prefix_policy_seed": 21
+  },
+  "identity": "850a23e1f7ae673395641295e2ccee85c9ddffd5cccd6a4c3eb829ea981ecf57"
+}

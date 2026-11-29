@@ -1,0 +1,54 @@
+Training output: /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667
+PPO clipping: kl2clip
+Joint training: {'mode': 'joint', 'networks': [{'name': 'grid_network_5_5', 'workers': 1}, {'name': 'arterial_network_4_4', 'workers': 1}], 'worker_networks': ['grid_network_5_5', 'arterial_network_4_4'], 'layout': {'movement_dim': 12, 'max_phases': 5, 'total_agents': 41, 'native': {'grid_network_5_5': {'movement_dim': 12, 'max_phases': 5, 'junctions': 25}, 'arterial_network_4_4': {'movement_dim': 12, 'max_phases': 5, 'junctions': 16}}}}
+PPO variant: disppo
+Adaptive entropy: {'ema_decay': 0.95, 'kappa': 0.0016828572303074895, 'maximum': 0.008, 'minimum': 0.0004, 'q': 0.9}
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Advanced VAE: {'actor_kl_beta': 0.05337935120662157, 'covariance_coefficient': 0.01, 'critic_kl_beta': 0.05419863990588785, 'ema_decay': 0.99, 'free_nats': 0.1, 'initialization_seed': 9017, 'latent_dim': 32, 'log_interval': 50, 'loss_coefficient': 0.001, 'td_discount': 0.9, 'variance_coefficient': 1.0}
+[Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-26 13:17:28,388	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=572642)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=572642)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=572642)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=572642)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=572643)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=572643)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=572643)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=572643)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=572643)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=572642)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=572643)[0m Generate Arterial4x4 sumocfg file: /arterial_network_4_4_1.sumocfg.
+[2m[36m(Runner pid=572642)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=572643)[0m 1 | Reward: -0.15625, Length: 8, Run Time: 0.17 s
+[2m[36m(Runner pid=572642)[0m 1 | Reward: -0.2476190476190476, Length: 8, Run Time: 0.21 s
+[Training] completed update 1/1
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/validation/update_00000001/grid_network_5_5/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=352.653s AWT=210.514s AQL=6.154veh/intersection completed=72
+[Paper metrics] seed=21001 Queue Length=0.881, Speed=3.142, Intersection Delay=20.994, Trip Completion Rate=0.120, Trip Time=352.653, Trip Delay=267.191
+0 || Episode Length: 40 || Episode Reward: -6.1780952380952385 || Action Change: 0.7860000000000003
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/validation/update_00000001/grid_network_5_5/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21002 ATT=293.247s AWT=168.301s AQL=5.901veh/intersection completed=73
+[Paper metrics] seed=21002 Queue Length=0.857, Speed=2.981, Intersection Delay=25.937, Trip Completion Rate=0.122, Trip Time=293.247, Trip Delay=211.702
+1 || Episode Length: 40 || Episode Reward: -5.017142857142857 || Action Change: 0.7760000000000004
+Evaluation metrics: /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/validation/update_00000001/grid_network_5_5/data/metrics.json
+Generate Arterial4x4 sumocfg file: /arterial_network_4_4_0.sumocfg.
+[Metrics] seed=21001 ATT=342.077s AWT=219.308s AQL=5.205veh/intersection completed=26
+[Paper metrics] seed=21001 Queue Length=0.797, Speed=2.304, Intersection Delay=36.914, Trip Completion Rate=0.043, Trip Time=342.077, Trip Delay=258.942
+0 || Episode Length: 40 || Episode Reward: -3.001041666666667 || Action Change: 0.7453125
+Generate Arterial4x4 sumocfg file: /arterial_network_4_4_0.sumocfg.
+[Metrics] seed=21002 ATT=424.529s AWT=296.029s AQL=5.308veh/intersection completed=34
+[Paper metrics] seed=21002 Queue Length=0.779, Speed=2.053, Intersection Delay=31.728, Trip Completion Rate=0.057, Trip Time=424.529, Trip Delay=342.207
+1 || Episode Length: 40 || Episode Reward: -3.0177083333333328 || Action Change: 0.7765625
+Evaluation metrics: /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/validation/update_00000001/arterial_network_4_4/data/metrics.json
+[Validation] update=1 valid=True ATT=353.1264219904681 best_update=1 reason=None
+[Checkpoint] committed update=1 -> /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/models/checkpoints/checkpoint_00000001.pkl
+[Convergence] insufficient_data; estimated update=None; see /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/convergence/summary.json
+[Training] finished (max_episodes); best update=1; see /tmp/unicorn-ild-check-bbvmcphh/joint/train_outputs/Unicorn/Unicorn_20261126_131723_369667/validation/selection.json

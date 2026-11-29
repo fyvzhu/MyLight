@@ -1,0 +1,3314 @@
+{
+  "format_version": "trex_validation_convergence_v1",
+  "reference": "https://doi.org/10.1186/s12544-026-00841-1",
+  "adaptation": "Frozen-policy validation ATT; trailing full windows, terminal reference mean and minimum stable update span",
+  "analysis_config": {
+    "smoothing_window": 3,
+    "final_window": 5,
+    "relative_tolerance": 0.05,
+    "minimum_stable_updates": 500
+  },
+  "metadata": {
+    "algorithm": "Unicorn",
+    "run_name": "train",
+    "training_seed": 0,
+    "training_mode": "single",
+    "networks": [
+      "grid_network_5_5"
+    ],
+    "worker_plan": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 6
+      }
+    ],
+    "completed_updates": 400,
+    "budget_updates": 400,
+    "validation_interval": 50,
+    "validation_seeds": [
+      22001,
+      22002,
+      22003,
+      22004,
+      22005
+    ],
+    "validation_policy_seed": 2026,
+    "validation_max_steps": 3600,
+    "training_status": "budget_exhausted",
+    "stop_reason": "max_episodes",
+    "ppo_variant": "disppo",
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "advanced_vae": false
+  },
+  "definitions": {
+    "x_axis": "completed PPO updates, not SUMO seconds, gradient epochs or individual Worker episodes",
+    "ATT": "Mean completed-trip travel time (s), equal weight over fixed validation traffic seeds",
+    "overall": "Equal weight per training-network validation mean",
+    "reward": "Mean sampled episode reward across Workers; per-network means stored separately",
+    "FPD": "abs(last smoothed ATT - minimum smoothed ATT) / minimum smoothed ATT",
+    "CR": "sign(initial smoothed ATT - last smoothed ATT) / estimated convergence update; null if unconfirmed",
+    "uncertainty": "One training seed; no cross-training-seed confidence band is inferred",
+    "scope": "Retrospective empirical stability within this observed budget, not proof of convergence or guaranteed future budget"
+  },
+  "training_rewards": [
+    {
+      "completed_updates": 1,
+      "reward": -126.92682539682538,
+      "networks": {
+        "grid_network_5_5": -126.92682539682538
+      }
+    },
+    {
+      "completed_updates": 2,
+      "reward": -125.0766666666667,
+      "networks": {
+        "grid_network_5_5": -125.0766666666667
+      }
+    },
+    {
+      "completed_updates": 3,
+      "reward": -128.59873015873018,
+      "networks": {
+        "grid_network_5_5": -128.59873015873018
+      }
+    },
+    {
+      "completed_updates": 4,
+      "reward": -133.19650793650794,
+      "networks": {
+        "grid_network_5_5": -133.19650793650794
+      }
+    },
+    {
+      "completed_updates": 5,
+      "reward": -129.02952380952382,
+      "networks": {
+        "grid_network_5_5": -129.02952380952382
+      }
+    },
+    {
+      "completed_updates": 6,
+      "reward": -134.1742857142857,
+      "networks": {
+        "grid_network_5_5": -134.1742857142857
+      }
+    },
+    {
+      "completed_updates": 7,
+      "reward": -130.494126984127,
+      "networks": {
+        "grid_network_5_5": -130.494126984127
+      }
+    },
+    {
+      "completed_updates": 8,
+      "reward": -133.45650793650796,
+      "networks": {
+        "grid_network_5_5": -133.45650793650796
+      }
+    },
+    {
+      "completed_updates": 9,
+      "reward": -131.33444444444447,
+      "networks": {
+        "grid_network_5_5": -131.33444444444447
+      }
+    },
+    {
+      "completed_updates": 10,
+      "reward": -131.73349206349204,
+      "networks": {
+        "grid_network_5_5": -131.73349206349204
+      }
+    },
+    {
+      "completed_updates": 11,
+      "reward": -130.43492063492064,
+      "networks": {
+        "grid_network_5_5": -130.43492063492064
+      }
+    },
+    {
+      "completed_updates": 12,
+      "reward": -132.05793650793655,
+      "networks": {
+        "grid_network_5_5": -132.05793650793655
+      }
+    },
+    {
+      "completed_updates": 13,
+      "reward": -131.1915873015873,
+      "networks": {
+        "grid_network_5_5": -131.1915873015873
+      }
+    },
+    {
+      "completed_updates": 14,
+      "reward": -128.49285714285713,
+      "networks": {
+        "grid_network_5_5": -128.49285714285713
+      }
+    },
+    {
+      "completed_updates": 15,
+      "reward": -128.8025396825397,
+      "networks": {
+        "grid_network_5_5": -128.8025396825397
+      }
+    },
+    {
+      "completed_updates": 16,
+      "reward": -129.60857142857145,
+      "networks": {
+        "grid_network_5_5": -129.60857142857145
+      }
+    },
+    {
+      "completed_updates": 17,
+      "reward": -123.11984126984129,
+      "networks": {
+        "grid_network_5_5": -123.11984126984129
+      }
+    },
+    {
+      "completed_updates": 18,
+      "reward": -125.32809523809523,
+      "networks": {
+        "grid_network_5_5": -125.32809523809523
+      }
+    },
+    {
+      "completed_updates": 19,
+      "reward": -120.39174603174604,
+      "networks": {
+        "grid_network_5_5": -120.39174603174604
+      }
+    },
+    {
+      "completed_updates": 20,
+      "reward": -123.64841269841268,
+      "networks": {
+        "grid_network_5_5": -123.64841269841268
+      }
+    },
+    {
+      "completed_updates": 21,
+      "reward": -119.35666666666667,
+      "networks": {
+        "grid_network_5_5": -119.35666666666667
+      }
+    },
+    {
+      "completed_updates": 22,
+      "reward": -116.10507936507936,
+      "networks": {
+        "grid_network_5_5": -116.10507936507936
+      }
+    },
+    {
+      "completed_updates": 23,
+      "reward": -119.35111111111111,
+      "networks": {
+        "grid_network_5_5": -119.35111111111111
+      }
+    },
+    {
+      "completed_updates": 24,
+      "reward": -109.17619047619048,
+      "networks": {
+        "grid_network_5_5": -109.17619047619048
+      }
+    },
+    {
+      "completed_updates": 25,
+      "reward": -110.17952380952381,
+      "networks": {
+        "grid_network_5_5": -110.17952380952381
+      }
+    },
+    {
+      "completed_updates": 26,
+      "reward": -110.49714285714283,
+      "networks": {
+        "grid_network_5_5": -110.49714285714283
+      }
+    },
+    {
+      "completed_updates": 27,
+      "reward": -109.6504761904762,
+      "networks": {
+        "grid_network_5_5": -109.6504761904762
+      }
+    },
+    {
+      "completed_updates": 28,
+      "reward": -112.81365079365077,
+      "networks": {
+        "grid_network_5_5": -112.81365079365077
+      }
+    },
+    {
+      "completed_updates": 29,
+      "reward": -109.93841269841266,
+      "networks": {
+        "grid_network_5_5": -109.93841269841266
+      }
+    },
+    {
+      "completed_updates": 30,
+      "reward": -109.50380952380952,
+      "networks": {
+        "grid_network_5_5": -109.50380952380952
+      }
+    },
+    {
+      "completed_updates": 31,
+      "reward": -103.87,
+      "networks": {
+        "grid_network_5_5": -103.87
+      }
+    },
+    {
+      "completed_updates": 32,
+      "reward": -102.54095238095238,
+      "networks": {
+        "grid_network_5_5": -102.54095238095238
+      }
+    },
+    {
+      "completed_updates": 33,
+      "reward": -98.43396825396826,
+      "networks": {
+        "grid_network_5_5": -98.43396825396826
+      }
+    },
+    {
+      "completed_updates": 34,
+      "reward": -100.4620634920635,
+      "networks": {
+        "grid_network_5_5": -100.4620634920635
+      }
+    },
+    {
+      "completed_updates": 35,
+      "reward": -98.61444444444443,
+      "networks": {
+        "grid_network_5_5": -98.61444444444443
+      }
+    },
+    {
+      "completed_updates": 36,
+      "reward": -92.3642857142857,
+      "networks": {
+        "grid_network_5_5": -92.3642857142857
+      }
+    },
+    {
+      "completed_updates": 37,
+      "reward": -92.63825396825398,
+      "networks": {
+        "grid_network_5_5": -92.63825396825398
+      }
+    },
+    {
+      "completed_updates": 38,
+      "reward": -99.85396825396826,
+      "networks": {
+        "grid_network_5_5": -99.85396825396826
+      }
+    },
+    {
+      "completed_updates": 39,
+      "reward": -90.60079365079365,
+      "networks": {
+        "grid_network_5_5": -90.60079365079365
+      }
+    },
+    {
+      "completed_updates": 40,
+      "reward": -88.44126984126983,
+      "networks": {
+        "grid_network_5_5": -88.44126984126983
+      }
+    },
+    {
+      "completed_updates": 41,
+      "reward": -91.45761904761908,
+      "networks": {
+        "grid_network_5_5": -91.45761904761908
+      }
+    },
+    {
+      "completed_updates": 42,
+      "reward": -92.83333333333331,
+      "networks": {
+        "grid_network_5_5": -92.83333333333331
+      }
+    },
+    {
+      "completed_updates": 43,
+      "reward": -90.04968253968254,
+      "networks": {
+        "grid_network_5_5": -90.04968253968254
+      }
+    },
+    {
+      "completed_updates": 44,
+      "reward": -90.57111111111111,
+      "networks": {
+        "grid_network_5_5": -90.57111111111111
+      }
+    },
+    {
+      "completed_updates": 45,
+      "reward": -82.49777777777776,
+      "networks": {
+        "grid_network_5_5": -82.49777777777776
+      }
+    },
+    {
+      "completed_updates": 46,
+      "reward": -81.21761904761904,
+      "networks": {
+        "grid_network_5_5": -81.21761904761904
+      }
+    },
+    {
+      "completed_updates": 47,
+      "reward": -84.17396825396825,
+      "networks": {
+        "grid_network_5_5": -84.17396825396825
+      }
+    },
+    {
+      "completed_updates": 48,
+      "reward": -92.01555555555554,
+      "networks": {
+        "grid_network_5_5": -92.01555555555554
+      }
+    },
+    {
+      "completed_updates": 49,
+      "reward": -84.37492063492063,
+      "networks": {
+        "grid_network_5_5": -84.37492063492063
+      }
+    },
+    {
+      "completed_updates": 50,
+      "reward": -84.21380952380953,
+      "networks": {
+        "grid_network_5_5": -84.21380952380953
+      }
+    },
+    {
+      "completed_updates": 51,
+      "reward": -82.60095238095236,
+      "networks": {
+        "grid_network_5_5": -82.60095238095236
+      }
+    },
+    {
+      "completed_updates": 52,
+      "reward": -73.35857142857142,
+      "networks": {
+        "grid_network_5_5": -73.35857142857142
+      }
+    },
+    {
+      "completed_updates": 53,
+      "reward": -78.3784126984127,
+      "networks": {
+        "grid_network_5_5": -78.3784126984127
+      }
+    },
+    {
+      "completed_updates": 54,
+      "reward": -74.36634920634923,
+      "networks": {
+        "grid_network_5_5": -74.36634920634923
+      }
+    },
+    {
+      "completed_updates": 55,
+      "reward": -78.3436507936508,
+      "networks": {
+        "grid_network_5_5": -78.3436507936508
+      }
+    },
+    {
+      "completed_updates": 56,
+      "reward": -77.91269841269843,
+      "networks": {
+        "grid_network_5_5": -77.91269841269843
+      }
+    },
+    {
+      "completed_updates": 57,
+      "reward": -75.74682539682539,
+      "networks": {
+        "grid_network_5_5": -75.74682539682539
+      }
+    },
+    {
+      "completed_updates": 58,
+      "reward": -70.17920634920635,
+      "networks": {
+        "grid_network_5_5": -70.17920634920635
+      }
+    },
+    {
+      "completed_updates": 59,
+      "reward": -66.37587301587301,
+      "networks": {
+        "grid_network_5_5": -66.37587301587301
+      }
+    },
+    {
+      "completed_updates": 60,
+      "reward": -69.31238095238093,
+      "networks": {
+        "grid_network_5_5": -69.31238095238093
+      }
+    },
+    {
+      "completed_updates": 61,
+      "reward": -66.6695238095238,
+      "networks": {
+        "grid_network_5_5": -66.6695238095238
+      }
+    },
+    {
+      "completed_updates": 62,
+      "reward": -66.7374603174603,
+      "networks": {
+        "grid_network_5_5": -66.7374603174603
+      }
+    },
+    {
+      "completed_updates": 63,
+      "reward": -63.239523809523796,
+      "networks": {
+        "grid_network_5_5": -63.239523809523796
+      }
+    },
+    {
+      "completed_updates": 64,
+      "reward": -62.864444444444466,
+      "networks": {
+        "grid_network_5_5": -62.864444444444466
+      }
+    },
+    {
+      "completed_updates": 65,
+      "reward": -62.88984126984124,
+      "networks": {
+        "grid_network_5_5": -62.88984126984124
+      }
+    },
+    {
+      "completed_updates": 66,
+      "reward": -63.53063492063493,
+      "networks": {
+        "grid_network_5_5": -63.53063492063493
+      }
+    },
+    {
+      "completed_updates": 67,
+      "reward": -62.69031746031746,
+      "networks": {
+        "grid_network_5_5": -62.69031746031746
+      }
+    },
+    {
+      "completed_updates": 68,
+      "reward": -61.9595238095238,
+      "networks": {
+        "grid_network_5_5": -61.9595238095238
+      }
+    },
+    {
+      "completed_updates": 69,
+      "reward": -58.49952380952382,
+      "networks": {
+        "grid_network_5_5": -58.49952380952382
+      }
+    },
+    {
+      "completed_updates": 70,
+      "reward": -60.12793650793651,
+      "networks": {
+        "grid_network_5_5": -60.12793650793651
+      }
+    },
+    {
+      "completed_updates": 71,
+      "reward": -54.82174603174604,
+      "networks": {
+        "grid_network_5_5": -54.82174603174604
+      }
+    },
+    {
+      "completed_updates": 72,
+      "reward": -58.126190476190466,
+      "networks": {
+        "grid_network_5_5": -58.126190476190466
+      }
+    },
+    {
+      "completed_updates": 73,
+      "reward": -60.52063492063491,
+      "networks": {
+        "grid_network_5_5": -60.52063492063491
+      }
+    },
+    {
+      "completed_updates": 74,
+      "reward": -57.62142857142857,
+      "networks": {
+        "grid_network_5_5": -57.62142857142857
+      }
+    },
+    {
+      "completed_updates": 75,
+      "reward": -55.127936507936504,
+      "networks": {
+        "grid_network_5_5": -55.127936507936504
+      }
+    },
+    {
+      "completed_updates": 76,
+      "reward": -55.39492063492063,
+      "networks": {
+        "grid_network_5_5": -55.39492063492063
+      }
+    },
+    {
+      "completed_updates": 77,
+      "reward": -59.53730158730156,
+      "networks": {
+        "grid_network_5_5": -59.53730158730156
+      }
+    },
+    {
+      "completed_updates": 78,
+      "reward": -56.758730158730174,
+      "networks": {
+        "grid_network_5_5": -56.758730158730174
+      }
+    },
+    {
+      "completed_updates": 79,
+      "reward": -60.116349206349206,
+      "networks": {
+        "grid_network_5_5": -60.116349206349206
+      }
+    },
+    {
+      "completed_updates": 80,
+      "reward": -59.05888888888887,
+      "networks": {
+        "grid_network_5_5": -59.05888888888887
+      }
+    },
+    {
+      "completed_updates": 81,
+      "reward": -53.0674603174603,
+      "networks": {
+        "grid_network_5_5": -53.0674603174603
+      }
+    },
+    {
+      "completed_updates": 82,
+      "reward": -56.97095238095236,
+      "networks": {
+        "grid_network_5_5": -56.97095238095236
+      }
+    },
+    {
+      "completed_updates": 83,
+      "reward": -56.11380952380952,
+      "networks": {
+        "grid_network_5_5": -56.11380952380952
+      }
+    },
+    {
+      "completed_updates": 84,
+      "reward": -59.40380952380954,
+      "networks": {
+        "grid_network_5_5": -59.40380952380954
+      }
+    },
+    {
+      "completed_updates": 85,
+      "reward": -57.334920634920614,
+      "networks": {
+        "grid_network_5_5": -57.334920634920614
+      }
+    },
+    {
+      "completed_updates": 86,
+      "reward": -60.432063492063484,
+      "networks": {
+        "grid_network_5_5": -60.432063492063484
+      }
+    },
+    {
+      "completed_updates": 87,
+      "reward": -57.57730158730161,
+      "networks": {
+        "grid_network_5_5": -57.57730158730161
+      }
+    },
+    {
+      "completed_updates": 88,
+      "reward": -52.47888888888888,
+      "networks": {
+        "grid_network_5_5": -52.47888888888888
+      }
+    },
+    {
+      "completed_updates": 89,
+      "reward": -52.1836507936508,
+      "networks": {
+        "grid_network_5_5": -52.1836507936508
+      }
+    },
+    {
+      "completed_updates": 90,
+      "reward": -54.181428571428576,
+      "networks": {
+        "grid_network_5_5": -54.181428571428576
+      }
+    },
+    {
+      "completed_updates": 91,
+      "reward": -53.15222222222221,
+      "networks": {
+        "grid_network_5_5": -53.15222222222221
+      }
+    },
+    {
+      "completed_updates": 92,
+      "reward": -54.41492063492063,
+      "networks": {
+        "grid_network_5_5": -54.41492063492063
+      }
+    },
+    {
+      "completed_updates": 93,
+      "reward": -57.442063492063504,
+      "networks": {
+        "grid_network_5_5": -57.442063492063504
+      }
+    },
+    {
+      "completed_updates": 94,
+      "reward": -51.77047619047621,
+      "networks": {
+        "grid_network_5_5": -51.77047619047621
+      }
+    },
+    {
+      "completed_updates": 95,
+      "reward": -54.49698412698413,
+      "networks": {
+        "grid_network_5_5": -54.49698412698413
+      }
+    },
+    {
+      "completed_updates": 96,
+      "reward": -50.958253968253956,
+      "networks": {
+        "grid_network_5_5": -50.958253968253956
+      }
+    },
+    {
+      "completed_updates": 97,
+      "reward": -50.26380952380953,
+      "networks": {
+        "grid_network_5_5": -50.26380952380953
+      }
+    },
+    {
+      "completed_updates": 98,
+      "reward": -55.887301587301586,
+      "networks": {
+        "grid_network_5_5": -55.887301587301586
+      }
+    },
+    {
+      "completed_updates": 99,
+      "reward": -49.960634920634924,
+      "networks": {
+        "grid_network_5_5": -49.960634920634924
+      }
+    },
+    {
+      "completed_updates": 100,
+      "reward": -52.4747619047619,
+      "networks": {
+        "grid_network_5_5": -52.4747619047619
+      }
+    },
+    {
+      "completed_updates": 101,
+      "reward": -53.334126984127,
+      "networks": {
+        "grid_network_5_5": -53.334126984127
+      }
+    },
+    {
+      "completed_updates": 102,
+      "reward": -51.984920634920634,
+      "networks": {
+        "grid_network_5_5": -51.984920634920634
+      }
+    },
+    {
+      "completed_updates": 103,
+      "reward": -55.24269841269842,
+      "networks": {
+        "grid_network_5_5": -55.24269841269842
+      }
+    },
+    {
+      "completed_updates": 104,
+      "reward": -53.4163492063492,
+      "networks": {
+        "grid_network_5_5": -53.4163492063492
+      }
+    },
+    {
+      "completed_updates": 105,
+      "reward": -59.92492063492062,
+      "networks": {
+        "grid_network_5_5": -59.92492063492062
+      }
+    },
+    {
+      "completed_updates": 106,
+      "reward": -53.36746031746034,
+      "networks": {
+        "grid_network_5_5": -53.36746031746034
+      }
+    },
+    {
+      "completed_updates": 107,
+      "reward": -50.60047619047619,
+      "networks": {
+        "grid_network_5_5": -50.60047619047619
+      }
+    },
+    {
+      "completed_updates": 108,
+      "reward": -56.314761904761895,
+      "networks": {
+        "grid_network_5_5": -56.314761904761895
+      }
+    },
+    {
+      "completed_updates": 109,
+      "reward": -52.853650793650786,
+      "networks": {
+        "grid_network_5_5": -52.853650793650786
+      }
+    },
+    {
+      "completed_updates": 110,
+      "reward": -56.424285714285695,
+      "networks": {
+        "grid_network_5_5": -56.424285714285695
+      }
+    },
+    {
+      "completed_updates": 111,
+      "reward": -55.73142857142857,
+      "networks": {
+        "grid_network_5_5": -55.73142857142857
+      }
+    },
+    {
+      "completed_updates": 112,
+      "reward": -60.92444444444445,
+      "networks": {
+        "grid_network_5_5": -60.92444444444445
+      }
+    },
+    {
+      "completed_updates": 113,
+      "reward": -53.82349206349206,
+      "networks": {
+        "grid_network_5_5": -53.82349206349206
+      }
+    },
+    {
+      "completed_updates": 114,
+      "reward": -57.71428571428572,
+      "networks": {
+        "grid_network_5_5": -57.71428571428572
+      }
+    },
+    {
+      "completed_updates": 115,
+      "reward": -55.99412698412698,
+      "networks": {
+        "grid_network_5_5": -55.99412698412698
+      }
+    },
+    {
+      "completed_updates": 116,
+      "reward": -55.3147619047619,
+      "networks": {
+        "grid_network_5_5": -55.3147619047619
+      }
+    },
+    {
+      "completed_updates": 117,
+      "reward": -51.979365079365074,
+      "networks": {
+        "grid_network_5_5": -51.979365079365074
+      }
+    },
+    {
+      "completed_updates": 118,
+      "reward": -51.19698412698411,
+      "networks": {
+        "grid_network_5_5": -51.19698412698411
+      }
+    },
+    {
+      "completed_updates": 119,
+      "reward": -54.98698412698414,
+      "networks": {
+        "grid_network_5_5": -54.98698412698414
+      }
+    },
+    {
+      "completed_updates": 120,
+      "reward": -53.23492063492063,
+      "networks": {
+        "grid_network_5_5": -53.23492063492063
+      }
+    },
+    {
+      "completed_updates": 121,
+      "reward": -53.830317460317474,
+      "networks": {
+        "grid_network_5_5": -53.830317460317474
+      }
+    },
+    {
+      "completed_updates": 122,
+      "reward": -56.03031746031744,
+      "networks": {
+        "grid_network_5_5": -56.03031746031744
+      }
+    },
+    {
+      "completed_updates": 123,
+      "reward": -56.37650793650794,
+      "networks": {
+        "grid_network_5_5": -56.37650793650794
+      }
+    },
+    {
+      "completed_updates": 124,
+      "reward": -53.81571428571428,
+      "networks": {
+        "grid_network_5_5": -53.81571428571428
+      }
+    },
+    {
+      "completed_updates": 125,
+      "reward": -53.40301587301587,
+      "networks": {
+        "grid_network_5_5": -53.40301587301587
+      }
+    },
+    {
+      "completed_updates": 126,
+      "reward": -46.820793650793654,
+      "networks": {
+        "grid_network_5_5": -46.820793650793654
+      }
+    },
+    {
+      "completed_updates": 127,
+      "reward": -50.67603174603175,
+      "networks": {
+        "grid_network_5_5": -50.67603174603175
+      }
+    },
+    {
+      "completed_updates": 128,
+      "reward": -52.235079365079365,
+      "networks": {
+        "grid_network_5_5": -52.235079365079365
+      }
+    },
+    {
+      "completed_updates": 129,
+      "reward": -50.252063492063485,
+      "networks": {
+        "grid_network_5_5": -50.252063492063485
+      }
+    },
+    {
+      "completed_updates": 130,
+      "reward": -55.71555555555555,
+      "networks": {
+        "grid_network_5_5": -55.71555555555555
+      }
+    },
+    {
+      "completed_updates": 131,
+      "reward": -51.40984126984127,
+      "networks": {
+        "grid_network_5_5": -51.40984126984127
+      }
+    },
+    {
+      "completed_updates": 132,
+      "reward": -50.67174603174603,
+      "networks": {
+        "grid_network_5_5": -50.67174603174603
+      }
+    },
+    {
+      "completed_updates": 133,
+      "reward": -54.782380952380954,
+      "networks": {
+        "grid_network_5_5": -54.782380952380954
+      }
+    },
+    {
+      "completed_updates": 134,
+      "reward": -53.72634920634919,
+      "networks": {
+        "grid_network_5_5": -53.72634920634919
+      }
+    },
+    {
+      "completed_updates": 135,
+      "reward": -48.54746031746032,
+      "networks": {
+        "grid_network_5_5": -48.54746031746032
+      }
+    },
+    {
+      "completed_updates": 136,
+      "reward": -52.84841269841268,
+      "networks": {
+        "grid_network_5_5": -52.84841269841268
+      }
+    },
+    {
+      "completed_updates": 137,
+      "reward": -47.84317460317458,
+      "networks": {
+        "grid_network_5_5": -47.84317460317458
+      }
+    },
+    {
+      "completed_updates": 138,
+      "reward": -52.99269841269841,
+      "networks": {
+        "grid_network_5_5": -52.99269841269841
+      }
+    },
+    {
+      "completed_updates": 139,
+      "reward": -47.028253968253985,
+      "networks": {
+        "grid_network_5_5": -47.028253968253985
+      }
+    },
+    {
+      "completed_updates": 140,
+      "reward": -54.012063492063476,
+      "networks": {
+        "grid_network_5_5": -54.012063492063476
+      }
+    },
+    {
+      "completed_updates": 141,
+      "reward": -51.90603174603174,
+      "networks": {
+        "grid_network_5_5": -51.90603174603174
+      }
+    },
+    {
+      "completed_updates": 142,
+      "reward": -56.84349206349205,
+      "networks": {
+        "grid_network_5_5": -56.84349206349205
+      }
+    },
+    {
+      "completed_updates": 143,
+      "reward": -50.17095238095238,
+      "networks": {
+        "grid_network_5_5": -50.17095238095238
+      }
+    },
+    {
+      "completed_updates": 144,
+      "reward": -53.77269841269841,
+      "networks": {
+        "grid_network_5_5": -53.77269841269841
+      }
+    },
+    {
+      "completed_updates": 145,
+      "reward": -55.52222222222222,
+      "networks": {
+        "grid_network_5_5": -55.52222222222222
+      }
+    },
+    {
+      "completed_updates": 146,
+      "reward": -53.306666666666665,
+      "networks": {
+        "grid_network_5_5": -53.306666666666665
+      }
+    },
+    {
+      "completed_updates": 147,
+      "reward": -51.06650793650794,
+      "networks": {
+        "grid_network_5_5": -51.06650793650794
+      }
+    },
+    {
+      "completed_updates": 148,
+      "reward": -51.01682539682539,
+      "networks": {
+        "grid_network_5_5": -51.01682539682539
+      }
+    },
+    {
+      "completed_updates": 149,
+      "reward": -53.34492063492064,
+      "networks": {
+        "grid_network_5_5": -53.34492063492064
+      }
+    },
+    {
+      "completed_updates": 150,
+      "reward": -54.49269841269841,
+      "networks": {
+        "grid_network_5_5": -54.49269841269841
+      }
+    },
+    {
+      "completed_updates": 151,
+      "reward": -50.54190476190475,
+      "networks": {
+        "grid_network_5_5": -50.54190476190475
+      }
+    },
+    {
+      "completed_updates": 152,
+      "reward": -50.000952380952384,
+      "networks": {
+        "grid_network_5_5": -50.000952380952384
+      }
+    },
+    {
+      "completed_updates": 153,
+      "reward": -50.213492063492076,
+      "networks": {
+        "grid_network_5_5": -50.213492063492076
+      }
+    },
+    {
+      "completed_updates": 154,
+      "reward": -50.38761904761904,
+      "networks": {
+        "grid_network_5_5": -50.38761904761904
+      }
+    },
+    {
+      "completed_updates": 155,
+      "reward": -48.1726984126984,
+      "networks": {
+        "grid_network_5_5": -48.1726984126984
+      }
+    },
+    {
+      "completed_updates": 156,
+      "reward": -48.1438095238095,
+      "networks": {
+        "grid_network_5_5": -48.1438095238095
+      }
+    },
+    {
+      "completed_updates": 157,
+      "reward": -52.61793650793649,
+      "networks": {
+        "grid_network_5_5": -52.61793650793649
+      }
+    },
+    {
+      "completed_updates": 158,
+      "reward": -51.076666666666675,
+      "networks": {
+        "grid_network_5_5": -51.076666666666675
+      }
+    },
+    {
+      "completed_updates": 159,
+      "reward": -51.17873015873016,
+      "networks": {
+        "grid_network_5_5": -51.17873015873016
+      }
+    },
+    {
+      "completed_updates": 160,
+      "reward": -51.93777777777777,
+      "networks": {
+        "grid_network_5_5": -51.93777777777777
+      }
+    },
+    {
+      "completed_updates": 161,
+      "reward": -51.20507936507937,
+      "networks": {
+        "grid_network_5_5": -51.20507936507937
+      }
+    },
+    {
+      "completed_updates": 162,
+      "reward": -50.46238095238093,
+      "networks": {
+        "grid_network_5_5": -50.46238095238093
+      }
+    },
+    {
+      "completed_updates": 163,
+      "reward": -50.145238095238106,
+      "networks": {
+        "grid_network_5_5": -50.145238095238106
+      }
+    },
+    {
+      "completed_updates": 164,
+      "reward": -57.54301587301588,
+      "networks": {
+        "grid_network_5_5": -57.54301587301588
+      }
+    },
+    {
+      "completed_updates": 165,
+      "reward": -50.39365079365081,
+      "networks": {
+        "grid_network_5_5": -50.39365079365081
+      }
+    },
+    {
+      "completed_updates": 166,
+      "reward": -54.728253968253945,
+      "networks": {
+        "grid_network_5_5": -54.728253968253945
+      }
+    },
+    {
+      "completed_updates": 167,
+      "reward": -49.12507936507938,
+      "networks": {
+        "grid_network_5_5": -49.12507936507938
+      }
+    },
+    {
+      "completed_updates": 168,
+      "reward": -50.06539682539684,
+      "networks": {
+        "grid_network_5_5": -50.06539682539684
+      }
+    },
+    {
+      "completed_updates": 169,
+      "reward": -53.159682539682535,
+      "networks": {
+        "grid_network_5_5": -53.159682539682535
+      }
+    },
+    {
+      "completed_updates": 170,
+      "reward": -51.13714285714286,
+      "networks": {
+        "grid_network_5_5": -51.13714285714286
+      }
+    },
+    {
+      "completed_updates": 171,
+      "reward": -52.67222222222222,
+      "networks": {
+        "grid_network_5_5": -52.67222222222222
+      }
+    },
+    {
+      "completed_updates": 172,
+      "reward": -49.99031746031747,
+      "networks": {
+        "grid_network_5_5": -49.99031746031747
+      }
+    },
+    {
+      "completed_updates": 173,
+      "reward": -46.22555555555555,
+      "networks": {
+        "grid_network_5_5": -46.22555555555555
+      }
+    },
+    {
+      "completed_updates": 174,
+      "reward": -50.94888888888889,
+      "networks": {
+        "grid_network_5_5": -50.94888888888889
+      }
+    },
+    {
+      "completed_updates": 175,
+      "reward": -52.58253968253968,
+      "networks": {
+        "grid_network_5_5": -52.58253968253968
+      }
+    },
+    {
+      "completed_updates": 176,
+      "reward": -48.125873015873005,
+      "networks": {
+        "grid_network_5_5": -48.125873015873005
+      }
+    },
+    {
+      "completed_updates": 177,
+      "reward": -47.709047619047624,
+      "networks": {
+        "grid_network_5_5": -47.709047619047624
+      }
+    },
+    {
+      "completed_updates": 178,
+      "reward": -47.83126984126985,
+      "networks": {
+        "grid_network_5_5": -47.83126984126985
+      }
+    },
+    {
+      "completed_updates": 179,
+      "reward": -47.9384126984127,
+      "networks": {
+        "grid_network_5_5": -47.9384126984127
+      }
+    },
+    {
+      "completed_updates": 180,
+      "reward": -51.59190476190474,
+      "networks": {
+        "grid_network_5_5": -51.59190476190474
+      }
+    },
+    {
+      "completed_updates": 181,
+      "reward": -47.23857142857144,
+      "networks": {
+        "grid_network_5_5": -47.23857142857144
+      }
+    },
+    {
+      "completed_updates": 182,
+      "reward": -47.84015873015872,
+      "networks": {
+        "grid_network_5_5": -47.84015873015872
+      }
+    },
+    {
+      "completed_updates": 183,
+      "reward": -52.02507936507936,
+      "networks": {
+        "grid_network_5_5": -52.02507936507936
+      }
+    },
+    {
+      "completed_updates": 184,
+      "reward": -50.31380952380952,
+      "networks": {
+        "grid_network_5_5": -50.31380952380952
+      }
+    },
+    {
+      "completed_updates": 185,
+      "reward": -45.64523809523809,
+      "networks": {
+        "grid_network_5_5": -45.64523809523809
+      }
+    },
+    {
+      "completed_updates": 186,
+      "reward": -44.335555555555544,
+      "networks": {
+        "grid_network_5_5": -44.335555555555544
+      }
+    },
+    {
+      "completed_updates": 187,
+      "reward": -47.3368253968254,
+      "networks": {
+        "grid_network_5_5": -47.3368253968254
+      }
+    },
+    {
+      "completed_updates": 188,
+      "reward": -46.520634920634926,
+      "networks": {
+        "grid_network_5_5": -46.520634920634926
+      }
+    },
+    {
+      "completed_updates": 189,
+      "reward": -48.533492063492055,
+      "networks": {
+        "grid_network_5_5": -48.533492063492055
+      }
+    },
+    {
+      "completed_updates": 190,
+      "reward": -55.81,
+      "networks": {
+        "grid_network_5_5": -55.81
+      }
+    },
+    {
+      "completed_updates": 191,
+      "reward": -49.35301587301586,
+      "networks": {
+        "grid_network_5_5": -49.35301587301586
+      }
+    },
+    {
+      "completed_updates": 192,
+      "reward": -47.453015873015865,
+      "networks": {
+        "grid_network_5_5": -47.453015873015865
+      }
+    },
+    {
+      "completed_updates": 193,
+      "reward": -44.79380952380953,
+      "networks": {
+        "grid_network_5_5": -44.79380952380953
+      }
+    },
+    {
+      "completed_updates": 194,
+      "reward": -47.52968253968254,
+      "networks": {
+        "grid_network_5_5": -47.52968253968254
+      }
+    },
+    {
+      "completed_updates": 195,
+      "reward": -46.96809523809524,
+      "networks": {
+        "grid_network_5_5": -46.96809523809524
+      }
+    },
+    {
+      "completed_updates": 196,
+      "reward": -46.955396825396825,
+      "networks": {
+        "grid_network_5_5": -46.955396825396825
+      }
+    },
+    {
+      "completed_updates": 197,
+      "reward": -44.21857142857144,
+      "networks": {
+        "grid_network_5_5": -44.21857142857144
+      }
+    },
+    {
+      "completed_updates": 198,
+      "reward": -47.94047619047618,
+      "networks": {
+        "grid_network_5_5": -47.94047619047618
+      }
+    },
+    {
+      "completed_updates": 199,
+      "reward": -49.15031746031747,
+      "networks": {
+        "grid_network_5_5": -49.15031746031747
+      }
+    },
+    {
+      "completed_updates": 200,
+      "reward": -48.52301587301587,
+      "networks": {
+        "grid_network_5_5": -48.52301587301587
+      }
+    },
+    {
+      "completed_updates": 201,
+      "reward": -45.977142857142844,
+      "networks": {
+        "grid_network_5_5": -45.977142857142844
+      }
+    },
+    {
+      "completed_updates": 202,
+      "reward": -49.83539682539682,
+      "networks": {
+        "grid_network_5_5": -49.83539682539682
+      }
+    },
+    {
+      "completed_updates": 203,
+      "reward": -47.131746031746026,
+      "networks": {
+        "grid_network_5_5": -47.131746031746026
+      }
+    },
+    {
+      "completed_updates": 204,
+      "reward": -48.55984126984128,
+      "networks": {
+        "grid_network_5_5": -48.55984126984128
+      }
+    },
+    {
+      "completed_updates": 205,
+      "reward": -46.3261904761905,
+      "networks": {
+        "grid_network_5_5": -46.3261904761905
+      }
+    },
+    {
+      "completed_updates": 206,
+      "reward": -48.73650793650794,
+      "networks": {
+        "grid_network_5_5": -48.73650793650794
+      }
+    },
+    {
+      "completed_updates": 207,
+      "reward": -46.99206349206349,
+      "networks": {
+        "grid_network_5_5": -46.99206349206349
+      }
+    },
+    {
+      "completed_updates": 208,
+      "reward": -46.0120634920635,
+      "networks": {
+        "grid_network_5_5": -46.0120634920635
+      }
+    },
+    {
+      "completed_updates": 209,
+      "reward": -45.46158730158731,
+      "networks": {
+        "grid_network_5_5": -45.46158730158731
+      }
+    },
+    {
+      "completed_updates": 210,
+      "reward": -50.247619047619025,
+      "networks": {
+        "grid_network_5_5": -50.247619047619025
+      }
+    },
+    {
+      "completed_updates": 211,
+      "reward": -47.62063492063492,
+      "networks": {
+        "grid_network_5_5": -47.62063492063492
+      }
+    },
+    {
+      "completed_updates": 212,
+      "reward": -51.483015873015866,
+      "networks": {
+        "grid_network_5_5": -51.483015873015866
+      }
+    },
+    {
+      "completed_updates": 213,
+      "reward": -49.01619047619047,
+      "networks": {
+        "grid_network_5_5": -49.01619047619047
+      }
+    },
+    {
+      "completed_updates": 214,
+      "reward": -47.89317460317461,
+      "networks": {
+        "grid_network_5_5": -47.89317460317461
+      }
+    },
+    {
+      "completed_updates": 215,
+      "reward": -47.13333333333332,
+      "networks": {
+        "grid_network_5_5": -47.13333333333332
+      }
+    },
+    {
+      "completed_updates": 216,
+      "reward": -49.30507936507937,
+      "networks": {
+        "grid_network_5_5": -49.30507936507937
+      }
+    },
+    {
+      "completed_updates": 217,
+      "reward": -53.58698412698411,
+      "networks": {
+        "grid_network_5_5": -53.58698412698411
+      }
+    },
+    {
+      "completed_updates": 218,
+      "reward": -53.01888888888888,
+      "networks": {
+        "grid_network_5_5": -53.01888888888888
+      }
+    },
+    {
+      "completed_updates": 219,
+      "reward": -48.92317460317461,
+      "networks": {
+        "grid_network_5_5": -48.92317460317461
+      }
+    },
+    {
+      "completed_updates": 220,
+      "reward": -47.13984126984128,
+      "networks": {
+        "grid_network_5_5": -47.13984126984128
+      }
+    },
+    {
+      "completed_updates": 221,
+      "reward": -47.27634920634922,
+      "networks": {
+        "grid_network_5_5": -47.27634920634922
+      }
+    },
+    {
+      "completed_updates": 222,
+      "reward": -51.84730158730159,
+      "networks": {
+        "grid_network_5_5": -51.84730158730159
+      }
+    },
+    {
+      "completed_updates": 223,
+      "reward": -44.816349206349194,
+      "networks": {
+        "grid_network_5_5": -44.816349206349194
+      }
+    },
+    {
+      "completed_updates": 224,
+      "reward": -49.40047619047618,
+      "networks": {
+        "grid_network_5_5": -49.40047619047618
+      }
+    },
+    {
+      "completed_updates": 225,
+      "reward": -46.62380952380952,
+      "networks": {
+        "grid_network_5_5": -46.62380952380952
+      }
+    },
+    {
+      "completed_updates": 226,
+      "reward": -46.09333333333334,
+      "networks": {
+        "grid_network_5_5": -46.09333333333334
+      }
+    },
+    {
+      "completed_updates": 227,
+      "reward": -50.35746031746032,
+      "networks": {
+        "grid_network_5_5": -50.35746031746032
+      }
+    },
+    {
+      "completed_updates": 228,
+      "reward": -47.58190476190478,
+      "networks": {
+        "grid_network_5_5": -47.58190476190478
+      }
+    },
+    {
+      "completed_updates": 229,
+      "reward": -47.13904761904763,
+      "networks": {
+        "grid_network_5_5": -47.13904761904763
+      }
+    },
+    {
+      "completed_updates": 230,
+      "reward": -41.58063492063492,
+      "networks": {
+        "grid_network_5_5": -41.58063492063492
+      }
+    },
+    {
+      "completed_updates": 231,
+      "reward": -47.606666666666676,
+      "networks": {
+        "grid_network_5_5": -47.606666666666676
+      }
+    },
+    {
+      "completed_updates": 232,
+      "reward": -43.01555555555555,
+      "networks": {
+        "grid_network_5_5": -43.01555555555555
+      }
+    },
+    {
+      "completed_updates": 233,
+      "reward": -47.279047619047624,
+      "networks": {
+        "grid_network_5_5": -47.279047619047624
+      }
+    },
+    {
+      "completed_updates": 234,
+      "reward": -47.39460317460317,
+      "networks": {
+        "grid_network_5_5": -47.39460317460317
+      }
+    },
+    {
+      "completed_updates": 235,
+      "reward": -51.07984126984127,
+      "networks": {
+        "grid_network_5_5": -51.07984126984127
+      }
+    },
+    {
+      "completed_updates": 236,
+      "reward": -48.547936507936505,
+      "networks": {
+        "grid_network_5_5": -48.547936507936505
+      }
+    },
+    {
+      "completed_updates": 237,
+      "reward": -46.73984126984127,
+      "networks": {
+        "grid_network_5_5": -46.73984126984127
+      }
+    },
+    {
+      "completed_updates": 238,
+      "reward": -45.86365079365081,
+      "networks": {
+        "grid_network_5_5": -45.86365079365081
+      }
+    },
+    {
+      "completed_updates": 239,
+      "reward": -46.70285714285715,
+      "networks": {
+        "grid_network_5_5": -46.70285714285715
+      }
+    },
+    {
+      "completed_updates": 240,
+      "reward": -46.56825396825398,
+      "networks": {
+        "grid_network_5_5": -46.56825396825398
+      }
+    },
+    {
+      "completed_updates": 241,
+      "reward": -47.49968253968253,
+      "networks": {
+        "grid_network_5_5": -47.49968253968253
+      }
+    },
+    {
+      "completed_updates": 242,
+      "reward": -46.55857142857142,
+      "networks": {
+        "grid_network_5_5": -46.55857142857142
+      }
+    },
+    {
+      "completed_updates": 243,
+      "reward": -43.68507936507937,
+      "networks": {
+        "grid_network_5_5": -43.68507936507937
+      }
+    },
+    {
+      "completed_updates": 244,
+      "reward": -42.69142857142856,
+      "networks": {
+        "grid_network_5_5": -42.69142857142856
+      }
+    },
+    {
+      "completed_updates": 245,
+      "reward": -43.01428571428573,
+      "networks": {
+        "grid_network_5_5": -43.01428571428573
+      }
+    },
+    {
+      "completed_updates": 246,
+      "reward": -42.48571428571429,
+      "networks": {
+        "grid_network_5_5": -42.48571428571429
+      }
+    },
+    {
+      "completed_updates": 247,
+      "reward": -50.50793650793653,
+      "networks": {
+        "grid_network_5_5": -50.50793650793653
+      }
+    },
+    {
+      "completed_updates": 248,
+      "reward": -45.93714285714285,
+      "networks": {
+        "grid_network_5_5": -45.93714285714285
+      }
+    },
+    {
+      "completed_updates": 249,
+      "reward": -50.08714285714286,
+      "networks": {
+        "grid_network_5_5": -50.08714285714286
+      }
+    },
+    {
+      "completed_updates": 250,
+      "reward": -47.432063492063484,
+      "networks": {
+        "grid_network_5_5": -47.432063492063484
+      }
+    },
+    {
+      "completed_updates": 251,
+      "reward": -48.35253968253969,
+      "networks": {
+        "grid_network_5_5": -48.35253968253969
+      }
+    },
+    {
+      "completed_updates": 252,
+      "reward": -50.48,
+      "networks": {
+        "grid_network_5_5": -50.48
+      }
+    },
+    {
+      "completed_updates": 253,
+      "reward": -51.06063492063492,
+      "networks": {
+        "grid_network_5_5": -51.06063492063492
+      }
+    },
+    {
+      "completed_updates": 254,
+      "reward": -46.57079365079364,
+      "networks": {
+        "grid_network_5_5": -46.57079365079364
+      }
+    },
+    {
+      "completed_updates": 255,
+      "reward": -48.79555555555555,
+      "networks": {
+        "grid_network_5_5": -48.79555555555555
+      }
+    },
+    {
+      "completed_updates": 256,
+      "reward": -51.79380952380952,
+      "networks": {
+        "grid_network_5_5": -51.79380952380952
+      }
+    },
+    {
+      "completed_updates": 257,
+      "reward": -50.422698412698416,
+      "networks": {
+        "grid_network_5_5": -50.422698412698416
+      }
+    },
+    {
+      "completed_updates": 258,
+      "reward": -48.913650793650795,
+      "networks": {
+        "grid_network_5_5": -48.913650793650795
+      }
+    },
+    {
+      "completed_updates": 259,
+      "reward": -49.17396825396824,
+      "networks": {
+        "grid_network_5_5": -49.17396825396824
+      }
+    },
+    {
+      "completed_updates": 260,
+      "reward": -49.13904761904764,
+      "networks": {
+        "grid_network_5_5": -49.13904761904764
+      }
+    },
+    {
+      "completed_updates": 261,
+      "reward": -51.79301587301589,
+      "networks": {
+        "grid_network_5_5": -51.79301587301589
+      }
+    },
+    {
+      "completed_updates": 262,
+      "reward": -52.74301587301587,
+      "networks": {
+        "grid_network_5_5": -52.74301587301587
+      }
+    },
+    {
+      "completed_updates": 263,
+      "reward": -48.50650793650792,
+      "networks": {
+        "grid_network_5_5": -48.50650793650792
+      }
+    },
+    {
+      "completed_updates": 264,
+      "reward": -47.458730158730155,
+      "networks": {
+        "grid_network_5_5": -47.458730158730155
+      }
+    },
+    {
+      "completed_updates": 265,
+      "reward": -49.04777777777778,
+      "networks": {
+        "grid_network_5_5": -49.04777777777778
+      }
+    },
+    {
+      "completed_updates": 266,
+      "reward": -45.7642857142857,
+      "networks": {
+        "grid_network_5_5": -45.7642857142857
+      }
+    },
+    {
+      "completed_updates": 267,
+      "reward": -49.16539682539681,
+      "networks": {
+        "grid_network_5_5": -49.16539682539681
+      }
+    },
+    {
+      "completed_updates": 268,
+      "reward": -54.2931746031746,
+      "networks": {
+        "grid_network_5_5": -54.2931746031746
+      }
+    },
+    {
+      "completed_updates": 269,
+      "reward": -47.91539682539683,
+      "networks": {
+        "grid_network_5_5": -47.91539682539683
+      }
+    },
+    {
+      "completed_updates": 270,
+      "reward": -51.49809523809524,
+      "networks": {
+        "grid_network_5_5": -51.49809523809524
+      }
+    },
+    {
+      "completed_updates": 271,
+      "reward": -47.63714285714286,
+      "networks": {
+        "grid_network_5_5": -47.63714285714286
+      }
+    },
+    {
+      "completed_updates": 272,
+      "reward": -50.46063492063491,
+      "networks": {
+        "grid_network_5_5": -50.46063492063491
+      }
+    },
+    {
+      "completed_updates": 273,
+      "reward": -47.594444444444456,
+      "networks": {
+        "grid_network_5_5": -47.594444444444456
+      }
+    },
+    {
+      "completed_updates": 274,
+      "reward": -47.5826984126984,
+      "networks": {
+        "grid_network_5_5": -47.5826984126984
+      }
+    },
+    {
+      "completed_updates": 275,
+      "reward": -47.82825396825397,
+      "networks": {
+        "grid_network_5_5": -47.82825396825397
+      }
+    },
+    {
+      "completed_updates": 276,
+      "reward": -47.069999999999986,
+      "networks": {
+        "grid_network_5_5": -47.069999999999986
+      }
+    },
+    {
+      "completed_updates": 277,
+      "reward": -48.637142857142855,
+      "networks": {
+        "grid_network_5_5": -48.637142857142855
+      }
+    },
+    {
+      "completed_updates": 278,
+      "reward": -47.772380952380956,
+      "networks": {
+        "grid_network_5_5": -47.772380952380956
+      }
+    },
+    {
+      "completed_updates": 279,
+      "reward": -50.54984126984126,
+      "networks": {
+        "grid_network_5_5": -50.54984126984126
+      }
+    },
+    {
+      "completed_updates": 280,
+      "reward": -48.236190476190465,
+      "networks": {
+        "grid_network_5_5": -48.236190476190465
+      }
+    },
+    {
+      "completed_updates": 281,
+      "reward": -46.10095238095237,
+      "networks": {
+        "grid_network_5_5": -46.10095238095237
+      }
+    },
+    {
+      "completed_updates": 282,
+      "reward": -53.11841269841269,
+      "networks": {
+        "grid_network_5_5": -53.11841269841269
+      }
+    },
+    {
+      "completed_updates": 283,
+      "reward": -46.561746031746026,
+      "networks": {
+        "grid_network_5_5": -46.561746031746026
+      }
+    },
+    {
+      "completed_updates": 284,
+      "reward": -51.03539682539684,
+      "networks": {
+        "grid_network_5_5": -51.03539682539684
+      }
+    },
+    {
+      "completed_updates": 285,
+      "reward": -48.26730158730158,
+      "networks": {
+        "grid_network_5_5": -48.26730158730158
+      }
+    },
+    {
+      "completed_updates": 286,
+      "reward": -46.82952380952383,
+      "networks": {
+        "grid_network_5_5": -46.82952380952383
+      }
+    },
+    {
+      "completed_updates": 287,
+      "reward": -48.05333333333334,
+      "networks": {
+        "grid_network_5_5": -48.05333333333334
+      }
+    },
+    {
+      "completed_updates": 288,
+      "reward": -47.101746031746025,
+      "networks": {
+        "grid_network_5_5": -47.101746031746025
+      }
+    },
+    {
+      "completed_updates": 289,
+      "reward": -46.41777777777779,
+      "networks": {
+        "grid_network_5_5": -46.41777777777779
+      }
+    },
+    {
+      "completed_updates": 290,
+      "reward": -44.26095238095238,
+      "networks": {
+        "grid_network_5_5": -44.26095238095238
+      }
+    },
+    {
+      "completed_updates": 291,
+      "reward": -45.50349206349207,
+      "networks": {
+        "grid_network_5_5": -45.50349206349207
+      }
+    },
+    {
+      "completed_updates": 292,
+      "reward": -49.272539682539694,
+      "networks": {
+        "grid_network_5_5": -49.272539682539694
+      }
+    },
+    {
+      "completed_updates": 293,
+      "reward": -51.125873015873005,
+      "networks": {
+        "grid_network_5_5": -51.125873015873005
+      }
+    },
+    {
+      "completed_updates": 294,
+      "reward": -44.66587301587301,
+      "networks": {
+        "grid_network_5_5": -44.66587301587301
+      }
+    },
+    {
+      "completed_updates": 295,
+      "reward": -47.5679365079365,
+      "networks": {
+        "grid_network_5_5": -47.5679365079365
+      }
+    },
+    {
+      "completed_updates": 296,
+      "reward": -52.2152380952381,
+      "networks": {
+        "grid_network_5_5": -52.2152380952381
+      }
+    },
+    {
+      "completed_updates": 297,
+      "reward": -48.40761904761904,
+      "networks": {
+        "grid_network_5_5": -48.40761904761904
+      }
+    },
+    {
+      "completed_updates": 298,
+      "reward": -47.86047619047619,
+      "networks": {
+        "grid_network_5_5": -47.86047619047619
+      }
+    },
+    {
+      "completed_updates": 299,
+      "reward": -46.87317460317459,
+      "networks": {
+        "grid_network_5_5": -46.87317460317459
+      }
+    },
+    {
+      "completed_updates": 300,
+      "reward": -50.19920634920634,
+      "networks": {
+        "grid_network_5_5": -50.19920634920634
+      }
+    },
+    {
+      "completed_updates": 301,
+      "reward": -43.9547619047619,
+      "networks": {
+        "grid_network_5_5": -43.9547619047619
+      }
+    },
+    {
+      "completed_updates": 302,
+      "reward": -47.221746031746044,
+      "networks": {
+        "grid_network_5_5": -47.221746031746044
+      }
+    },
+    {
+      "completed_updates": 303,
+      "reward": -45.770634920634926,
+      "networks": {
+        "grid_network_5_5": -45.770634920634926
+      }
+    },
+    {
+      "completed_updates": 304,
+      "reward": -43.55126984126985,
+      "networks": {
+        "grid_network_5_5": -43.55126984126985
+      }
+    },
+    {
+      "completed_updates": 305,
+      "reward": -45.720793650793645,
+      "networks": {
+        "grid_network_5_5": -45.720793650793645
+      }
+    },
+    {
+      "completed_updates": 306,
+      "reward": -46.92047619047619,
+      "networks": {
+        "grid_network_5_5": -46.92047619047619
+      }
+    },
+    {
+      "completed_updates": 307,
+      "reward": -43.50761904761905,
+      "networks": {
+        "grid_network_5_5": -43.50761904761905
+      }
+    },
+    {
+      "completed_updates": 308,
+      "reward": -46.903809523809535,
+      "networks": {
+        "grid_network_5_5": -46.903809523809535
+      }
+    },
+    {
+      "completed_updates": 309,
+      "reward": -44.55920634920636,
+      "networks": {
+        "grid_network_5_5": -44.55920634920636
+      }
+    },
+    {
+      "completed_updates": 310,
+      "reward": -45.95634920634922,
+      "networks": {
+        "grid_network_5_5": -45.95634920634922
+      }
+    },
+    {
+      "completed_updates": 311,
+      "reward": -48.34492063492064,
+      "networks": {
+        "grid_network_5_5": -48.34492063492064
+      }
+    },
+    {
+      "completed_updates": 312,
+      "reward": -47.170793650793655,
+      "networks": {
+        "grid_network_5_5": -47.170793650793655
+      }
+    },
+    {
+      "completed_updates": 313,
+      "reward": -46.123333333333335,
+      "networks": {
+        "grid_network_5_5": -46.123333333333335
+      }
+    },
+    {
+      "completed_updates": 314,
+      "reward": -48.129999999999995,
+      "networks": {
+        "grid_network_5_5": -48.129999999999995
+      }
+    },
+    {
+      "completed_updates": 315,
+      "reward": -44.64984126984127,
+      "networks": {
+        "grid_network_5_5": -44.64984126984127
+      }
+    },
+    {
+      "completed_updates": 316,
+      "reward": -48.74174603174603,
+      "networks": {
+        "grid_network_5_5": -48.74174603174603
+      }
+    },
+    {
+      "completed_updates": 317,
+      "reward": -45.38539682539683,
+      "networks": {
+        "grid_network_5_5": -45.38539682539683
+      }
+    },
+    {
+      "completed_updates": 318,
+      "reward": -44.14857142857142,
+      "networks": {
+        "grid_network_5_5": -44.14857142857142
+      }
+    },
+    {
+      "completed_updates": 319,
+      "reward": -44.603015873015885,
+      "networks": {
+        "grid_network_5_5": -44.603015873015885
+      }
+    },
+    {
+      "completed_updates": 320,
+      "reward": -48.05825396825397,
+      "networks": {
+        "grid_network_5_5": -48.05825396825397
+      }
+    },
+    {
+      "completed_updates": 321,
+      "reward": -44.324444444444445,
+      "networks": {
+        "grid_network_5_5": -44.324444444444445
+      }
+    },
+    {
+      "completed_updates": 322,
+      "reward": -43.97666666666668,
+      "networks": {
+        "grid_network_5_5": -43.97666666666668
+      }
+    },
+    {
+      "completed_updates": 323,
+      "reward": -46.15285714285713,
+      "networks": {
+        "grid_network_5_5": -46.15285714285713
+      }
+    },
+    {
+      "completed_updates": 324,
+      "reward": -44.21507936507938,
+      "networks": {
+        "grid_network_5_5": -44.21507936507938
+      }
+    },
+    {
+      "completed_updates": 325,
+      "reward": -46.5679365079365,
+      "networks": {
+        "grid_network_5_5": -46.5679365079365
+      }
+    },
+    {
+      "completed_updates": 326,
+      "reward": -46.38285714285714,
+      "networks": {
+        "grid_network_5_5": -46.38285714285714
+      }
+    },
+    {
+      "completed_updates": 327,
+      "reward": -50.689365079365096,
+      "networks": {
+        "grid_network_5_5": -50.689365079365096
+      }
+    },
+    {
+      "completed_updates": 328,
+      "reward": -42.85396825396827,
+      "networks": {
+        "grid_network_5_5": -42.85396825396827
+      }
+    },
+    {
+      "completed_updates": 329,
+      "reward": -45.741587301587295,
+      "networks": {
+        "grid_network_5_5": -45.741587301587295
+      }
+    },
+    {
+      "completed_updates": 330,
+      "reward": -43.19396825396825,
+      "networks": {
+        "grid_network_5_5": -43.19396825396825
+      }
+    },
+    {
+      "completed_updates": 331,
+      "reward": -43.272380952380956,
+      "networks": {
+        "grid_network_5_5": -43.272380952380956
+      }
+    },
+    {
+      "completed_updates": 332,
+      "reward": -44.80952380952383,
+      "networks": {
+        "grid_network_5_5": -44.80952380952383
+      }
+    },
+    {
+      "completed_updates": 333,
+      "reward": -44.1811111111111,
+      "networks": {
+        "grid_network_5_5": -44.1811111111111
+      }
+    },
+    {
+      "completed_updates": 334,
+      "reward": -46.04539682539683,
+      "networks": {
+        "grid_network_5_5": -46.04539682539683
+      }
+    },
+    {
+      "completed_updates": 335,
+      "reward": -49.478571428571435,
+      "networks": {
+        "grid_network_5_5": -49.478571428571435
+      }
+    },
+    {
+      "completed_updates": 336,
+      "reward": -44.77666666666669,
+      "networks": {
+        "grid_network_5_5": -44.77666666666669
+      }
+    },
+    {
+      "completed_updates": 337,
+      "reward": -48.709365079365085,
+      "networks": {
+        "grid_network_5_5": -48.709365079365085
+      }
+    },
+    {
+      "completed_updates": 338,
+      "reward": -46.35825396825396,
+      "networks": {
+        "grid_network_5_5": -46.35825396825396
+      }
+    },
+    {
+      "completed_updates": 339,
+      "reward": -47.09142857142856,
+      "networks": {
+        "grid_network_5_5": -47.09142857142856
+      }
+    },
+    {
+      "completed_updates": 340,
+      "reward": -45.79047619047619,
+      "networks": {
+        "grid_network_5_5": -45.79047619047619
+      }
+    },
+    {
+      "completed_updates": 341,
+      "reward": -45.05190476190476,
+      "networks": {
+        "grid_network_5_5": -45.05190476190476
+      }
+    },
+    {
+      "completed_updates": 342,
+      "reward": -44.881428571428565,
+      "networks": {
+        "grid_network_5_5": -44.881428571428565
+      }
+    },
+    {
+      "completed_updates": 343,
+      "reward": -46.76777777777778,
+      "networks": {
+        "grid_network_5_5": -46.76777777777778
+      }
+    },
+    {
+      "completed_updates": 344,
+      "reward": -46.47619047619046,
+      "networks": {
+        "grid_network_5_5": -46.47619047619046
+      }
+    },
+    {
+      "completed_updates": 345,
+      "reward": -47.239841269841264,
+      "networks": {
+        "grid_network_5_5": -47.239841269841264
+      }
+    },
+    {
+      "completed_updates": 346,
+      "reward": -45.2668253968254,
+      "networks": {
+        "grid_network_5_5": -45.2668253968254
+      }
+    },
+    {
+      "completed_updates": 347,
+      "reward": -44.15396825396826,
+      "networks": {
+        "grid_network_5_5": -44.15396825396826
+      }
+    },
+    {
+      "completed_updates": 348,
+      "reward": -45.0536507936508,
+      "networks": {
+        "grid_network_5_5": -45.0536507936508
+      }
+    },
+    {
+      "completed_updates": 349,
+      "reward": -44.161428571428566,
+      "networks": {
+        "grid_network_5_5": -44.161428571428566
+      }
+    },
+    {
+      "completed_updates": 350,
+      "reward": -45.26888888888889,
+      "networks": {
+        "grid_network_5_5": -45.26888888888889
+      }
+    },
+    {
+      "completed_updates": 351,
+      "reward": -47.77873015873016,
+      "networks": {
+        "grid_network_5_5": -47.77873015873016
+      }
+    },
+    {
+      "completed_updates": 352,
+      "reward": -45.10698412698414,
+      "networks": {
+        "grid_network_5_5": -45.10698412698414
+      }
+    },
+    {
+      "completed_updates": 353,
+      "reward": -45.077301587301584,
+      "networks": {
+        "grid_network_5_5": -45.077301587301584
+      }
+    },
+    {
+      "completed_updates": 354,
+      "reward": -46.56238095238094,
+      "networks": {
+        "grid_network_5_5": -46.56238095238094
+      }
+    },
+    {
+      "completed_updates": 355,
+      "reward": -42.027936507936516,
+      "networks": {
+        "grid_network_5_5": -42.027936507936516
+      }
+    },
+    {
+      "completed_updates": 356,
+      "reward": -47.39539682539682,
+      "networks": {
+        "grid_network_5_5": -47.39539682539682
+      }
+    },
+    {
+      "completed_updates": 357,
+      "reward": -46.307619047619056,
+      "networks": {
+        "grid_network_5_5": -46.307619047619056
+      }
+    },
+    {
+      "completed_updates": 358,
+      "reward": -45.89714285714286,
+      "networks": {
+        "grid_network_5_5": -45.89714285714286
+      }
+    },
+    {
+      "completed_updates": 359,
+      "reward": -45.405238095238076,
+      "networks": {
+        "grid_network_5_5": -45.405238095238076
+      }
+    },
+    {
+      "completed_updates": 360,
+      "reward": -49.154126984127,
+      "networks": {
+        "grid_network_5_5": -49.154126984127
+      }
+    },
+    {
+      "completed_updates": 361,
+      "reward": -45.677936507936494,
+      "networks": {
+        "grid_network_5_5": -45.677936507936494
+      }
+    },
+    {
+      "completed_updates": 362,
+      "reward": -46.34825396825398,
+      "networks": {
+        "grid_network_5_5": -46.34825396825398
+      }
+    },
+    {
+      "completed_updates": 363,
+      "reward": -48.06920634920635,
+      "networks": {
+        "grid_network_5_5": -48.06920634920635
+      }
+    },
+    {
+      "completed_updates": 364,
+      "reward": -46.93222222222221,
+      "networks": {
+        "grid_network_5_5": -46.93222222222221
+      }
+    },
+    {
+      "completed_updates": 365,
+      "reward": -44.737619047619056,
+      "networks": {
+        "grid_network_5_5": -44.737619047619056
+      }
+    },
+    {
+      "completed_updates": 366,
+      "reward": -42.9163492063492,
+      "networks": {
+        "grid_network_5_5": -42.9163492063492
+      }
+    },
+    {
+      "completed_updates": 367,
+      "reward": -45.25142857142857,
+      "networks": {
+        "grid_network_5_5": -45.25142857142857
+      }
+    },
+    {
+      "completed_updates": 368,
+      "reward": -40.93761904761903,
+      "networks": {
+        "grid_network_5_5": -40.93761904761903
+      }
+    },
+    {
+      "completed_updates": 369,
+      "reward": -49.207142857142856,
+      "networks": {
+        "grid_network_5_5": -49.207142857142856
+      }
+    },
+    {
+      "completed_updates": 370,
+      "reward": -43.58079365079365,
+      "networks": {
+        "grid_network_5_5": -43.58079365079365
+      }
+    },
+    {
+      "completed_updates": 371,
+      "reward": -44.74682539682539,
+      "networks": {
+        "grid_network_5_5": -44.74682539682539
+      }
+    },
+    {
+      "completed_updates": 372,
+      "reward": -42.47396825396827,
+      "networks": {
+        "grid_network_5_5": -42.47396825396827
+      }
+    },
+    {
+      "completed_updates": 373,
+      "reward": -45.09492063492064,
+      "networks": {
+        "grid_network_5_5": -45.09492063492064
+      }
+    },
+    {
+      "completed_updates": 374,
+      "reward": -43.6368253968254,
+      "networks": {
+        "grid_network_5_5": -43.6368253968254
+      }
+    },
+    {
+      "completed_updates": 375,
+      "reward": -45.783809523809545,
+      "networks": {
+        "grid_network_5_5": -45.783809523809545
+      }
+    },
+    {
+      "completed_updates": 376,
+      "reward": -43.59809523809523,
+      "networks": {
+        "grid_network_5_5": -43.59809523809523
+      }
+    },
+    {
+      "completed_updates": 377,
+      "reward": -47.80634920634921,
+      "networks": {
+        "grid_network_5_5": -47.80634920634921
+      }
+    },
+    {
+      "completed_updates": 378,
+      "reward": -43.726190476190474,
+      "networks": {
+        "grid_network_5_5": -43.726190476190474
+      }
+    },
+    {
+      "completed_updates": 379,
+      "reward": -48.302063492063496,
+      "networks": {
+        "grid_network_5_5": -48.302063492063496
+      }
+    },
+    {
+      "completed_updates": 380,
+      "reward": -46.44825396825397,
+      "networks": {
+        "grid_network_5_5": -46.44825396825397
+      }
+    },
+    {
+      "completed_updates": 381,
+      "reward": -42.799206349206344,
+      "networks": {
+        "grid_network_5_5": -42.799206349206344
+      }
+    },
+    {
+      "completed_updates": 382,
+      "reward": -43.313333333333354,
+      "networks": {
+        "grid_network_5_5": -43.313333333333354
+      }
+    },
+    {
+      "completed_updates": 383,
+      "reward": -44.599682539682526,
+      "networks": {
+        "grid_network_5_5": -44.599682539682526
+      }
+    },
+    {
+      "completed_updates": 384,
+      "reward": -47.022380952380935,
+      "networks": {
+        "grid_network_5_5": -47.022380952380935
+      }
+    },
+    {
+      "completed_updates": 385,
+      "reward": -50.427460317460316,
+      "networks": {
+        "grid_network_5_5": -50.427460317460316
+      }
+    },
+    {
+      "completed_updates": 386,
+      "reward": -42.84730158730159,
+      "networks": {
+        "grid_network_5_5": -42.84730158730159
+      }
+    },
+    {
+      "completed_updates": 387,
+      "reward": -44.68365079365079,
+      "networks": {
+        "grid_network_5_5": -44.68365079365079
+      }
+    },
+    {
+      "completed_updates": 388,
+      "reward": -44.58809523809524,
+      "networks": {
+        "grid_network_5_5": -44.58809523809524
+      }
+    },
+    {
+      "completed_updates": 389,
+      "reward": -45.118730158730166,
+      "networks": {
+        "grid_network_5_5": -45.118730158730166
+      }
+    },
+    {
+      "completed_updates": 390,
+      "reward": -46.069206349206354,
+      "networks": {
+        "grid_network_5_5": -46.069206349206354
+      }
+    },
+    {
+      "completed_updates": 391,
+      "reward": -46.42603174603175,
+      "networks": {
+        "grid_network_5_5": -46.42603174603175
+      }
+    },
+    {
+      "completed_updates": 392,
+      "reward": -45.30142857142857,
+      "networks": {
+        "grid_network_5_5": -45.30142857142857
+      }
+    },
+    {
+      "completed_updates": 393,
+      "reward": -44.047936507936505,
+      "networks": {
+        "grid_network_5_5": -44.047936507936505
+      }
+    },
+    {
+      "completed_updates": 394,
+      "reward": -49.13904761904761,
+      "networks": {
+        "grid_network_5_5": -49.13904761904761
+      }
+    },
+    {
+      "completed_updates": 395,
+      "reward": -43.75857142857143,
+      "networks": {
+        "grid_network_5_5": -43.75857142857143
+      }
+    },
+    {
+      "completed_updates": 396,
+      "reward": -42.65761904761904,
+      "networks": {
+        "grid_network_5_5": -42.65761904761904
+      }
+    },
+    {
+      "completed_updates": 397,
+      "reward": -43.09047619047618,
+      "networks": {
+        "grid_network_5_5": -43.09047619047618
+      }
+    },
+    {
+      "completed_updates": 398,
+      "reward": -45.74714285714284,
+      "networks": {
+        "grid_network_5_5": -45.74714285714284
+      }
+    },
+    {
+      "completed_updates": 399,
+      "reward": -44.46349206349205,
+      "networks": {
+        "grid_network_5_5": -44.46349206349205
+      }
+    },
+    {
+      "completed_updates": 400,
+      "reward": -43.42365079365078,
+      "networks": {
+        "grid_network_5_5": -43.42365079365078
+      }
+    }
+  ],
+  "validation": [
+    {
+      "completed_updates": 50,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 609.6060718601636,
+        "Queue Length": 2.5134211111111115,
+        "Trip Completion Rate": 0.8582777777777778
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 609.6060718601636,
+            "Queue Length": 2.5134211111111115,
+            "Trip Completion Rate": 0.8582777777777778
+          },
+          "episodes": [
+            {
+              "ATT": 578.3404717566729,
+              "Queue Length": 2.356311111111111,
+              "Trip Completion Rate": 0.895,
+              "seed": 22001,
+              "completed_vehicles": 3222
+            },
+            {
+              "ATT": 570.222290263319,
+              "Queue Length": 2.234698148148148,
+              "Trip Completion Rate": 0.9072222222222223,
+              "seed": 22002,
+              "completed_vehicles": 3266
+            },
+            {
+              "ATT": 582.7620405576679,
+              "Queue Length": 2.211648148148148,
+              "Trip Completion Rate": 0.8766666666666667,
+              "seed": 22003,
+              "completed_vehicles": 3156
+            },
+            {
+              "ATT": 668.7277936962751,
+              "Queue Length": 2.913181481481481,
+              "Trip Completion Rate": 0.7755555555555556,
+              "seed": 22004,
+              "completed_vehicles": 2792
+            },
+            {
+              "ATT": 647.9777630268835,
+              "Queue Length": 2.8512666666666666,
+              "Trip Completion Rate": 0.8369444444444445,
+              "seed": 22005,
+              "completed_vehicles": 3013
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 100,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 492.2640334289922,
+        "Queue Length": 1.8700933333333332,
+        "Trip Completion Rate": 0.9445
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 492.2640334289922,
+            "Queue Length": 1.8700933333333332,
+            "Trip Completion Rate": 0.9445
+          },
+          "episodes": [
+            {
+              "ATT": 509.35672186359807,
+              "Queue Length": 1.8874092592592593,
+              "Trip Completion Rate": 0.9897222222222222,
+              "seed": 22001,
+              "completed_vehicles": 3563
+            },
+            {
+              "ATT": 461.8365902010762,
+              "Queue Length": 1.5974796296296294,
+              "Trip Completion Rate": 0.9808333333333333,
+              "seed": 22002,
+              "completed_vehicles": 3531
+            },
+            {
+              "ATT": 541.5128712871287,
+              "Queue Length": 2.4915425925925927,
+              "Trip Completion Rate": 0.8416666666666667,
+              "seed": 22003,
+              "completed_vehicles": 3030
+            },
+            {
+              "ATT": 512.3540856031128,
+              "Queue Length": 1.9100703703703705,
+              "Trip Completion Rate": 0.9280555555555555,
+              "seed": 22004,
+              "completed_vehicles": 3341
+            },
+            {
+              "ATT": 436.25989819004525,
+              "Queue Length": 1.4639648148148146,
+              "Trip Completion Rate": 0.9822222222222222,
+              "seed": 22005,
+              "completed_vehicles": 3536
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 150,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 493.59748186390505,
+        "Queue Length": 1.7687585185185184,
+        "Trip Completion Rate": 0.9648333333333333
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 493.59748186390505,
+            "Queue Length": 1.7687585185185184,
+            "Trip Completion Rate": 0.9648333333333333
+          },
+          "episodes": [
+            {
+              "ATT": 435.23177723177724,
+              "Queue Length": 1.548238888888889,
+              "Trip Completion Rate": 1.0175,
+              "seed": 22001,
+              "completed_vehicles": 3663
+            },
+            {
+              "ATT": 515.7727272727273,
+              "Queue Length": 1.868501851851852,
+              "Trip Completion Rate": 0.9655555555555555,
+              "seed": 22002,
+              "completed_vehicles": 3476
+            },
+            {
+              "ATT": 495.9498308906426,
+              "Queue Length": 1.7844388888888887,
+              "Trip Completion Rate": 0.9855555555555555,
+              "seed": 22003,
+              "completed_vehicles": 3548
+            },
+            {
+              "ATT": 477.6066392479436,
+              "Queue Length": 1.6383703703703703,
+              "Trip Completion Rate": 0.9455555555555556,
+              "seed": 22004,
+              "completed_vehicles": 3404
+            },
+            {
+              "ATT": 543.4264346764347,
+              "Queue Length": 2.004242592592593,
+              "Trip Completion Rate": 0.91,
+              "seed": 22005,
+              "completed_vehicles": 3276
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 200,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 412.1844823257129,
+        "Queue Length": 1.4147744444444446,
+        "Trip Completion Rate": 1.0086666666666666
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 412.1844823257129,
+            "Queue Length": 1.4147744444444446,
+            "Trip Completion Rate": 1.0086666666666666
+          },
+          "episodes": [
+            {
+              "ATT": 458.08726958525347,
+              "Queue Length": 1.588948148148148,
+              "Trip Completion Rate": 0.9644444444444444,
+              "seed": 22001,
+              "completed_vehicles": 3472
+            },
+            {
+              "ATT": 432.4614107883817,
+              "Queue Length": 1.523777777777778,
+              "Trip Completion Rate": 1.0041666666666667,
+              "seed": 22002,
+              "completed_vehicles": 3615
+            },
+            {
+              "ATT": 374.9702139182237,
+              "Queue Length": 1.2152851851851851,
+              "Trip Completion Rate": 1.0258333333333334,
+              "seed": 22003,
+              "completed_vehicles": 3693
+            },
+            {
+              "ATT": 394.6945945945946,
+              "Queue Length": 1.363001851851852,
+              "Trip Completion Rate": 1.0277777777777777,
+              "seed": 22004,
+              "completed_vehicles": 3700
+            },
+            {
+              "ATT": 400.708922742111,
+              "Queue Length": 1.3828592592592592,
+              "Trip Completion Rate": 1.021111111111111,
+              "seed": 22005,
+              "completed_vehicles": 3676
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 250,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 387.18485325824105,
+        "Queue Length": 1.2728781481481481,
+        "Trip Completion Rate": 1.013611111111111
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 387.18485325824105,
+            "Queue Length": 1.2728781481481481,
+            "Trip Completion Rate": 1.013611111111111
+          },
+          "episodes": [
+            {
+              "ATT": 394.7963014850098,
+              "Queue Length": 1.272512962962963,
+              "Trip Completion Rate": 0.9913888888888889,
+              "seed": 22001,
+              "completed_vehicles": 3569
+            },
+            {
+              "ATT": 396.25214822771215,
+              "Queue Length": 1.3497481481481481,
+              "Trip Completion Rate": 1.0344444444444445,
+              "seed": 22002,
+              "completed_vehicles": 3724
+            },
+            {
+              "ATT": 376.2901234567901,
+              "Queue Length": 1.2127722222222221,
+              "Trip Completion Rate": 1.035,
+              "seed": 22003,
+              "completed_vehicles": 3726
+            },
+            {
+              "ATT": 411.1782857142857,
+              "Queue Length": 1.3983074074074073,
+              "Trip Completion Rate": 0.9722222222222222,
+              "seed": 22004,
+              "completed_vehicles": 3500
+            },
+            {
+              "ATT": 357.4074074074074,
+              "Queue Length": 1.1310499999999999,
+              "Trip Completion Rate": 1.035,
+              "seed": 22005,
+              "completed_vehicles": 3726
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 300,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 443.25914144878624,
+        "Queue Length": 1.557717037037037,
+        "Trip Completion Rate": 1.0016111111111112
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 443.25914144878624,
+            "Queue Length": 1.557717037037037,
+            "Trip Completion Rate": 1.0016111111111112
+          },
+          "episodes": [
+            {
+              "ATT": 517.2397137745975,
+              "Queue Length": 1.7991185185185183,
+              "Trip Completion Rate": 0.9316666666666666,
+              "seed": 22001,
+              "completed_vehicles": 3354
+            },
+            {
+              "ATT": 444.2908093278464,
+              "Queue Length": 1.5852185185185184,
+              "Trip Completion Rate": 1.0125,
+              "seed": 22002,
+              "completed_vehicles": 3645
+            },
+            {
+              "ATT": 431.8813048245614,
+              "Queue Length": 1.5304185185185186,
+              "Trip Completion Rate": 1.0133333333333334,
+              "seed": 22003,
+              "completed_vehicles": 3648
+            },
+            {
+              "ATT": 434.68927015250546,
+              "Queue Length": 1.5374388888888888,
+              "Trip Completion Rate": 1.02,
+              "seed": 22004,
+              "completed_vehicles": 3672
+            },
+            {
+              "ATT": 388.1946091644205,
+              "Queue Length": 1.3363907407407407,
+              "Trip Completion Rate": 1.0305555555555554,
+              "seed": 22005,
+              "completed_vehicles": 3710
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 350,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 374.6743866833779,
+        "Queue Length": 1.2120814814814815,
+        "Trip Completion Rate": 1.0243888888888888
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 374.6743866833779,
+            "Queue Length": 1.2120814814814815,
+            "Trip Completion Rate": 1.0243888888888888
+          },
+          "episodes": [
+            {
+              "ATT": 350.96672034353196,
+              "Queue Length": 1.1118629629629628,
+              "Trip Completion Rate": 1.035,
+              "seed": 22001,
+              "completed_vehicles": 3726
+            },
+            {
+              "ATT": 393.9321120689655,
+              "Queue Length": 1.3054055555555555,
+              "Trip Completion Rate": 1.031111111111111,
+              "seed": 22002,
+              "completed_vehicles": 3712
+            },
+            {
+              "ATT": 368.572408118486,
+              "Queue Length": 1.1628648148148149,
+              "Trip Completion Rate": 1.0127777777777778,
+              "seed": 22003,
+              "completed_vehicles": 3646
+            },
+            {
+              "ATT": 367.92381738173816,
+              "Queue Length": 1.1854314814814815,
+              "Trip Completion Rate": 1.01,
+              "seed": 22004,
+              "completed_vehicles": 3636
+            },
+            {
+              "ATT": 391.97687550416777,
+              "Queue Length": 1.2948425925925926,
+              "Trip Completion Rate": 1.0330555555555556,
+              "seed": 22005,
+              "completed_vehicles": 3719
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 400,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 380.9939555595347,
+        "Queue Length": 1.2733962962962964,
+        "Trip Completion Rate": 1.0240555555555555
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 380.9939555595347,
+            "Queue Length": 1.2733962962962964,
+            "Trip Completion Rate": 1.0240555555555555
+          },
+          "episodes": [
+            {
+              "ATT": 352.55121951219513,
+              "Queue Length": 1.109324074074074,
+              "Trip Completion Rate": 1.025,
+              "seed": 22001,
+              "completed_vehicles": 3690
+            },
+            {
+              "ATT": 401.79424657534247,
+              "Queue Length": 1.3732444444444445,
+              "Trip Completion Rate": 1.0138888888888888,
+              "seed": 22002,
+              "completed_vehicles": 3650
+            },
+            {
+              "ATT": 373.107469102633,
+              "Queue Length": 1.243053703703704,
+              "Trip Completion Rate": 1.0338888888888889,
+              "seed": 22003,
+              "completed_vehicles": 3722
+            },
+            {
+              "ATT": 336.1741814278046,
+              "Queue Length": 1.0693870370370373,
+              "Trip Completion Rate": 1.035,
+              "seed": 22004,
+              "completed_vehicles": 3726
+            },
+            {
+              "ATT": 441.3426611796982,
+              "Queue Length": 1.5719722222222223,
+              "Trip Completion Rate": 1.0125,
+              "seed": 22005,
+              "completed_vehicles": 3645
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+[hybrid_high_seed_73][reference] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][reference] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][reference] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][reference] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][reference] [Evaluation progress] 1/1 seed=22001
+[hybrid_high_seed_73][reference] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[hybrid_high_seed_73][reference] [Metrics] seed=22001 ATT=236.542s AWT=78.226s AQL=2.615veh/intersection completed=212
+[hybrid_high_seed_73][reference] [Paper metrics] seed=22001 Queue Length=0.360, Speed=5.969, Intersection Delay=3.451, Trip Completion Rate=0.353, Trip Time=236.542, Trip Delay=128.909
+[hybrid_high_seed_73][reference] 0 || Episode Length: 40 || Episode Reward: -3.4923809523809526 || Action Change: 0.66
+[hybrid_high_seed_73][reference] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/reference/data/metrics.json
+[hybrid_high_seed_73][train] Training output: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train
+[hybrid_high_seed_73][train] PPO clipping: fixed_clipping
+[hybrid_high_seed_73][train] PPO variant: disppo
+[hybrid_high_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][train] [Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[hybrid_high_seed_73][train] 2026-11-27 16:22:34,421	INFO worker.py:1553 -- Started a local Ray instance.
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][train] [Checkpoint] committed update=0 -> /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/models/checkpoints/checkpoint_00000000.pkl
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m [Sampler] worker=0 round=1 started
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m Worker 0 || Reset Environment
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m 1 | Reward: -5.868571428571428, Length: 40, Run Time: 0.99 s
+[hybrid_high_seed_73][train] [2m[36m(Runner pid=859404)[0m [Sampler] worker=0 round=1 finished states=40
+[hybrid_high_seed_73][train] [PPO] update=1 Actor+Critic epochs=6 started
+[hybrid_high_seed_73][train] [PPO] update=1 Actor epoch=1/6
+[hybrid_high_seed_73][train] [PPO] update=1 Actor epoch=2/6
+[hybrid_high_seed_73][train] [PPO] update=1 Actor epoch=3/6
+[hybrid_high_seed_73][train] [PPO] update=1 Actor epoch=4/6
+[hybrid_high_seed_73][train] [PPO] update=1 Actor epoch=5/6
+[hybrid_high_seed_73][train] [PPO] update=1 Actor epoch=6/6
+[hybrid_high_seed_73][train] [PPO] update=1 Critic epoch=1/6
+[hybrid_high_seed_73][train] [PPO] update=1 Critic epoch=2/6
+[hybrid_high_seed_73][train] [PPO] update=1 Critic epoch=3/6
+[hybrid_high_seed_73][train] [PPO] update=1 Critic epoch=4/6
+[hybrid_high_seed_73][train] [PPO] update=1 Critic epoch=5/6
+[hybrid_high_seed_73][train] [PPO] update=1 Critic epoch=6/6
+[hybrid_high_seed_73][train] [PPO] update=1 finished in 3.4s
+[hybrid_high_seed_73][train] [Training] completed update 1/1
+[hybrid_high_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[hybrid_high_seed_73][train] [Metrics] seed=22001 ATT=342.639s AWT=203.639s AQL=5.957veh/intersection completed=72
+[hybrid_high_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.858, Speed=3.175, Intersection Delay=19.604, Trip Completion Rate=0.120, Trip Time=342.639, Trip Delay=253.061
+[hybrid_high_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.167619047619048 || Action Change: 0.7900000000000003
+[hybrid_high_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/validation/update_00000001/data/metrics.json
+[hybrid_high_seed_73][train] [Validation] update=1 valid=True ATT=342.6388888888889 best_update=1 reason=None
+[hybrid_high_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[hybrid_high_seed_73][train] [Convergence] insufficient_data; estimated update=None; see /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/convergence/summary.json
+[hybrid_high_seed_73][train] [Training] finished (max_episodes); best update=1; see /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/validation/selection.json
+[Case 1/1] hybrid_high_seed_73; target update=1
+[Repair] hybrid_high_seed_73: rebuilding committed stage exports ['final']
+[hybrid_high_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[Evaluation] hybrid_high_seed_73 validation/final
+[hybrid_high_seed_73][evaluate_validation_final] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][evaluate_validation_final] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][evaluate_validation_final] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][evaluate_validation_final] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][evaluate_validation_final] [Evaluation progress] 1/1 seed=22001
+[hybrid_high_seed_73][evaluate_validation_final] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/stages/1/evaluation/validation/final/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[hybrid_high_seed_73][evaluate_validation_final] [Metrics] seed=22001 ATT=342.639s AWT=203.639s AQL=5.957veh/intersection completed=72
+[hybrid_high_seed_73][evaluate_validation_final] [Paper metrics] seed=22001 Queue Length=0.858, Speed=3.175, Intersection Delay=19.604, Trip Completion Rate=0.120, Trip Time=342.639, Trip Delay=253.061
+[hybrid_high_seed_73][evaluate_validation_final] 0 || Episode Length: 40 || Episode Reward: -6.167619047619048 || Action Change: 0.7900000000000003
+[hybrid_high_seed_73][evaluate_validation_final] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/stages/1/evaluation/validation/final/data/metrics.json
+[Evaluation] hybrid_high_seed_73 validation/best_att
+[hybrid_high_seed_73][evaluate_validation_best_att] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][evaluate_validation_best_att] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][evaluate_validation_best_att] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][evaluate_validation_best_att] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][evaluate_validation_best_att] [Evaluation progress] 1/1 seed=22001
+[hybrid_high_seed_73][evaluate_validation_best_att] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/stages/1/evaluation/validation/best_att/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[hybrid_high_seed_73][evaluate_validation_best_att] [Metrics] seed=22001 ATT=342.639s AWT=203.639s AQL=5.957veh/intersection completed=72
+[hybrid_high_seed_73][evaluate_validation_best_att] [Paper metrics] seed=22001 Queue Length=0.858, Speed=3.175, Intersection Delay=19.604, Trip Completion Rate=0.120, Trip Time=342.639, Trip Delay=253.061
+[hybrid_high_seed_73][evaluate_validation_best_att] 0 || Episode Length: 40 || Episode Reward: -6.167619047619048 || Action Change: 0.7900000000000003
+[hybrid_high_seed_73][evaluate_validation_best_att] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/stages/1/evaluation/validation/best_att/data/metrics.json
+[Evaluation] hybrid_high_seed_73 validation/best_queue
+[hybrid_high_seed_73][evaluate_validation_best_queue] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[hybrid_high_seed_73][evaluate_validation_best_queue] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[hybrid_high_seed_73][evaluate_validation_best_queue] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[hybrid_high_seed_73][evaluate_validation_best_queue] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[hybrid_high_seed_73][evaluate_validation_best_queue] [Evaluation progress] 1/1 seed=22001
+[hybrid_high_seed_73][evaluate_validation_best_queue] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/stages/1/evaluation/validation/best_queue/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[hybrid_high_seed_73][evaluate_validation_best_queue] [Metrics] seed=22001 ATT=342.639s AWT=203.639s AQL=5.957veh/intersection completed=72
+[hybrid_high_seed_73][evaluate_validation_best_queue] [Paper metrics] seed=22001 Queue Length=0.858, Speed=3.175, Intersection Delay=19.604, Trip Completion Rate=0.120, Trip Time=342.639, Trip Delay=253.061
+[hybrid_high_seed_73][evaluate_validation_best_queue] 0 || Episode Length: 40 || Episode Reward: -6.167619047619048 || Action Change: 0.7900000000000003
+[hybrid_high_seed_73][evaluate_validation_best_queue] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/cases/hybrid_high_seed_73/stages/1/evaluation/validation/best_queue/data/metrics.json
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/reports/stage_1/validation/report.md
+[Case 1/1] hybrid_high_seed_73; target update=1
+[Stage already trained] hybrid_high_seed_73 update=1; checking evaluations
+[Skip] hybrid_high_seed_73 validation/final: verified report already exists
+[Evaluation] hybrid_high_seed_73: no eligible best_att
+[Evaluation] hybrid_high_seed_73: no eligible best_queue
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/reports/stage_1/validation/report.md
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/fixtures_k2ldhl2a/logging/reports/stage_1/validation/report.md
+{
+  "status": "passed",
+  "device": "cpu",
+  "performance_evidence": false,
+  "manual_400_budget_100_stage_plan_prepares_without_training": true,
+  "final_test_seeds_distinct_from_program_smoke_seeds": true,
+  "actor_and_critic_epoch_progress_emitted": true,
+  "eligible_queue_export_uses_explicit_zero_flow_reference_fixture": true,
+  "coordinator_repairs_missing_committed_stage_export": true,
+  "eligible_queue_model_evaluated": true,
+  "both_missing_best_models_reported_without_aborting": true,
+  "null_att_reward_losses_gradients_and_time_reports": true,
+  "production_inputs_unchanged": true,
+  "wall_seconds": 38.2499228194356
+}

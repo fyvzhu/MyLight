@@ -1,0 +1,146 @@
+{
+  "status": "promising_for_2500_confirmation",
+  "recommended_method": "disppo",
+  "best_observed_disppo": "disppo",
+  "ranked_disppo": [
+    {
+      "method": "disppo",
+      "metrics": {
+        "ATT": 413.04012316671117,
+        "AWT": 208.76751589635066,
+        "Queue Length": 1.4242972839506174,
+        "Trip Completion Rate": 1.0069074074074074,
+        "Speed": 4.591341432961666,
+        "Trip Delay": 311.69787234801555,
+        "completed_vehicles": 3624.866666666667,
+        "running_at_end": 73.0,
+        "pending_at_end": 28.133333333333333,
+        "worst20_ATT": 423.7404796296887,
+        "traffic_seed_count": 5,
+        "policy_repetitions": 3
+      },
+      "gates": {
+        "ATT_at_least_1_percent_better_than_baseline": true,
+        "mean_completion_not_lower_than_baseline": true,
+        "each_seed_completion_within_2_percent": true,
+        "queue_within_1_percent": true,
+        "worst20_ATT_within_2_percent": true,
+        "each_seed_ATT_within_10_percent": true
+      },
+      "eligible": true
+    },
+    {
+      "method": "disppo_candidate",
+      "metrics": {
+        "ATT": 432.877184096109,
+        "AWT": 222.0916299011881,
+        "Queue Length": 1.5102809876543208,
+        "Trip Completion Rate": 1.0084814814814815,
+        "Speed": 4.441302622244309,
+        "Trip Delay": 330.76912921328244,
+        "completed_vehicles": 3630.5333333333333,
+        "running_at_end": 68.13333333333334,
+        "pending_at_end": 27.333333333333336,
+        "worst20_ATT": 461.2721922912577,
+        "traffic_seed_count": 5,
+        "policy_repetitions": 3
+      },
+      "gates": {
+        "ATT_at_least_1_percent_better_than_baseline": true,
+        "mean_completion_not_lower_than_baseline": true,
+        "each_seed_completion_within_2_percent": true,
+        "queue_within_1_percent": true,
+        "worst20_ATT_within_2_percent": true,
+        "each_seed_ATT_within_10_percent": true,
+        "ATT_at_least_1_percent_better_than_current_DisPPO": false,
+        "completion_within_half_percent_of_current_DisPPO": true
+      },
+      "eligible": false
+    }
+  ],
+  "all_methods": {
+    "baseline": {
+      "ATT": 501.94129726521993,
+      "AWT": 262.5320773778829,
+      "Queue Length": 1.7783564197530866,
+      "Trip Completion Rate": 0.9950925925925926,
+      "Speed": 3.8470011516785836,
+      "Trip Delay": 396.7346605930231,
+      "completed_vehicles": 3582.3333333333335,
+      "running_at_end": 100.0,
+      "pending_at_end": 43.666666666666664,
+      "worst20_ATT": 534.6941240349879,
+      "traffic_seed_count": 5,
+      "policy_repetitions": 3
+    },
+    "scalar_td_lambda": {
+      "ATT": 454.52447173480846,
+      "AWT": 240.72105755977904,
+      "Queue Length": 1.58678,
+      "Trip Completion Rate": 0.9765370370370371,
+      "Speed": 4.286466764489109,
+      "Trip Delay": 350.3079814515517,
+      "completed_vehicles": 3515.5333333333333,
+      "running_at_end": 120.0,
+      "pending_at_end": 90.46666666666667,
+      "worst20_ATT": 511.2911936948571,
+      "traffic_seed_count": 5,
+      "policy_repetitions": 3
+    },
+    "disppo": {
+      "ATT": 413.04012316671117,
+      "AWT": 208.76751589635066,
+      "Queue Length": 1.4242972839506174,
+      "Trip Completion Rate": 1.0069074074074074,
+      "Speed": 4.591341432961666,
+      "Trip Delay": 311.69787234801555,
+      "completed_vehicles": 3624.866666666667,
+      "running_at_end": 73.0,
+      "pending_at_end": 28.133333333333333,
+      "worst20_ATT": 423.7404796296887,
+      "traffic_seed_count": 5,
+      "policy_repetitions": 3
+    },
+    "disppo_candidate": {
+      "ATT": 432.877184096109,
+      "AWT": 222.0916299011881,
+      "Queue Length": 1.5102809876543208,
+      "Trip Completion Rate": 1.0084814814814815,
+      "Speed": 4.441302622244309,
+      "Trip Delay": 330.76912921328244,
+      "completed_vehicles": 3630.5333333333333,
+      "running_at_end": 68.13333333333334,
+      "pending_at_end": 27.333333333333336,
+      "worst20_ATT": 461.2721922912577,
+      "traffic_seed_count": 5,
+      "policy_repetitions": 3
+    }
+  },
+  "primary_endpoint": "best_att",
+  "training_seeds": [
+    0
+  ],
+  "limitations": "One training seed and short 400-update budget. This is screening, not proof of improvement at 2500 updates.",
+  "proposal": {
+    "method": "disppo_candidate",
+    "adaptation": "value_loss_scale",
+    "value_multiplier": 4.0,
+    "huber_kappa": 1.0,
+    "evidence": {
+      "median_quantile_to_hypothetical_mse_gradient_ratio": 0.06069526821374893,
+      "median_residual_above_kappa_fraction": 0.17902390658855438,
+      "interpretation": "Single-worker, trained-policy probes; heuristic calibration, not proof of cause."
+    },
+    "reason": "Test the smaller QR gradient relative to the hypothetical MSE comparator. This alone does not establish weak value learning."
+  },
+  "protocol_sha256": "94037d2ae069c90ee3592fb15e86fb58aa5cfbcb7097b8c9a9fc6052acee0110",
+  "ranking_rules": {
+    "mean_ATT_improvement": 0.01,
+    "mean_completion_tolerance": 0.0,
+    "per_seed_completion_tolerance": 0.02,
+    "queue_tolerance": 0.01,
+    "worst20_ATT_tolerance": 0.02,
+    "per_seed_ATT_tolerance": 0.1,
+    "candidate_vs_current_DisPPO_ATT_improvement": 0.01
+  }
+}

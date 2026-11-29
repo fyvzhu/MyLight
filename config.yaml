@@ -4,7 +4,7 @@ max_episodes: 2500
 # Save SUMO detector logs named ild.out during sampling, validation and evaluation.
 # false discards only their file output; detectors and live measurements remain active.
 # Existing files are not deleted. Other outputs (CSV, TripInfo, metrics, etc.) remain.
-output_ild: true
+output_ild: false
 
 # Unicorn training module: unicorn (scalar Critic) or disppo (quantile Critic).
 # Shared Actor, simulator, auxiliary losses and training/validation lifecycle.
@@ -124,7 +124,7 @@ evaluation:
   algorithm: Unicorn
   # Use train_outputs/<algorithm>/<run>/models/best_model.pkl for both tests.
   # Relative paths start at this project root. Use null for rule-based methods.
-  checkpoint: train_outputs/Unicorn/Unicorn_20261125_220214_155994/models/best_model.pkl
+  checkpoint: train_outputs/Unicorn/Unicorn_20261128_003637_899968/models/best_model.pkl
   network: grid_network_5_5
   seeds: [1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900]
   policy_seed: 21

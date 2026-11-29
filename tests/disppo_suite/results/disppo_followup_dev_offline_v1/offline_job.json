@@ -1,0 +1,23 @@
+{
+  "output": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/disppo_followup_v1",
+  "reference": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_diagnostics_v1",
+  "options": {
+    "traffic_seeds": [
+      1000,
+      1400,
+      32361
+    ],
+    "anchors": [
+      1200,
+      2400
+    ],
+    "horizons": [
+      40,
+      80
+    ],
+    "max_replicates": 16,
+    "critic_draws": 8,
+    "prefix_policy_seed": 21
+  },
+  "identity": "185b18fb449f1ee00f1f51040b369821d8b785f5da8428a2f3bb08288cb8d01f"
+}

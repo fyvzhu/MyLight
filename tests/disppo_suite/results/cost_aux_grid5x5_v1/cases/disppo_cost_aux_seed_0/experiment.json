@@ -1,0 +1,13 @@
+{
+  "version": "disppo_cost_aux_v1",
+  "method": "disppo_cost_aux",
+  "eta": 0.0,
+  "value_multiplier": 1.0,
+  "cost_horizons": [
+    40,
+    80
+  ],
+  "initial_gradient_ratio": 0.1,
+  "cost_target": "log1p(full-window future mean outstanding vehicles / junctions)",
+  "training_only_pooling": "legal phase mean, then node mean/std within each Worker"
+}

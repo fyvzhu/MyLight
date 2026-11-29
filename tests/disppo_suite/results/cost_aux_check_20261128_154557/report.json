@@ -1,0 +1,1098 @@
+{
+  "status": "no_supported_improved_candidate",
+  "recommended_method": null,
+  "gates": {
+    "ATT_1percent_better_than_baseline": false,
+    "ATT_1percent_better_than_full_DisPPO": false,
+    "mean_completion_not_lower_than_baseline": true,
+    "mean_completion_within_half_percent_of_full_DisPPO": false,
+    "queue_within_1percent_of_baseline": true,
+    "worst20_ATT_within_2percent_of_baseline": true,
+    "each_seed_ATT_within_10percent_of_baseline": true,
+    "each_seed_completion_within_2percent_of_baseline": true
+  },
+  "aggregate": {
+    "baseline": {
+      "ATT": 285.0806451612903,
+      "AWT": 154.51612903225808,
+      "AQL": 5.745,
+      "Queue Length": 0.8044111111111111,
+      "completed_vehicles": 62,
+      "unfinished": 427,
+      "pending": 27,
+      "unfinished_vehicle_seconds": 114980.0,
+      "worst20_ATT": 285.0806451612903
+    },
+    "disppo": {
+      "ATT": 287.8412698412698,
+      "AWT": 156.5079365079365,
+      "AQL": 5.758,
+      "Queue Length": 0.8066555555555556,
+      "completed_vehicles": 63,
+      "unfinished": 426,
+      "pending": 27,
+      "unfinished_vehicle_seconds": 114930.0,
+      "worst20_ATT": 287.8412698412698
+    },
+    "disppo_cost_aux": {
+      "ATT": 285.14516129032256,
+      "AWT": 154.51612903225808,
+      "AQL": 5.7490000000000006,
+      "Queue Length": 0.8054555555555555,
+      "completed_vehicles": 62,
+      "unfinished": 427,
+      "pending": 28,
+      "unfinished_vehicle_seconds": 114984.0,
+      "worst20_ATT": 285.14516129032256
+    }
+  },
+  "completed_updates_per_arm": 2,
+  "training_seeds": [
+    0
+  ],
+  "primary_endpoint": "best_att",
+  "per_traffic_seed": {
+    "baseline": {
+      "45001": {
+        "ATT": 285.0806451612903,
+        "AWT": 154.51612903225808,
+        "AQL": 5.745,
+        "Queue Length": 0.8044111111111111,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 27,
+        "unfinished_vehicle_seconds": 114980.0
+      }
+    },
+    "disppo": {
+      "45001": {
+        "ATT": 287.8412698412698,
+        "AWT": 156.5079365079365,
+        "AQL": 5.758,
+        "Queue Length": 0.8066555555555556,
+        "completed_vehicles": 63,
+        "unfinished": 426,
+        "pending": 27,
+        "unfinished_vehicle_seconds": 114930.0
+      }
+    },
+    "disppo_cost_aux": {
+      "45001": {
+        "ATT": 285.14516129032256,
+        "AWT": 154.51612903225808,
+        "AQL": 5.7490000000000006,
+        "Queue Length": 0.8054555555555555,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 28,
+        "unfinished_vehicle_seconds": 114984.0
+      }
+    }
+  },
+  "known_failure_diagnostic_only": {
+    "baseline": {
+      "1400": {
+        "ATT": 293.9193548387097,
+        "AWT": 160.43548387096774,
+        "AQL": 5.851999999999999,
+        "Queue Length": 0.8482333333333333,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114775.0
+      }
+    },
+    "disppo": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    },
+    "disppo_cost_aux": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    }
+  },
+  "validation_endpoints": {
+    "baseline": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "disppo": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 181.82608695652175,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.022,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8712666666666666,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2195444263976345,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.334028020770106,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.46159420289857,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 181.82608695652175,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.022,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8712666666666666,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2195444263976345,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.334028020770106,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.46159420289857,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "disppo_cost_aux": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.17391304347825,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8726555555555556,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.227860855326336,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.323496367154004,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.42782608695651,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.17391304347825,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8726555555555556,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.227860855326336,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.323496367154004,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.42782608695651,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    }
+  },
+  "critic_diagnostics": {
+    "baseline": [
+      {
+        "traffic_seed": 45001,
+        "policy_seed": 21,
+        "critic": {
+          "gamma": 0.95,
+          "horizons": {
+            "2": {
+              "discounted_omitted_tail_mass": 0.9025,
+              "all": {
+                "count": 1000,
+                "mean_prediction": -3.0157071251869203,
+                "mean_return": -0.2847452380952381,
+                "mean_bias": -2.730961887091682,
+                "rmse": 2.8691841133260265,
+                "explained_variance": -9.51113467559124,
+                "quantile_count": 1,
+                "quantile_levels": [
+                  0.5
+                ],
+                "empirical_coverage": null,
+                "mean_absolute_coverage_gap": null,
+                "pinball_loss": null,
+                "crossing_fraction": 0.0,
+                "mean_spread": 0.0
+              },
+              "periods": {
+                "0_600": {
+                  "count": 1000,
+                  "mean_prediction": -3.0157071251869203,
+                  "mean_return": -0.2847452380952381,
+                  "mean_bias": -2.730961887091682,
+                  "rmse": 2.8691841133260265,
+                  "explained_variance": -9.51113467559124,
+                  "quantile_count": 1,
+                  "quantile_levels": [
+                    0.5
+                  ],
+                  "empirical_coverage": null,
+                  "mean_absolute_coverage_gap": null,
+                  "pinball_loss": null,
+                  "crossing_fraction": 0.0,
+                  "mean_spread": 0.0
+                }
+              },
+              "local_tail_score_vs_future_full_queue_spearman": 0.685998002788246,
+              "local_mean_score_vs_future_full_queue_spearman": 0.685998002788246,
+              "local_tail_incremental_partial_spearman": 0.003978758975804401,
+              "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.9217636022514071,
+              "network_tail_incremental_partial_spearman": null,
+              "tail_score_vs_negative_mean_spearman": 1.0,
+              "tail_minus_mean_score_std": 0.0,
+              "spread_vs_future_queue_spearman": null
+            },
+            "4": {
+              "discounted_omitted_tail_mass": 0.8145062499999999,
+              "all": {
+                "count": 1000,
+                "mean_prediction": -3.0157071251869203,
+                "mean_return": -0.5687114910714286,
+                "mean_bias": -2.446995634115492,
+                "rmse": 2.57440872317764,
+                "explained_variance": -1.524799992163047,
+                "quantile_count": 1,
+                "quantile_levels": [
+                  0.5
+                ],
+                "empirical_coverage": null,
+                "mean_absolute_coverage_gap": null,
+                "pinball_loss": null,
+                "crossing_fraction": 0.0,
+                "mean_spread": 0.0
+              },
+              "periods": {
+                "0_600": {
+                  "count": 1000,
+                  "mean_prediction": -3.0157071251869203,
+                  "mean_return": -0.5687114910714286,
+                  "mean_bias": -2.446995634115492,
+                  "rmse": 2.57440872317764,
+                  "explained_variance": -1.524799992163047,
+                  "quantile_count": 1,
+                  "quantile_levels": [
+                    0.5
+                  ],
+                  "empirical_coverage": null,
+                  "mean_absolute_coverage_gap": null,
+                  "pinball_loss": null,
+                  "crossing_fraction": 0.0,
+                  "mean_spread": 0.0
+                }
+              },
+              "local_tail_score_vs_future_full_queue_spearman": 0.689220531454848,
+              "local_mean_score_vs_future_full_queue_spearman": 0.689220531454848,
+              "local_tail_incremental_partial_spearman": -0.0008217735743531483,
+              "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.9217636022514071,
+              "network_tail_incremental_partial_spearman": null,
+              "tail_score_vs_negative_mean_spearman": 1.0,
+              "tail_minus_mean_score_std": 0.0,
+              "spread_vs_future_queue_spearman": null
+            }
+          },
+          "observation_seconds": 600,
+          "continuation_seconds": 60,
+          "target_note": "Own-policy finite discounted return samples, without Critic bootstrap. Predictions are continuing-value quantiles conditional on one seeded Critic latent draw. Coverage against finite returns is a diagnostic, NOT proof of conditional or asymptotic calibration.",
+          "dependence_note": "Time windows overlap and agents interact; counts are NOT independent sample sizes.",
+          "network_risk_note": "Mean of local lower-tail scores is a proxy, NOT CVaR of the joint network return."
+        }
+      }
+    ],
+    "disppo": [
+      {
+        "traffic_seed": 45001,
+        "policy_seed": 21,
+        "critic": {
+          "gamma": 0.95,
+          "horizons": {
+            "2": {
+              "discounted_omitted_tail_mass": 0.9025,
+              "all": {
+                "count": 1000,
+                "mean_prediction": -1.9845231378621915,
+                "mean_return": -0.28376666666666667,
+                "mean_bias": -1.700756471195525,
+                "rmse": 1.7613967314459684,
+                "explained_variance": -1.8831665806646334,
+                "quantile_count": 17,
+                "quantile_levels": [
+                  0.029411764705882353,
+                  0.08823529411764706,
+                  0.14705882352941177,
+                  0.20588235294117646,
+                  0.2647058823529412,
+                  0.3235294117647059,
+                  0.38235294117647056,
+                  0.4411764705882353,
+                  0.5,
+                  0.5588235294117647,
+                  0.6176470588235294,
+                  0.6764705882352942,
+                  0.7352941176470589,
+                  0.7941176470588235,
+                  0.8529411764705882,
+                  0.9117647058823529,
+                  0.9705882352941176
+                ],
+                "empirical_coverage": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.001,
+                  0.001,
+                  0.003,
+                  0.01,
+                  0.026,
+                  0.043
+                ],
+                "mean_absolute_coverage_gap": 0.4950588235294118,
+                "pinball_loss": 0.6858463389697544,
+                "crossing_fraction": 0.0,
+                "mean_spread": 1.87209765124321
+              },
+              "periods": {
+                "0_600": {
+                  "count": 1000,
+                  "mean_prediction": -1.9845231378621915,
+                  "mean_return": -0.28376666666666667,
+                  "mean_bias": -1.700756471195525,
+                  "rmse": 1.7613967314459684,
+                  "explained_variance": -1.8831665806646334,
+                  "quantile_count": 17,
+                  "quantile_levels": [
+                    0.029411764705882353,
+                    0.08823529411764706,
+                    0.14705882352941177,
+                    0.20588235294117646,
+                    0.2647058823529412,
+                    0.3235294117647059,
+                    0.38235294117647056,
+                    0.4411764705882353,
+                    0.5,
+                    0.5588235294117647,
+                    0.6176470588235294,
+                    0.6764705882352942,
+                    0.7352941176470589,
+                    0.7941176470588235,
+                    0.8529411764705882,
+                    0.9117647058823529,
+                    0.9705882352941176
+                  ],
+                  "empirical_coverage": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.001,
+                    0.001,
+                    0.003,
+                    0.01,
+                    0.026,
+                    0.043
+                  ],
+                  "mean_absolute_coverage_gap": 0.4950588235294118,
+                  "pinball_loss": 0.6858463389697544,
+                  "crossing_fraction": 0.0,
+                  "mean_spread": 1.87209765124321
+                }
+              },
+              "local_tail_score_vs_future_full_queue_spearman": 0.585310157617658,
+              "local_mean_score_vs_future_full_queue_spearman": 0.5842643886239344,
+              "local_tail_incremental_partial_spearman": 0.033791088466938145,
+              "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.8776735459662289,
+              "network_tail_incremental_partial_spearman": null,
+              "tail_score_vs_negative_mean_spearman": 0.9998366798366798,
+              "tail_minus_mean_score_std": 0.009136795538773715,
+              "spread_vs_future_queue_spearman": 0.3011675631877126
+            },
+            "4": {
+              "discounted_omitted_tail_mass": 0.8145062499999999,
+              "all": {
+                "count": 1000,
+                "mean_prediction": -1.9845231378621915,
+                "mean_return": -0.5668110803571428,
+                "mean_bias": -1.4177120575050488,
+                "rmse": 1.5020087897844627,
+                "explained_variance": 0.01726868409845439,
+                "quantile_count": 17,
+                "quantile_levels": [
+                  0.029411764705882353,
+                  0.08823529411764706,
+                  0.14705882352941177,
+                  0.20588235294117646,
+                  0.2647058823529412,
+                  0.3235294117647059,
+                  0.38235294117647056,
+                  0.4411764705882353,
+                  0.5,
+                  0.5588235294117647,
+                  0.6176470588235294,
+                  0.6764705882352942,
+                  0.7352941176470589,
+                  0.7941176470588235,
+                  0.8529411764705882,
+                  0.9117647058823529,
+                  0.9705882352941176
+                ],
+                "empirical_coverage": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.001,
+                  0.002,
+                  0.003,
+                  0.003,
+                  0.004,
+                  0.005,
+                  0.009,
+                  0.013,
+                  0.019,
+                  0.025,
+                  0.048,
+                  0.08,
+                  0.119,
+                  0.172
+                ],
+                "mean_absolute_coverage_gap": 0.47041176470588236,
+                "pinball_loss": 0.5517149649872795,
+                "crossing_fraction": 0.0,
+                "mean_spread": 1.87209765124321
+              },
+              "periods": {
+                "0_600": {
+                  "count": 1000,
+                  "mean_prediction": -1.9845231378621915,
+                  "mean_return": -0.5668110803571428,
+                  "mean_bias": -1.4177120575050488,
+                  "rmse": 1.5020087897844627,
+                  "explained_variance": 0.01726868409845439,
+                  "quantile_count": 17,
+                  "quantile_levels": [
+                    0.029411764705882353,
+                    0.08823529411764706,
+                    0.14705882352941177,
+                    0.20588235294117646,
+                    0.2647058823529412,
+                    0.3235294117647059,
+                    0.38235294117647056,
+                    0.4411764705882353,
+                    0.5,
+                    0.5588235294117647,
+                    0.6176470588235294,
+                    0.6764705882352942,
+                    0.7352941176470589,
+                    0.7941176470588235,
+                    0.8529411764705882,
+                    0.9117647058823529,
+                    0.9705882352941176
+                  ],
+                  "empirical_coverage": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.001,
+                    0.002,
+                    0.003,
+                    0.003,
+                    0.004,
+                    0.005,
+                    0.009,
+                    0.013,
+                    0.019,
+                    0.025,
+                    0.048,
+                    0.08,
+                    0.119,
+                    0.172
+                  ],
+                  "mean_absolute_coverage_gap": 0.47041176470588236,
+                  "pinball_loss": 0.5517149649872795,
+                  "crossing_fraction": 0.0,
+                  "mean_spread": 1.87209765124321
+                }
+              },
+              "local_tail_score_vs_future_full_queue_spearman": 0.5908518802046578,
+              "local_mean_score_vs_future_full_queue_spearman": 0.5900226105802482,
+              "local_tail_incremental_partial_spearman": 0.004487639965910981,
+              "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.8776735459662289,
+              "network_tail_incremental_partial_spearman": null,
+              "tail_score_vs_negative_mean_spearman": 0.9998366798366798,
+              "tail_minus_mean_score_std": 0.009136795538773715,
+              "spread_vs_future_queue_spearman": 0.3083807296650936
+            }
+          },
+          "observation_seconds": 600,
+          "continuation_seconds": 60,
+          "target_note": "Own-policy finite discounted return samples, without Critic bootstrap. Predictions are continuing-value quantiles conditional on one seeded Critic latent draw. Coverage against finite returns is a diagnostic, NOT proof of conditional or asymptotic calibration.",
+          "dependence_note": "Time windows overlap and agents interact; counts are NOT independent sample sizes.",
+          "network_risk_note": "Mean of local lower-tail scores is a proxy, NOT CVaR of the joint network return."
+        }
+      }
+    ],
+    "disppo_cost_aux": [
+      {
+        "traffic_seed": 45001,
+        "policy_seed": 21,
+        "critic": {
+          "gamma": 0.95,
+          "horizons": {
+            "2": {
+              "discounted_omitted_tail_mass": 0.9025,
+              "all": {
+                "count": 1000,
+                "mean_prediction": -1.8724328378123396,
+                "mean_return": -0.2847452380952381,
+                "mean_bias": -1.5876875997171014,
+                "rmse": 1.6509360422928276,
+                "explained_variance": -1.7748789102658464,
+                "quantile_count": 17,
+                "quantile_levels": [
+                  0.029411764705882353,
+                  0.08823529411764706,
+                  0.14705882352941177,
+                  0.20588235294117646,
+                  0.2647058823529412,
+                  0.3235294117647059,
+                  0.38235294117647056,
+                  0.4411764705882353,
+                  0.5,
+                  0.5588235294117647,
+                  0.6176470588235294,
+                  0.6764705882352942,
+                  0.7352941176470589,
+                  0.7941176470588235,
+                  0.8529411764705882,
+                  0.9117647058823529,
+                  0.9705882352941176
+                ],
+                "empirical_coverage": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.001,
+                  0.001,
+                  0.001,
+                  0.002,
+                  0.007,
+                  0.021,
+                  0.04,
+                  0.076
+                ],
+                "mean_absolute_coverage_gap": 0.491235294117647,
+                "pinball_loss": 0.6283527005319531,
+                "crossing_fraction": 0.0,
+                "mean_spread": 1.8913508358597755
+              },
+              "periods": {
+                "0_600": {
+                  "count": 1000,
+                  "mean_prediction": -1.8724328378123396,
+                  "mean_return": -0.2847452380952381,
+                  "mean_bias": -1.5876875997171014,
+                  "rmse": 1.6509360422928276,
+                  "explained_variance": -1.7748789102658464,
+                  "quantile_count": 17,
+                  "quantile_levels": [
+                    0.029411764705882353,
+                    0.08823529411764706,
+                    0.14705882352941177,
+                    0.20588235294117646,
+                    0.2647058823529412,
+                    0.3235294117647059,
+                    0.38235294117647056,
+                    0.4411764705882353,
+                    0.5,
+                    0.5588235294117647,
+                    0.6176470588235294,
+                    0.6764705882352942,
+                    0.7352941176470589,
+                    0.7941176470588235,
+                    0.8529411764705882,
+                    0.9117647058823529,
+                    0.9705882352941176
+                  ],
+                  "empirical_coverage": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.001,
+                    0.001,
+                    0.001,
+                    0.002,
+                    0.007,
+                    0.021,
+                    0.04,
+                    0.076
+                  ],
+                  "mean_absolute_coverage_gap": 0.491235294117647,
+                  "pinball_loss": 0.6283527005319531,
+                  "crossing_fraction": 0.0,
+                  "mean_spread": 1.8913508358597755
+                }
+              },
+              "local_tail_score_vs_future_full_queue_spearman": 0.5873590796369573,
+              "local_mean_score_vs_future_full_queue_spearman": 0.5862790498085604,
+              "local_tail_incremental_partial_spearman": 0.04138568561253769,
+              "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.8553470919324578,
+              "network_tail_incremental_partial_spearman": null,
+              "tail_score_vs_negative_mean_spearman": 0.9998215118215118,
+              "tail_minus_mean_score_std": 0.009287639409888446,
+              "spread_vs_future_queue_spearman": 0.2932396223132758
+            },
+            "4": {
+              "discounted_omitted_tail_mass": 0.8145062499999999,
+              "all": {
+                "count": 1000,
+                "mean_prediction": -1.8724328378123396,
+                "mean_return": -0.5685890089285713,
+                "mean_bias": -1.3038438288837684,
+                "rmse": 1.3949785791363658,
+                "explained_variance": 0.030355893512955423,
+                "quantile_count": 17,
+                "quantile_levels": [
+                  0.029411764705882353,
+                  0.08823529411764706,
+                  0.14705882352941177,
+                  0.20588235294117646,
+                  0.2647058823529412,
+                  0.3235294117647059,
+                  0.38235294117647056,
+                  0.4411764705882353,
+                  0.5,
+                  0.5588235294117647,
+                  0.6176470588235294,
+                  0.6764705882352942,
+                  0.7352941176470589,
+                  0.7941176470588235,
+                  0.8529411764705882,
+                  0.9117647058823529,
+                  0.9705882352941176
+                ],
+                "empirical_coverage": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.002,
+                  0.003,
+                  0.003,
+                  0.003,
+                  0.005,
+                  0.009,
+                  0.013,
+                  0.017,
+                  0.033,
+                  0.056,
+                  0.085,
+                  0.119,
+                  0.158,
+                  0.23
+                ],
+                "mean_absolute_coverage_gap": 0.45670588235294113,
+                "pinball_loss": 0.4978375647647604,
+                "crossing_fraction": 0.0,
+                "mean_spread": 1.8913508358597755
+              },
+              "periods": {
+                "0_600": {
+                  "count": 1000,
+                  "mean_prediction": -1.8724328378123396,
+                  "mean_return": -0.5685890089285713,
+                  "mean_bias": -1.3038438288837684,
+                  "rmse": 1.3949785791363658,
+                  "explained_variance": 0.030355893512955423,
+                  "quantile_count": 17,
+                  "quantile_levels": [
+                    0.029411764705882353,
+                    0.08823529411764706,
+                    0.14705882352941177,
+                    0.20588235294117646,
+                    0.2647058823529412,
+                    0.3235294117647059,
+                    0.38235294117647056,
+                    0.4411764705882353,
+                    0.5,
+                    0.5588235294117647,
+                    0.6176470588235294,
+                    0.6764705882352942,
+                    0.7352941176470589,
+                    0.7941176470588235,
+                    0.8529411764705882,
+                    0.9117647058823529,
+                    0.9705882352941176
+                  ],
+                  "empirical_coverage": [
+                    0.0,
+                    0.0,
+                    0.0,
+                    0.002,
+                    0.003,
+                    0.003,
+                    0.003,
+                    0.005,
+                    0.009,
+                    0.013,
+                    0.017,
+                    0.033,
+                    0.056,
+                    0.085,
+                    0.119,
+                    0.158,
+                    0.23
+                  ],
+                  "mean_absolute_coverage_gap": 0.45670588235294113,
+                  "pinball_loss": 0.4978375647647604,
+                  "crossing_fraction": 0.0,
+                  "mean_spread": 1.8913508358597755
+                }
+              },
+              "local_tail_score_vs_future_full_queue_spearman": 0.590279089380285,
+              "local_mean_score_vs_future_full_queue_spearman": 0.5891863039797032,
+              "local_tail_incremental_partial_spearman": 0.033045425368924956,
+              "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.8553470919324578,
+              "network_tail_incremental_partial_spearman": null,
+              "tail_score_vs_negative_mean_spearman": 0.9998215118215118,
+              "tail_minus_mean_score_std": 0.009287639409888446,
+              "spread_vs_future_queue_spearman": 0.2992411461273969
+            }
+          },
+          "observation_seconds": 600,
+          "continuation_seconds": 60,
+          "target_note": "Own-policy finite discounted return samples, without Critic bootstrap. Predictions are continuing-value quantiles conditional on one seeded Critic latent draw. Coverage against finite returns is a diagnostic, NOT proof of conditional or asymptotic calibration.",
+          "dependence_note": "Time windows overlap and agents interact; counts are NOT independent sample sizes.",
+          "network_risk_note": "Mean of local lower-tail scores is a proxy, NOT CVaR of the joint network return."
+        }
+      }
+    ]
+  },
+  "cost_prediction_diagnostics": {
+    "baseline": {
+      "head_trained": false,
+      "horizons": {
+        "2": {
+          "rmse_log1p": 2.3926161593222326,
+          "rmse_vehicles": 232.91521620955655,
+          "mean_prediction_bias_vehicles": -197.00416654856573
+        },
+        "4": {
+          "rmse_log1p": 2.288780003594756,
+          "rmse_vehicles": 243.28737628502543,
+          "mean_prediction_bias_vehicles": -207.86083501994062
+        }
+      }
+    },
+    "disppo": {
+      "head_trained": false,
+      "horizons": {
+        "2": {
+          "rmse_log1p": 2.3877009280501764,
+          "rmse_vehicles": 232.75861500711568,
+          "mean_prediction_bias_vehicles": -196.91666626758436
+        },
+        "4": {
+          "rmse_log1p": 2.4222720968671654,
+          "rmse_vehicles": 243.13192801442244,
+          "mean_prediction_bias_vehicles": -207.77042204048394
+        }
+      }
+    },
+    "disppo_cost_aux": {
+      "head_trained": true,
+      "horizons": {
+        "2": {
+          "rmse_log1p": 0.7444363023665896,
+          "rmse_vehicles": 131.66583589795584,
+          "mean_prediction_bias_vehicles": 38.65110544406086
+        },
+        "4": {
+          "rmse_log1p": 0.6950079038687987,
+          "rmse_vehicles": 130.71616528266404,
+          "mean_prediction_bias_vehicles": 34.324799747988266
+        }
+      }
+    }
+  },
+  "limitations": [
+    "One training seed, short screening; no guarantee at 2500 updates.",
+    "Critic finite-horizon returns are samples from each model own policy, not true values.",
+    "Known failure seed is diagnostic only and excluded from ranking.",
+    "Auxiliary task changes Critic representation; Actor has no explicit risk objective.",
+    "Supervised prediction gains alone cannot establish traffic improvement."
+  ],
+  "long_training_started": false,
+  "final_test_seeds_used": false
+}

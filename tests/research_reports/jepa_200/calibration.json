@@ -1,0 +1,83 @@
+{
+  "betas": {
+    "actor": 0.05337935120662157,
+    "critic": 0.05419863990588785
+  },
+  "beta_bound_touched": {
+    "actor": false,
+    "critic": false
+  },
+  "seed": 9007,
+  "records": [
+    {
+      "batch": 0,
+      "effective_samples": 35850,
+      "actor": {
+        "prediction_encoder_grad_norm": 0.04116005587663435,
+        "mean_kl_encoder_grad_norm": 0.7728579716920869,
+        "raw_beta": 0.053256946792589806,
+        "per_vector_kl": {
+          "mean": 0.08319745884786584,
+          "std": 0.01823439115208235,
+          "min": 0.03649727488441737,
+          "p50": 0.08161108465662888,
+          "p90": 0.10793355978208939,
+          "max": 0.16202918460027427
+        },
+        "free_nats_below_fraction": 0.8232635983263599
+      },
+      "critic": {
+        "prediction_encoder_grad_norm": 0.05436256652347563,
+        "mean_kl_encoder_grad_norm": 0.9995512197193603,
+        "raw_beta": 0.05438697432507638,
+        "per_vector_kl": {
+          "mean": 0.100974022525056,
+          "std": 0.017889906658978775,
+          "min": 0.0472211255765277,
+          "p50": 0.09993403978464813,
+          "p90": 0.12422749104959216,
+          "max": 0.18421766984938306
+        },
+        "free_nats_below_fraction": 0.5015341701534171
+      }
+    },
+    {
+      "batch": 1,
+      "effective_samples": 35850,
+      "actor": {
+        "prediction_encoder_grad_norm": 0.0410072417037739,
+        "mean_kl_encoder_grad_norm": 0.7664653473155155,
+        "raw_beta": 0.053501755620653346,
+        "per_vector_kl": {
+          "mean": 0.08272188225439207,
+          "std": 0.018048392444088353,
+          "min": 0.03162939560395802,
+          "p50": 0.08108047853234035,
+          "p90": 0.10685853583015499,
+          "max": 0.1688836244877448
+        },
+        "free_nats_below_fraction": 0.8328312412831241
+      },
+      "critic": {
+        "prediction_encoder_grad_norm": 0.05382391370087749,
+        "mean_kl_encoder_grad_norm": 0.9965489588673455,
+        "raw_beta": 0.05401030548669932,
+        "per_vector_kl": {
+          "mean": 0.10069310926733521,
+          "std": 0.017679304957157336,
+          "min": 0.04710108571677456,
+          "p50": 0.09937664293039555,
+          "p90": 0.12375982455511204,
+          "max": 0.18092849069805794
+        },
+        "free_nats_below_fraction": 0.5135285913528591
+      }
+    }
+  ],
+  "initial_weights_sha256": "f1330338b8d5ba18d55b5bdb90867224f2044f444652e357b16664be8be95232",
+  "optimizer_steps": 0,
+  "rule": "Separate Actor/Critic median of target_ratio * ||grad prediction|| / ||grad mean KL|| on VAE encoder; frozen before main training",
+  "uses_validation_or_test_scores": false,
+  "free_nats": 0.1,
+  "free_nats_selected_by_search": false
+}

@@ -1,0 +1,42 @@
+test_att_means_each_seed_equally_without_queue_or_pressure_gate (test_training_selection.SelectionUnitTests) ... ok
+test_critic_and_return_math_unchanged (test_training_selection.SelectionUnitTests) ... ok
+test_dimension_guard_allows_different_agent_count (test_training_selection.SelectionUnitTests) ... ok
+test_empty_invalid_or_incomplete_att_cannot_win (test_training_selection.SelectionUnitTests) ... ok
+test_failed_save_keeps_previous_checkpoints_and_old_best (test_training_selection.SelectionUnitTests) ... [Checkpoint] committed update=100 -> /tmp/tmptfc9ouy3/models/checkpoints/checkpoint_00000100.pkl
+[Checkpoint] committed update=200 -> /tmp/tmptfc9ouy3/models/checkpoints/checkpoint_00000200.pkl
+[Checkpoint] committed update=300 -> /tmp/tmptfc9ouy3/models/checkpoints/checkpoint_00000300.pkl
+ok
+test_rng_and_checkpoint_rotation (test_training_selection.SelectionUnitTests) ... [Checkpoint] committed update=0 -> /tmp/tmplonaz7hh/models/checkpoints/checkpoint_00000000.pkl
+[Checkpoint] committed update=100 -> /tmp/tmplonaz7hh/models/checkpoints/checkpoint_00000100.pkl
+[Checkpoint] committed update=200 -> /tmp/tmplonaz7hh/models/checkpoints/checkpoint_00000200.pkl
+[Checkpoint] committed update=300 -> /tmp/tmplonaz7hh/models/checkpoints/checkpoint_00000300.pkl
+ok
+test_checkpoint_roundtrip_does_not_reset_patience (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_disabled_never_stops (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_no_count_until_after_warmup_then_stop_exactly_at_patience (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_no_valid_model_does_not_trigger_early_stop (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_small_improvements_accumulate_from_progress_anchor (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_strict_config_values_and_no_missing_fallback (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_strict_improvement_at_zero_threshold (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_validation_cannot_be_consumed_twice (test_early_stopping.EarlyStoppingUnitTests) ... ok
+test_01_parser_legacy_and_invalid_plans (test_joint_training.JointChecks) ... ok
+test_02_official_six_and_repeated_workers_dynamic_layout (test_joint_training.JointChecks) ... ok
+test_03_environment_worker_assignment_and_padding (test_joint_training.JointChecks) ... Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+ok
+test_04_checkpoint_padding_independent_of_active_training_mode (test_joint_training.JointChecks) ... ok
+test_05_macro_validation_requires_every_network_and_seed (test_joint_training.JointChecks) ... ok
+test_06_selection_contract_changes_without_changing_weights (test_joint_training.JointChecks) ... ok
+test_07_joint_heterogeneous_batches_all_switches (test_joint_training.JointChecks) ... ok
+test_08_worker_mapping_is_checked_on_restore (test_joint_training.JointChecks) ... ok
+test_09_joint_contract_freezes_worker_allocation (test_joint_training.JointChecks) ... ok
+test_yaml_is_only_limit_source (test_config.ConfigTests) ... ok
+test_invalid_or_missing_limit_has_no_fallback (test_config.ConfigTests) ... ok
+test_only_att_selection_config_is_accepted (test_config.ConfigTests) ... ok
+
+----------------------------------------------------------------------
+Ran 26 tests in 42.273s
+
+OK

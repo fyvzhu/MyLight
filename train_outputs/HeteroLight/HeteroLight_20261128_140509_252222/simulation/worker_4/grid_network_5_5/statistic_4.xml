@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-28 22:14:10 by Eclipse SUMO libsumo Version 1.16.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/simulation/worker_4/grid_network_5_5/grid_network_5_5.net.xml"/>
+        <route-files value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.rou.xml"/>
+        <additional-files value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/simulation/worker_4/grid_network_5_5/grid_network_5_5.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/simulation/worker_4/grid_network_5_5/trip_4.xml"/>
+        <tripinfo-output.write-unfinished value="False"/>
+        <statistic-output value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/simulation/worker_4/grid_network_5_5/statistic_4.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <no-warnings value="True"/>
+        <duration-log.statistics value="False"/>
+        <no-step-log value="True"/>
+    </report>
+
+    <random_number>
+        <seed value="73565"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+    </gui_only>
+
+</configuration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <vehicles loaded="3726" inserted="3708" running="61" waiting="18"/>
+    <teleports total="46" jam="4" yield="27" wrongLane="15"/>
+    <safety collisions="0" emergencyStops="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="3647" routeLength="1495.45" speed="4.76" duration="477.49" waitingTime="274.42" timeLoss="373.75" departDelay="110.88" departDelayWaiting="-1.00" totalTravelTime="1741415.00" totalDepartDelay="404382.86"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

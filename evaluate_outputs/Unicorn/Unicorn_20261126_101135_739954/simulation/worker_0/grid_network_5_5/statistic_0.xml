@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-26 10:15:34 by Eclipse SUMO libsumo Version 1.16.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261126_101135_739954/simulation/worker_0/grid_network_5_5/grid_network_5_5.net.xml"/>
+        <route-files value="/root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261126_101135_739954/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.rou.xml"/>
+        <additional-files value="/root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261126_101135_739954/simulation/worker_0/grid_network_5_5/grid_network_5_5.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261126_101135_739954/simulation/worker_0/grid_network_5_5/trip_0.xml"/>
+        <tripinfo-output.write-unfinished value="False"/>
+        <statistic-output value="/root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261126_101135_739954/simulation/worker_0/grid_network_5_5/statistic_0.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <no-warnings value="True"/>
+        <duration-log.statistics value="False"/>
+        <no-step-log value="True"/>
+    </report>
+
+    <random_number>
+        <seed value="1900"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+    </gui_only>
+
+</configuration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <vehicles loaded="3726" inserted="3694" running="38" waiting="32"/>
+    <teleports total="37" jam="7" yield="22" wrongLane="8"/>
+    <safety collisions="0" emergencyStops="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="3656" routeLength="1467.01" speed="4.82" duration="449.37" waitingTime="246.99" timeLoss="346.24" departDelay="147.60" departDelayWaiting="-1.00" totalTravelTime="1642910.00" totalDepartDelay="539634.16"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

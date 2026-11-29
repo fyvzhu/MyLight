@@ -1,0 +1,241 @@
+{
+  "metrics_at_observation_end": {
+    "episode": 0,
+    "seed": 32361,
+    "completed_vehicles": 3726,
+    "simulation_seconds": 3600.0,
+    "traffic_samples": 3600,
+    "queue_samples": 240,
+    "ATT": 340.1940418679549,
+    "AWT": 158.0252281266774,
+    "AQL": 8.247333333333334,
+    "Queue Length": 1.0924574074074074,
+    "Speed": 5.572597611495373,
+    "Intersection Delay": 17.963916853763724,
+    "Trip Completion Rate": 1.035,
+    "Trip Time": 340.1940418679549,
+    "Trip Delay": 242.15246108427266
+  },
+  "continuation_metrics": {
+    "episode": 0,
+    "seed": 32361,
+    "completed_vehicles": 3726,
+    "simulation_seconds": 4800.0,
+    "traffic_samples": 4800,
+    "queue_samples": 320,
+    "ATT": 340.1940418679549,
+    "AWT": 158.0252281266774,
+    "AQL": 6.1855,
+    "Queue Length": 0.8193430555555555,
+    "Speed": 4.17944820862153,
+    "Intersection Delay": 13.472937640322792,
+    "Trip Completion Rate": 0.77625,
+    "Trip Time": 340.1940418679549,
+    "Trip Delay": 242.15246108427266
+  },
+  "sumo_statistics_at_continuation_end": {
+    "loaded": "3726",
+    "inserted": "3726",
+    "running": "0",
+    "waiting": "0"
+  },
+  "ATT_note": "Completed trips only. Zero-completion ATT=0 is invalid for performance ranking.",
+  "decision_count": 320,
+  "counters_at_observation_end": {
+    "second": 3600,
+    "departed": 3726,
+    "arrived": 3726,
+    "pending": 0,
+    "uncompleted_including_pending": 0,
+    "teleports": 24
+  },
+  "uncompleted_vehicle_seconds": 2148377.0,
+  "cost_note": "Per-second (cumulative departures - cumulative arrivals + pending vehicles). Includes temporarily teleported inserted vehicles; does not equate lane vehicle IDs with all unfinished demand.",
+  "critic": {
+    "gamma": 0.95,
+    "horizons": {
+      "40": {
+        "discounted_omitted_tail_mass": 0.12851215656510312,
+        "all": {
+          "count": 6000,
+          "mean_prediction": -3.1853718097563832,
+          "mean_return": -2.55144130413774,
+          "mean_bias": -0.6339305056186434,
+          "rmse": 1.1633188985327034,
+          "explained_variance": 0.8367905579968598,
+          "quantile_count": 1,
+          "quantile_levels": [
+            0.5
+          ],
+          "empirical_coverage": null,
+          "mean_absolute_coverage_gap": null,
+          "pinball_loss": null,
+          "crossing_fraction": 0.0,
+          "mean_spread": 0.0
+        },
+        "periods": {
+          "0_1200": {
+            "count": 2000,
+            "mean_prediction": -3.4670570116713644,
+            "mean_return": -2.5449346043996175,
+            "mean_bias": -0.9221224072717468,
+            "rmse": 1.2413535434184246,
+            "explained_variance": 0.7805779978549655,
+            "quantile_count": 1,
+            "quantile_levels": [
+              0.5
+            ],
+            "empirical_coverage": null,
+            "mean_absolute_coverage_gap": null,
+            "pinball_loss": null,
+            "crossing_fraction": 0.0,
+            "mean_spread": 0.0
+          },
+          "1200_2400": {
+            "count": 2000,
+            "mean_prediction": -5.197682526826859,
+            "mean_return": -4.565904509976742,
+            "mean_bias": -0.6317780168501156,
+            "rmse": 1.467250533683991,
+            "explained_variance": 0.6787541966773091,
+            "quantile_count": 1,
+            "quantile_levels": [
+              0.5
+            ],
+            "empirical_coverage": null,
+            "mean_absolute_coverage_gap": null,
+            "pinball_loss": null,
+            "crossing_fraction": 0.0,
+            "mean_spread": 0.0
+          },
+          "2400_3600": {
+            "count": 2000,
+            "mean_prediction": -0.891375890770927,
+            "mean_return": -0.543484798036859,
+            "mean_bias": -0.34789109273406793,
+            "rmse": 0.6051031570704223,
+            "explained_variance": 0.6905705779570297,
+            "quantile_count": 1,
+            "quantile_levels": [
+              0.5
+            ],
+            "empirical_coverage": null,
+            "mean_absolute_coverage_gap": null,
+            "pinball_loss": null,
+            "crossing_fraction": 0.0,
+            "mean_spread": 0.0
+          }
+        },
+        "local_tail_score_vs_future_full_queue_spearman": 0.904476462126636,
+        "local_mean_score_vs_future_full_queue_spearman": 0.904476462126636,
+        "local_tail_incremental_partial_spearman": 0.0037242561389660613,
+        "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.8937995750806109,
+        "network_tail_incremental_partial_spearman": null,
+        "tail_score_vs_negative_mean_spearman": 1.0,
+        "tail_minus_mean_score_std": 0.0,
+        "spread_vs_future_queue_spearman": null
+      },
+      "80": {
+        "discounted_omitted_tail_mass": 0.01651537438501358,
+        "all": {
+          "count": 6000,
+          "mean_prediction": -3.1853718097563832,
+          "mean_return": -2.8478932853276633,
+          "mean_bias": -0.3374785244287203,
+          "rmse": 0.9810599512651449,
+          "explained_variance": 0.8739054684619019,
+          "quantile_count": 1,
+          "quantile_levels": [
+            0.5
+          ],
+          "empirical_coverage": null,
+          "mean_absolute_coverage_gap": null,
+          "pinball_loss": null,
+          "crossing_fraction": 0.0,
+          "mean_spread": 0.0
+        },
+        "periods": {
+          "0_1200": {
+            "count": 2000,
+            "mean_prediction": -3.4670570116713644,
+            "mean_return": -3.129551918004565,
+            "mean_bias": -0.33750509366679954,
+            "rmse": 0.8517440221530665,
+            "explained_variance": 0.844120356610631,
+            "quantile_count": 1,
+            "quantile_levels": [
+              0.5
+            ],
+            "empirical_coverage": null,
+            "mean_absolute_coverage_gap": null,
+            "pinball_loss": null,
+            "crossing_fraction": 0.0,
+            "mean_spread": 0.0
+          },
+          "1200_2400": {
+            "count": 2000,
+            "mean_prediction": -5.197682526826859,
+            "mean_return": -4.86815391530037,
+            "mean_bias": -0.32952861152648805,
+            "rmse": 1.3411956440583122,
+            "explained_variance": 0.7185428284957691,
+            "quantile_count": 1,
+            "quantile_levels": [
+              0.5
+            ],
+            "empirical_coverage": null,
+            "mean_absolute_coverage_gap": null,
+            "pinball_loss": null,
+            "crossing_fraction": 0.0,
+            "mean_spread": 0.0
+          },
+          "2400_3600": {
+            "count": 2000,
+            "mean_prediction": -0.891375890770927,
+            "mean_return": -0.5459740226780538,
+            "mean_bias": -0.34540186809287327,
+            "rmse": 0.6026294458575944,
+            "explained_variance": 0.6956234772208909,
+            "quantile_count": 1,
+            "quantile_levels": [
+              0.5
+            ],
+            "empirical_coverage": null,
+            "mean_absolute_coverage_gap": null,
+            "pinball_loss": null,
+            "crossing_fraction": 0.0,
+            "mean_spread": 0.0
+          }
+        },
+        "local_tail_score_vs_future_full_queue_spearman": 0.8397053055963885,
+        "local_mean_score_vs_future_full_queue_spearman": 0.8397053055963885,
+        "local_tail_incremental_partial_spearman": 0.0012858171792622314,
+        "network_tail_proxy_vs_future_uncompleted_time_spearman": 0.9970507236492939,
+        "network_tail_incremental_partial_spearman": null,
+        "tail_score_vs_negative_mean_spearman": 1.0,
+        "tail_minus_mean_score_std": 0.0,
+        "spread_vs_future_queue_spearman": null
+      }
+    },
+    "observation_seconds": 3600,
+    "continuation_seconds": 1200,
+    "target_note": "Own-policy finite discounted return samples, without Critic bootstrap. Predictions are continuing-value quantiles conditional on one seeded Critic latent draw. Coverage against finite returns is a diagnostic, NOT proof of conditional or asymptotic calibration.",
+    "dependence_note": "Time windows overlap and agents interact; counts are NOT independent sample sizes.",
+    "network_risk_note": "Mean of local lower-tail scores is a proxy, NOT CVaR of the joint network return."
+  },
+  "status": "passed",
+  "identity": "02f7dec43925f92b88d6018ccc9c1181611239223100101df7b4a0640e76d46b",
+  "case": {
+    "traffic_seed": 32361,
+    "latent_seed": 221,
+    "action_seed": 121
+  },
+  "method": "baseline",
+  "checkpoint_sha256": "206366883a795ac884350cdbe70ced2535ce4d72603a083ecfd4d2ef9ab3b7f1",
+  "arrays_sha256": "8744fafdc1e96b703e24d64c3ba74135df0b05acccb95bedfb8c77af9a4cd7b6",
+  "wall_seconds": 23.54331136494875,
+  "model_tensors_unchanged": true,
+  "ray_cluster_started": false,
+  "cuda_initialized": false,
+  "optimizer_updates": 0
+}

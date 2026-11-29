@@ -1,0 +1,24 @@
+{
+  "protocol_and_regeneration_tests": 12,
+  "existing_config_selection_early_stop_tests": 17,
+  "real_runtime_checks": {
+    "six_worker_unicorn_exports_real_measurements_and_valid_png": true,
+    "sampling_weights_optimizers_and_rng_identical_to_previous_lifecycle": true,
+    "resume_rolls_back_journal_and_reproduces_uninterrupted_learning_data": true,
+    "finished_resume_recreates_analysis_without_new_training": true,
+    "heterolight_early_stopping_exports_correct_end_update": true,
+    "empty_trip_fault_does_not_claim_convergence": true,
+    "joint_per_network_exports_with_disppo_kl2clip_aes_advanced_vae": true,
+    "source_maps_unchanged_and_no_tests_in_production_copies": true,
+    "models_retained": false
+  },
+  "new_dependencies": [],
+  "source_hashes": {
+    "convergence.py": "d2676775369b27c917f47be307f3431fb4e1ed8004580cb140c4df2910ab6e47",
+    "training.py": "b0232a668ca3978fca284a96c045289f987d6abde2dc950a8e8f11967174a4ad",
+    "parameters.py": "a1b1e94792f17709d19649f2b1a61ecbc409318e52df26b973bcfcdebd010841",
+    "run_paths.py": "5193ca4f587b32f97ebff28c4dbf476d97b169cefeb3569067b46e3c50ac79cc",
+    "config.yaml": "a7ab2f9564744d80786789f6afaa0b4a657e307c237645ead99942ff14deb0a3"
+  },
+  "scope": "Functional verification with shortened real rollouts, not a convergence/performance study."
+}

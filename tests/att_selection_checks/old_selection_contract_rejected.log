@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "/tmp/unicorn-att-check-i_v1rbi7/single/probe_att.py", line 39, in <module>
+    training.train(a.algorithm,driver.Unicorn if a.algorithm=='Unicorn' else driver.HeteroLight,
+  File "/tmp/unicorn-att-check-i_v1rbi7/single/training.py", line 167, in train
+    raise ValueError('Training/validation settings differ from the frozen checkpoint configuration')
+ValueError: Training/validation settings differ from the frozen checkpoint configuration

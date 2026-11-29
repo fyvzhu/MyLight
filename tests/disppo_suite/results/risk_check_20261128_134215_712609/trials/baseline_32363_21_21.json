@@ -1,0 +1,25 @@
+{
+  "selfcheck": {
+    "passive_probe_actions_rewards_probabilities_exact": true,
+    "repeat_replay_exact": true,
+    "extended_horizon_prefix_exact": true,
+    "observation_seconds": 300,
+    "actor_updates": 0,
+    "critic_updates": 0
+  },
+  "status": "passed",
+  "identity": "0c96daf2a4ecfe604a90f887112f851638dc64eb9017687cf7603cff0754d13c",
+  "case": {
+    "traffic_seed": 32363,
+    "latent_seed": 21,
+    "action_seed": 21
+  },
+  "method": "baseline",
+  "checkpoint_sha256": "206366883a795ac884350cdbe70ced2535ce4d72603a083ecfd4d2ef9ab3b7f1",
+  "arrays_sha256": "8739c76e681f900923b900c9df0ef75cf421d39cabb54650c4b9ad19b6a76d85",
+  "wall_seconds": 3.8652122542262077,
+  "model_tensors_unchanged": true,
+  "ray_cluster_started": false,
+  "cuda_initialized": false,
+  "optimizer_updates": 0
+}

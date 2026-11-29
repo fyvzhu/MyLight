@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "core_checks": "selfcheck/results.json",
+  "core_checks_sha256": "95d6464d94f5eb9b94e5a2a367260e6d8099629ff2ff89646d4ce90ffa1991c8",
+  "followup_checks": "post_checks/results.json",
+  "followup_checks_sha256": "7cdea8b5e9cae553a573c0a7004cf0695e5049d7630d8fb1286811c97dfb49f2",
+  "current_script_sha256": {
+    "adapt.py": "9804d775e043a2cc099b6408361ec4fa469243d19c840abb31c77baaf8455d3c",
+    "check.py": "b89a68c014a4572d9d489125ae05e171dc34d216ff61cd1d86a04614d2a8a258",
+    "probe.py": "f74fc31421c068b96de2c2f7584bba75eb8ba2afb19ae921be40e780f1b2c4c5",
+    "report.py": "837a8f5cfeb3f57bb91025933c64585674404976a380e4032ff6181b9ac7e741",
+    "run.py": "71a2b4315b6def8d453803323972c3517e5ca3bc3286b7efedccd28681241b2b",
+    "suite_common.py": "ae13ac7ee1367a6f7c2e360b5afcd926986b0737e74c4786ffa49b27b5e73492"
+  },
+  "python_syntax": true,
+  "entrypoint_help": true,
+  "per_seed_bad_ATT_gate_and_report_handoff_check": true,
+  "production_and_existing_experiments_unchanged": true,
+  "real_400_update_run_started": false,
+  "disposable_selfcheck_models_removed": true
+}

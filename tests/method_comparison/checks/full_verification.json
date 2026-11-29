@@ -1,0 +1,16 @@
+{
+  "methods": [
+    "baseline",
+    "disppo",
+    "joint",
+    "kl2clip",
+    "aes"
+  ],
+  "six_workers_each": true,
+  "seconds_each": 3600,
+  "updates_each": 1,
+  "first_four_checks": "full_baseline.log, full_disppo.log, full_joint.log, full_kl2clip.log; completed before fifth-arm correction",
+  "corrected_fifth_check": "full_aes_verification.json",
+  "performance_evidence": false,
+  "production_inputs_unchanged": true
+}

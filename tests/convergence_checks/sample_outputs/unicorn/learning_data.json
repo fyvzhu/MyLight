@@ -1,0 +1,141 @@
+{
+  "format_version": "trex_validation_convergence_v1",
+  "reference": "https://doi.org/10.1186/s12544-026-00841-1",
+  "adaptation": "Frozen-policy validation ATT; trailing full windows, terminal reference mean and minimum stable update span",
+  "analysis_config": {
+    "final_window": 5,
+    "minimum_stable_updates": 500,
+    "relative_tolerance": 0.05,
+    "smoothing_window": 3
+  },
+  "metadata": {
+    "algorithm": "Unicorn",
+    "run_name": "Unicorn_20261126_114322_034580",
+    "training_seed": 59,
+    "training_mode": "single",
+    "networks": [
+      "grid_network_5_5"
+    ],
+    "worker_plan": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 6
+      }
+    ],
+    "completed_updates": 2,
+    "budget_updates": 2,
+    "validation_interval": 1,
+    "validation_seeds": [
+      21001,
+      21002
+    ],
+    "validation_policy_seed": 2026,
+    "validation_max_steps": 600,
+    "training_status": "budget_exhausted",
+    "stop_reason": "max_episodes",
+    "ppo_variant": "unicorn",
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "advanced_vae": false
+  },
+  "definitions": {
+    "x_axis": "completed PPO updates, not SUMO seconds, gradient epochs or individual Worker episodes",
+    "ATT": "Mean completed-trip travel time (s), equal weight over fixed validation traffic seeds",
+    "overall": "Equal weight per training-network validation mean",
+    "reward": "Mean sampled episode reward across Workers; per-network means stored separately",
+    "FPD": "abs(last smoothed ATT - minimum smoothed ATT) / minimum smoothed ATT",
+    "CR": "sign(initial smoothed ATT - last smoothed ATT) / estimated convergence update; null if unconfirmed",
+    "uncertainty": "One training seed; no cross-training-seed confidence band is inferred",
+    "scope": "Retrospective empirical stability within this observed budget, not proof of convergence or guaranteed future budget"
+  },
+  "training_rewards": [
+    {
+      "completed_updates": 1,
+      "reward": -0.23952380952380956,
+      "networks": {
+        "grid_network_5_5": -0.23952380952380956
+      }
+    },
+    {
+      "completed_updates": 2,
+      "reward": -0.24492063492063487,
+      "networks": {
+        "grid_network_5_5": -0.24492063492063487
+      }
+    }
+  ],
+  "validation": [
+    {
+      "completed_updates": 1,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 330.4236783320923,
+        "Queue Length": 0.86675,
+        "Trip Completion Rate": 0.1225
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 330.4236783320923,
+            "Queue Length": 0.86675,
+            "Trip Completion Rate": 0.1225
+          },
+          "episodes": [
+            {
+              "ATT": 356.67088607594934,
+              "Queue Length": 0.8693000000000001,
+              "Trip Completion Rate": 0.13166666666666665,
+              "seed": 21001,
+              "completed_vehicles": 79
+            },
+            {
+              "ATT": 304.1764705882353,
+              "Queue Length": 0.8642,
+              "Trip Completion Rate": 0.11333333333333333,
+              "seed": 21002,
+              "completed_vehicles": 68
+            }
+          ]
+        }
+      }
+    },
+    {
+      "completed_updates": 2,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 331.84063615709186,
+        "Queue Length": 0.8574055555555555,
+        "Trip Completion Rate": 0.13083333333333333
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 331.84063615709186,
+            "Queue Length": 0.8574055555555555,
+            "Trip Completion Rate": 0.13083333333333333
+          },
+          "episodes": [
+            {
+              "ATT": 351.8607594936709,
+              "Queue Length": 0.8706111111111111,
+              "Trip Completion Rate": 0.13166666666666665,
+              "seed": 21001,
+              "completed_vehicles": 79
+            },
+            {
+              "ATT": 311.8205128205128,
+              "Queue Length": 0.8442,
+              "Trip Completion Rate": 0.13,
+              "seed": 21002,
+              "completed_vehicles": 78
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

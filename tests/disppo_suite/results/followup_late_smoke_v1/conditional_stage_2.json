@@ -1,0 +1,264 @@
+{
+  "status": "conditional_stage_complete_requires_review",
+  "replicates_completed": 2,
+  "maximum_planned_replicates": 4,
+  "groups": [
+    {
+      "method": "baseline",
+      "traffic_seed": 1400,
+      "anchor_seconds": 2400,
+      "continuations": 2,
+      "same_prefix_verified": true,
+      "horizons": {
+        "40": {
+          "continuations": 2,
+          "prediction_network_mean": -2.8798202806711197,
+          "sample_network_return_mean": -2.7184666060545406,
+          "mean_prediction_bias": -0.16135367461657954,
+          "fixed_prediction_mse": 0.6079915694249948,
+          "return_sample_variance_component": 0.05009459908503529,
+          "squared_mean_bias_component": 0.5578969703399597,
+          "bias_component_fraction": 0.9176064248186667,
+          "residual_network_mean_MC_standard_error": 0.09498094097652698,
+          "exploratory_t_interval_mean_bias": [
+            -1.368200956723304,
+            1.0454936074901449
+          ],
+          "critic_latent_std_network_mean": 0.001297749556659136,
+          "policy_future_std_network_return": 0.1343233348959629,
+          "mixture_levels": [
+            0.1,
+            0.25,
+            0.5,
+            0.75,
+            0.9
+          ],
+          "mixture_pooled_empirical_coverage": [
+            0.36,
+            0.36,
+            0.36,
+            0.36,
+            0.38
+          ],
+          "mixture_pooled_absolute_coverage_gap": 0.284,
+          "top_positive_bias_agent_indices": [
+            6,
+            2,
+            1,
+            10,
+            14
+          ],
+          "top_positive_bias_values": [
+            1.209731191195341,
+            0.9942789721577636,
+            0.8420758756937046,
+            0.805129419094416,
+            0.4664920800647705
+          ],
+          "limits": [
+            "Sample variance component is not proven irreducible environmental noise.",
+            "t interval assumes approximate normality and is exploratory with few continuations.",
+            "Fixed traffic/simulator seed: only future policy randomness is resampled.",
+            "Mixture quantiles approximate quantile atoms, not an exact continuous distribution.",
+            "Mean of local distributions is not the network-return distribution."
+          ]
+        },
+        "80": {
+          "continuations": 2,
+          "prediction_network_mean": -2.8798202806711197,
+          "sample_network_return_mean": -2.7591505682150768,
+          "mean_prediction_bias": -0.12066971245604301,
+          "fixed_prediction_mse": 0.6067059732615661,
+          "return_sample_variance_component": 0.05381095432074818,
+          "squared_mean_bias_component": 0.552895018940818,
+          "bias_component_fraction": 0.9113063713029429,
+          "residual_network_mean_MC_standard_error": 0.09567000016323685,
+          "exploratory_t_interval_mean_bias": [
+            -1.3362723216646224,
+            1.0949328967525365
+          ],
+          "critic_latent_std_network_mean": 0.001297749556659136,
+          "policy_future_std_network_return": 0.13529781174308553,
+          "mixture_levels": [
+            0.1,
+            0.25,
+            0.5,
+            0.75,
+            0.9
+          ],
+          "mixture_pooled_empirical_coverage": [
+            0.4,
+            0.4,
+            0.4,
+            0.4,
+            0.42
+          ],
+          "mixture_pooled_absolute_coverage_gap": 0.276,
+          "top_positive_bias_agent_indices": [
+            6,
+            2,
+            1,
+            10,
+            14
+          ],
+          "top_positive_bias_values": [
+            1.2360052052573822,
+            1.0112224967998942,
+            0.8491394641468242,
+            0.8432092348581115,
+            0.5452405895562951
+          ],
+          "limits": [
+            "Sample variance component is not proven irreducible environmental noise.",
+            "t interval assumes approximate normality and is exploratory with few continuations.",
+            "Fixed traffic/simulator seed: only future policy randomness is resampled.",
+            "Mixture quantiles approximate quantile atoms, not an exact continuous distribution.",
+            "Mean of local distributions is not the network-return distribution."
+          ]
+        }
+      }
+    },
+    {
+      "method": "disppo",
+      "traffic_seed": 1400,
+      "anchor_seconds": 2400,
+      "continuations": 2,
+      "same_prefix_verified": true,
+      "horizons": {
+        "40": {
+          "continuations": 2,
+          "prediction_network_mean": -5.1251262794960954,
+          "sample_network_return_mean": -8.317296255325827,
+          "mean_prediction_bias": 3.1921699758297315,
+          "fixed_prediction_mse": 17.42354336643108,
+          "return_sample_variance_component": 0.053221775620513674,
+          "squared_mean_bias_component": 17.370321590810565,
+          "bias_component_fraction": 0.9969454103277836,
+          "residual_network_mean_MC_standard_error": 0.032844912690022314,
+          "exploratory_t_interval_mean_bias": [
+            2.7748357906400702,
+            3.609504161019391
+          ],
+          "critic_latent_std_network_mean": 0.002103450077127062,
+          "policy_future_std_network_return": 0.05650036957042381,
+          "mixture_levels": [
+            0.1,
+            0.25,
+            0.5,
+            0.75,
+            0.9
+          ],
+          "mixture_pooled_empirical_coverage": [
+            0.72,
+            0.82,
+            0.92,
+            0.94,
+            0.96
+          ],
+          "mixture_pooled_absolute_coverage_gap": 0.372,
+          "top_positive_bias_agent_indices": [
+            7,
+            8,
+            1,
+            9,
+            6
+          ],
+          "top_positive_bias_values": [
+            9.403149497611018,
+            8.763351829011707,
+            6.93126590840169,
+            6.041771583428029,
+            5.718618293565541
+          ],
+          "limits": [
+            "Sample variance component is not proven irreducible environmental noise.",
+            "t interval assumes approximate normality and is exploratory with few continuations.",
+            "Fixed traffic/simulator seed: only future policy randomness is resampled.",
+            "Mixture quantiles approximate quantile atoms, not an exact continuous distribution.",
+            "Mean of local distributions is not the network-return distribution."
+          ]
+        },
+        "80": {
+          "continuations": 2,
+          "prediction_network_mean": -5.1251262794960954,
+          "sample_network_return_mean": -9.22024380414551,
+          "mean_prediction_bias": 4.095117524649416,
+          "fixed_prediction_mse": 25.97069287411161,
+          "return_sample_variance_component": 0.05821166590376934,
+          "squared_mean_bias_component": 25.91248120820784,
+          "bias_component_fraction": 0.9977585632317959,
+          "residual_network_mean_MC_standard_error": 0.014377842279241104,
+          "exploratory_t_interval_mean_bias": [
+            3.9124297169812485,
+            4.277805332317582
+          ],
+          "critic_latent_std_network_mean": 0.002103450077127062,
+          "policy_future_std_network_return": 0.03038398813819781,
+          "mixture_levels": [
+            0.1,
+            0.25,
+            0.5,
+            0.75,
+            0.9
+          ],
+          "mixture_pooled_empirical_coverage": [
+            0.8,
+            0.88,
+            0.94,
+            0.94,
+            1.0
+          ],
+          "mixture_pooled_absolute_coverage_gap": 0.41200000000000003,
+          "top_positive_bias_agent_indices": [
+            7,
+            8,
+            9,
+            1,
+            6
+          ],
+          "top_positive_bias_values": [
+            10.847690246354812,
+            10.455556346112935,
+            7.58834927833363,
+            7.519455829245251,
+            6.9595686782807675
+          ],
+          "limits": [
+            "Sample variance component is not proven irreducible environmental noise.",
+            "t interval assumes approximate normality and is exploratory with few continuations.",
+            "Fixed traffic/simulator seed: only future policy randomness is resampled.",
+            "Mixture quantiles approximate quantile atoms, not an exact continuous distribution.",
+            "Mean of local distributions is not the network-return distribution."
+          ]
+        }
+      }
+    }
+  ],
+  "information_probes": {
+    "baseline": {
+      "40": {
+        "status": "insufficient_traffic_groups",
+        "traffic_groups": 1
+      },
+      "80": {
+        "status": "insufficient_traffic_groups",
+        "traffic_groups": 1
+      }
+    },
+    "disppo": {
+      "40": {
+        "status": "insufficient_traffic_groups",
+        "traffic_groups": 1
+      },
+      "80": {
+        "status": "insufficient_traffic_groups",
+        "traffic_groups": 1
+      }
+    }
+  },
+  "optimizer_updates": 0,
+  "best_model_selection_changed": false,
+  "training_candidate_selected": false,
+  "next_step": "Review repeatable bias versus policy variation, horizon sensitivity, and same-information/privileged cost probes before specifying ONE 100-update candidate.",
+  "training_not_started": true
+}

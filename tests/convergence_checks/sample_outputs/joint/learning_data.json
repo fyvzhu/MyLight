@@ -1,0 +1,128 @@
+{
+  "format_version": "trex_validation_convergence_v1",
+  "reference": "https://doi.org/10.1186/s12544-026-00841-1",
+  "adaptation": "Frozen-policy validation ATT; trailing full windows, terminal reference mean and minimum stable update span",
+  "analysis_config": {
+    "final_window": 5,
+    "minimum_stable_updates": 500,
+    "relative_tolerance": 0.05,
+    "smoothing_window": 3
+  },
+  "metadata": {
+    "algorithm": "Unicorn",
+    "run_name": "Unicorn_20261126_114622_246693",
+    "training_seed": 59,
+    "training_mode": "joint",
+    "networks": [
+      "grid_network_5_5",
+      "arterial_network_4_4"
+    ],
+    "worker_plan": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 1
+      },
+      {
+        "name": "arterial_network_4_4",
+        "workers": 1
+      }
+    ],
+    "completed_updates": 1,
+    "budget_updates": 1,
+    "validation_interval": 1,
+    "validation_seeds": [
+      21001,
+      21002
+    ],
+    "validation_policy_seed": 2026,
+    "validation_max_steps": 600,
+    "training_status": "budget_exhausted",
+    "stop_reason": "max_episodes",
+    "ppo_variant": "disppo",
+    "clipping": "kl2clip",
+    "aes": true,
+    "advanced_vae": true
+  },
+  "definitions": {
+    "x_axis": "completed PPO updates, not SUMO seconds, gradient epochs or individual Worker episodes",
+    "ATT": "Mean completed-trip travel time (s), equal weight over fixed validation traffic seeds",
+    "overall": "Equal weight per training-network validation mean",
+    "reward": "Mean sampled episode reward across Workers; per-network means stored separately",
+    "FPD": "abs(last smoothed ATT - minimum smoothed ATT) / minimum smoothed ATT",
+    "CR": "sign(initial smoothed ATT - last smoothed ATT) / estimated convergence update; null if unconfirmed",
+    "uncertainty": "One training seed; no cross-training-seed confidence band is inferred",
+    "scope": "Retrospective empirical stability within this observed budget, not proof of convergence or guaranteed future budget"
+  },
+  "training_rewards": [
+    {
+      "completed_updates": 1,
+      "reward": -0.2019345238095238,
+      "networks": {
+        "grid_network_5_5": -0.2476190476190476,
+        "arterial_network_4_4": -0.15625
+      }
+    }
+  ],
+  "validation": [
+    {
+      "completed_updates": 1,
+      "valid": true,
+      "reason": null,
+      "metrics": {
+        "ATT": 353.1264219904681,
+        "Queue Length": 0.8283423611111111,
+        "Trip Completion Rate": 0.08541666666666667
+      },
+      "networks": {
+        "grid_network_5_5": {
+          "valid": true,
+          "metrics": {
+            "ATT": 322.94967656012176,
+            "Queue Length": 0.8687333333333334,
+            "Trip Completion Rate": 0.12083333333333333
+          },
+          "episodes": [
+            {
+              "ATT": 352.65277777777777,
+              "Queue Length": 0.8807777777777779,
+              "Trip Completion Rate": 0.12,
+              "seed": 21001,
+              "completed_vehicles": 72
+            },
+            {
+              "ATT": 293.24657534246575,
+              "Queue Length": 0.8566888888888888,
+              "Trip Completion Rate": 0.12166666666666667,
+              "seed": 21002,
+              "completed_vehicles": 73
+            }
+          ]
+        },
+        "arterial_network_4_4": {
+          "valid": true,
+          "metrics": {
+            "ATT": 383.3031674208145,
+            "Queue Length": 0.7879513888888889,
+            "Trip Completion Rate": 0.05
+          },
+          "episodes": [
+            {
+              "ATT": 342.0769230769231,
+              "Queue Length": 0.7965798611111111,
+              "Trip Completion Rate": 0.043333333333333335,
+              "seed": 21001,
+              "completed_vehicles": 26
+            },
+            {
+              "ATT": 424.52941176470586,
+              "Queue Length": 0.7793229166666666,
+              "Trip Completion Rate": 0.056666666666666664,
+              "seed": 21002,
+              "completed_vehicles": 34
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

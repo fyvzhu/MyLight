@@ -1,0 +1,532 @@
+{
+  "status": "offline_probes_complete_branches_required",
+  "identity": "3b1782fafb337b7d95b62f4e8db4f06f05fb15bd360bd4fdeb6080a83ed35edd",
+  "optimizer_updates_to_Unicorn": 0,
+  "methods": {
+    "baseline": {
+      "2": {
+        "folds": [
+          {
+            "heldout_traffic_seed": 1000,
+            "train_traffic_seeds": [
+              1400,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 116.10102579487878,
+                "mae": 94.37237336974651,
+                "mean_bias": 17.510973085836685,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 118.10237538399898,
+                "mae": 94.04856006135665,
+                "mean_bias": 19.150032859062037,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 118.10237538399869,
+                "mae": 94.04856006135641,
+                "mean_bias": 19.150032859061813,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 12.3172471578198,
+                "mae": 9.324900397444912,
+                "mean_bias": 0.3127617092820924,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 10.657283237239813,
+                "mae": 8.18351527098454,
+                "mean_bias": 0.02356815801224278,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 1400,
+            "train_traffic_seeds": [
+              1000,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 115.54957833077539,
+                "mae": 94.70135832644506,
+                "mean_bias": 28.92825034789748,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 114.1770836450524,
+                "mae": 94.06175224034259,
+                "mean_bias": 27.73418108174045,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 114.17708364505279,
+                "mae": 94.06175224034286,
+                "mean_bias": 27.734181081740484,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 11.784863924453658,
+                "mae": 9.123920610127218,
+                "mean_bias": -1.302846062458516,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 10.652193422715152,
+                "mae": 8.385282451149326,
+                "mean_bias": -0.849228559674206,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 32361,
+            "train_traffic_seeds": [
+              1000,
+              1400
+            ],
+            "features": {
+              "clock": {
+                "rmse": 137.30721811148442,
+                "mae": 118.35391814081372,
+                "mean_bias": -37.65203053698856,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 145.0756814719371,
+                "mae": 119.65991952432057,
+                "mean_bias": -36.58368815716896,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 145.07568147193714,
+                "mae": 119.65991952432053,
+                "mean_bias": -36.58368815716883,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 11.607919795644726,
+                "mae": 8.933385983096146,
+                "mean_bias": 1.2099083091927756,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 10.4912815430608,
+                "mae": 8.081560664967087,
+                "mean_bias": 0.9781935680854132,
+                "count": 2160
+              }
+            }
+          }
+        ],
+        "macro_rmse": {
+          "clock": 122.98594074571287,
+          "value": 125.78504683366282,
+          "quantiles": 125.78504683366288,
+          "physical": 11.90334362597273,
+          "combined": 10.60025273433859
+        }
+      },
+      "4": {
+        "folds": [
+          {
+            "heldout_traffic_seed": 1000,
+            "train_traffic_seeds": [
+              1400,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 115.7853582903913,
+                "mae": 93.98684969100096,
+                "mean_bias": 17.240356477257837,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 118.03842578627467,
+                "mae": 94.23973235864177,
+                "mean_bias": 18.904814518750722,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 118.03842578627432,
+                "mae": 94.23973235864165,
+                "mean_bias": 18.90481451875066,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 14.799379613264657,
+                "mae": 11.333965288124242,
+                "mean_bias": 0.8296813528130448,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 11.815024463922654,
+                "mae": 9.095221368448414,
+                "mean_bias": 0.23711698157761324,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 1400,
+            "train_traffic_seeds": [
+              1000,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 115.21496539081491,
+                "mae": 94.3541230587482,
+                "mean_bias": 28.691554405385265,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 113.74250341909543,
+                "mae": 93.82305997844637,
+                "mean_bias": 27.43363298644342,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 113.74250341909527,
+                "mae": 93.8230599784463,
+                "mean_bias": 27.43363298644368,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 14.593981948392916,
+                "mae": 11.330285164326886,
+                "mean_bias": -1.1803285248160431,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 11.97449214663283,
+                "mae": 9.3624942215878,
+                "mean_bias": -0.6893369022944867,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 32361,
+            "train_traffic_seeds": [
+              1000,
+              1400
+            ],
+            "features": {
+              "clock": {
+                "rmse": 136.8302483428962,
+                "mae": 117.95159245001388,
+                "mean_bias": -37.84630105042367,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 145.15701512708642,
+                "mae": 119.43547006581346,
+                "mean_bias": -36.78072648979564,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 145.15701512708654,
+                "mae": 119.4354700658134,
+                "mean_bias": -36.78072648979577,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 13.640615443577676,
+                "mae": 10.555534007018172,
+                "mean_bias": 1.0970916053464348,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 11.601210400753228,
+                "mae": 8.957963999507367,
+                "mean_bias": 0.6784479480531763,
+                "count": 2160
+              }
+            }
+          }
+        ],
+        "macro_rmse": {
+          "clock": 122.6101906747008,
+          "value": 125.64598144415218,
+          "quantiles": 125.64598144415204,
+          "physical": 14.34465900174508,
+          "combined": 11.79690900376957
+        }
+      }
+    },
+    "disppo": {
+      "2": {
+        "folds": [
+          {
+            "heldout_traffic_seed": 1000,
+            "train_traffic_seeds": [
+              1400,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 118.03378910694215,
+                "mae": 99.74772249205392,
+                "mean_bias": -13.447664184329867,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 113.24210176333479,
+                "mae": 94.6615047790313,
+                "mean_bias": -11.561446966860112,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 84.53082333273605,
+                "mae": 67.08986049586656,
+                "mean_bias": -7.116663664784231,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 12.09093258450845,
+                "mae": 8.996093980217527,
+                "mean_bias": 1.6122991265725228,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 12.142528817683147,
+                "mae": 9.34091655785098,
+                "mean_bias": 1.7806163131921477,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 1400,
+            "train_traffic_seeds": [
+              1000,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 128.25381261194664,
+                "mae": 105.46565645913026,
+                "mean_bias": 1.8374076728539186,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 135.97166745526263,
+                "mae": 109.12795740474233,
+                "mean_bias": 10.168920892496885,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 101.54687597196562,
+                "mae": 82.65189536941514,
+                "mean_bias": -10.273162946610503,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 13.350643674027037,
+                "mae": 10.026394368144146,
+                "mean_bias": 0.9926273143459264,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 12.509210447684854,
+                "mae": 9.716732491133456,
+                "mean_bias": -0.41162531941694436,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 32361,
+            "train_traffic_seeds": [
+              1000,
+              1400
+            ],
+            "features": {
+              "clock": {
+                "rmse": 112.13085018603343,
+                "mae": 92.37615308289942,
+                "mean_bias": 20.99326715018267,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 112.89386685553062,
+                "mae": 92.72757640809475,
+                "mean_bias": 13.691141225290052,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 86.22085337788785,
+                "mae": 68.34416808821598,
+                "mean_bias": 19.753051571022908,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 11.890164888169718,
+                "mae": 9.101350105125578,
+                "mean_bias": -2.2231597663666944,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 10.806658613612138,
+                "mae": 8.321018863782385,
+                "mean_bias": -0.8826194521868402,
+                "count": 2160
+              }
+            }
+          }
+        ],
+        "macro_rmse": {
+          "clock": 119.47281730164075,
+          "value": 120.70254535804268,
+          "quantiles": 90.76618422752983,
+          "physical": 12.4439137155684,
+          "combined": 11.819465959660045
+        }
+      },
+      "4": {
+        "folds": [
+          {
+            "heldout_traffic_seed": 1000,
+            "train_traffic_seeds": [
+              1400,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 117.584679777013,
+                "mae": 99.34712684057237,
+                "mean_bias": -13.943481226289123,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 113.06886799458609,
+                "mae": 94.82254779718674,
+                "mean_bias": -11.92016371957894,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 84.3234870713109,
+                "mae": 66.58915707742554,
+                "mean_bias": -7.206708251953855,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 14.61175207042425,
+                "mae": 11.024029792196504,
+                "mean_bias": 1.4140916120800338,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 12.78220120378617,
+                "mae": 9.813975938831186,
+                "mean_bias": 1.4033913506179652,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 1400,
+            "train_traffic_seeds": [
+              1000,
+              32361
+            ],
+            "features": {
+              "clock": {
+                "rmse": 127.67164875842981,
+                "mae": 105.05736414682978,
+                "mean_bias": 1.5116962867609631,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 135.8452412443725,
+                "mae": 109.29838177939162,
+                "mean_bias": 10.218935636418545,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 101.05239170591872,
+                "mae": 82.12692871495645,
+                "mean_bias": -9.921629115292141,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 15.758968936201422,
+                "mae": 11.889633261143704,
+                "mean_bias": 1.4984762492817518,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 13.234752243888918,
+                "mae": 10.332381623199264,
+                "mean_bias": -0.21991739524822723,
+                "count": 2160
+              }
+            }
+          },
+          {
+            "heldout_traffic_seed": 32361,
+            "train_traffic_seeds": [
+              1000,
+              1400
+            ],
+            "features": {
+              "clock": {
+                "rmse": 111.5152786582174,
+                "mae": 91.96622653477729,
+                "mean_bias": 20.635479486603387,
+                "count": 2160
+              },
+              "value": {
+                "rmse": 112.71153613546386,
+                "mae": 92.74929838227864,
+                "mean_bias": 13.27642769984532,
+                "count": 2160
+              },
+              "quantiles": {
+                "rmse": 85.54844581555939,
+                "mae": 67.70968030750795,
+                "mean_bias": 19.534374228059733,
+                "count": 2160
+              },
+              "physical": {
+                "rmse": 14.209318090950395,
+                "mae": 11.044870414126578,
+                "mean_bias": -2.223988485787577,
+                "count": 2160
+              },
+              "combined": {
+                "rmse": 11.587857302069303,
+                "mae": 8.935839539715577,
+                "mean_bias": -0.7061945130183381,
+                "count": 2160
+              }
+            }
+          }
+        ],
+        "macro_rmse": {
+          "clock": 118.9238690645534,
+          "value": 120.54188179147415,
+          "quantiles": 90.30810819759633,
+          "physical": 14.860013032525357,
+          "combined": 12.534936916581463
+        }
+      }
+    }
+  },
+  "target": "Mean outstanding vehicles (inserted-not-arrived + pending), over next H decisions.",
+  "regression": "Fixed ridge .01 with training-fold-only standardization. Models fitted separately for each frozen policy.",
+  "limits": [
+    "Only three traffic seeds; exploratory cross-traffic prediction, not final policy generalization.",
+    "Overlapping windows and policy repetitions are not independent state samples.",
+    "Physical features contain global backlog/pending and lane data not certified available to the existing Actor.",
+    "Improvement from physical inputs does not prove the existing full observation or representation is insufficient.",
+    "No Actor or Critic weights are fitted here; these linear probes are not a new controller."
+  ]
+}

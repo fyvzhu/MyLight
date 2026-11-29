@@ -1,0 +1,45 @@
+{
+  "methods": {
+    "baseline": {
+      "ppo_variant": "unicorn",
+      "advanced_vae": false,
+      "clipping": "fixed_clipping",
+      "aes": false
+    },
+    "disppo": {
+      "ppo_variant": "disppo",
+      "advanced_vae": false,
+      "clipping": "fixed_clipping",
+      "aes": false
+    },
+    "joint": {
+      "ppo_variant": "unicorn",
+      "advanced_vae": true,
+      "clipping": "fixed_clipping",
+      "aes": false
+    },
+    "kl2clip": {
+      "ppo_variant": "unicorn",
+      "advanced_vae": false,
+      "clipping": "kl2clip",
+      "aes": false
+    },
+    "aes": {
+      "ppo_variant": "unicorn",
+      "advanced_vae": false,
+      "clipping": "fixed_clipping",
+      "aes": true
+    }
+  },
+  "tested_training_seeds": [
+    0,
+    31,
+    47
+  ],
+  "budget_updates": 400,
+  "default_pause_update": 100,
+  "case_count": 15,
+  "source_and_case_config_hashes_verified": true,
+  "syntax_checked": true,
+  "staged_outputs": true
+}

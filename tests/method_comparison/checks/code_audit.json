@@ -1,0 +1,34 @@
+{
+  "disppo": {
+    "targets_loss_gradients_and_value_clip_match_author": true,
+    "reference_sha256": "0f5db2dcab0d1ebc6cd9b87508cb267d40cb924108053ea9e8d158b76e8dcf1f"
+  },
+  "kl2clip": {
+    "bernoulli_extrema_satisfy_categorical_budget": true,
+    "at_probability_025": [
+      0.8163743811330288,
+      1.2000000000000006
+    ]
+  },
+  "aes": {
+    "independent_formula_and_restore_match": true,
+    "actor_steps": 18
+  },
+  "value_gradient_scale_example": {
+    "absolute_error": 100.0,
+    "external_vl_factor": 0.5,
+    "scalar_mse_gradient": 100.0,
+    "quantile_huber_center_gradient": 0.1250000149011612,
+    "scope": "Constructed scalar example. Not a measured production gradient or an Adam update ratio."
+  },
+  "stochastic_policy_control": {
+    "fixed_noise_step_vs_batch_max_error": 4.470348358154297e-08,
+    "eval_mode_fresh_noise_max_policy_difference": 0.030146658420562744,
+    "scope": "Synthetic observations, unchanged weights. Zero-noise control checks GRU replay."
+  },
+  "advantage_lambda_configuration": {
+    "declared_LAMBDA_ADV": 0.98,
+    "scalar_path_hardcodes_095": true,
+    "current_disppo_lambda": 0.95
+  }
+}

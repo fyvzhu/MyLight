@@ -1,0 +1,33 @@
+{
+  "output": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_legacy_1400_v1",
+  "identity": "8a28cbb4a377e76ba8d47193ee958a65eb00adbfd18d2218d120ed529f597fc1",
+  "method": "baseline",
+  "checkpoint_sha256": "206366883a795ac884350cdbe70ced2535ce4d72603a083ecfd4d2ef9ab3b7f1",
+  "legacy_reference_root": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/repeated_evaluation",
+  "cases": [
+    {
+      "traffic_seed": 1400,
+      "latent_seed": 21,
+      "action_seed": 21,
+      "rng_mode": "legacy_joint"
+    }
+  ],
+  "critic_seed": 190001,
+  "traffic_seeds": [
+    1400
+  ],
+  "latent_seeds": [
+    21,
+    121
+  ],
+  "action_seeds": [
+    21,
+    121
+  ],
+  "legacy_policy_seed": 21,
+  "observation_seconds": 3600,
+  "horizons": [
+    40,
+    80
+  ]
+}

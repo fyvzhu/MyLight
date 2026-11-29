@@ -1,0 +1,1247 @@
+{
+  "status": "no_supported_improved_candidate",
+  "recommended_method": null,
+  "completed_updates_per_arm": 2,
+  "training_seeds": [
+    0
+  ],
+  "primary_endpoint": "best_att",
+  "ranked_candidates": [
+    {
+      "method": "mean_consistency",
+      "eligible": false,
+      "gates": {
+        "ATT_1percent_better_than_baseline": false,
+        "ATT_1percent_better_than_full_DisPPO": false,
+        "mean_completion_not_lower_than_baseline": false,
+        "mean_completion_within_half_percent_of_full_DisPPO": true,
+        "queue_within_1percent_of_baseline": true,
+        "worst20_ATT_within_2percent_of_baseline": true,
+        "each_seed_ATT_within_10percent_of_baseline": true,
+        "each_seed_completion_within_2percent_of_baseline": true
+      },
+      "metrics": {
+        "ATT": 295.51666666666665,
+        "AWT": 170.13333333333333,
+        "AQL": 5.86,
+        "Queue Length": 0.8261000000000001,
+        "completed_vehicles": 60,
+        "unfinished": 429,
+        "pending": 25,
+        "unfinished_vehicle_seconds": 115591.0,
+        "worst20_ATT": 295.51666666666665
+      }
+    },
+    {
+      "method": "congestion_weighted",
+      "eligible": false,
+      "gates": {
+        "ATT_1percent_better_than_baseline": false,
+        "ATT_1percent_better_than_full_DisPPO": false,
+        "mean_completion_not_lower_than_baseline": true,
+        "mean_completion_within_half_percent_of_full_DisPPO": true,
+        "queue_within_1percent_of_baseline": true,
+        "worst20_ATT_within_2percent_of_baseline": true,
+        "each_seed_ATT_within_10percent_of_baseline": true,
+        "each_seed_completion_within_2percent_of_baseline": true
+      },
+      "metrics": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0,
+        "worst20_ATT": 297.344262295082
+      }
+    },
+    {
+      "method": "adaptive_scale",
+      "eligible": false,
+      "gates": {
+        "ATT_1percent_better_than_baseline": false,
+        "ATT_1percent_better_than_full_DisPPO": false,
+        "mean_completion_not_lower_than_baseline": true,
+        "mean_completion_within_half_percent_of_full_DisPPO": true,
+        "queue_within_1percent_of_baseline": true,
+        "worst20_ATT_within_2percent_of_baseline": true,
+        "each_seed_ATT_within_10percent_of_baseline": true,
+        "each_seed_completion_within_2percent_of_baseline": true
+      },
+      "metrics": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0,
+        "worst20_ATT": 297.344262295082
+      }
+    },
+    {
+      "method": "cost_constrained",
+      "eligible": false,
+      "gates": {
+        "ATT_1percent_better_than_baseline": false,
+        "ATT_1percent_better_than_full_DisPPO": false,
+        "mean_completion_not_lower_than_baseline": true,
+        "mean_completion_within_half_percent_of_full_DisPPO": true,
+        "queue_within_1percent_of_baseline": true,
+        "worst20_ATT_within_2percent_of_baseline": true,
+        "each_seed_ATT_within_10percent_of_baseline": true,
+        "each_seed_completion_within_2percent_of_baseline": true
+      },
+      "metrics": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0,
+        "worst20_ATT": 297.344262295082
+      }
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "ATT": 297.344262295082,
+      "AWT": 170.44262295081967,
+      "AQL": 5.8420000000000005,
+      "Queue Length": 0.8256,
+      "completed_vehicles": 61,
+      "unfinished": 428,
+      "pending": 26,
+      "unfinished_vehicle_seconds": 115505.0,
+      "worst20_ATT": 297.344262295082
+    },
+    "disppo": {
+      "ATT": 295.51666666666665,
+      "AWT": 170.13333333333333,
+      "AQL": 5.86,
+      "Queue Length": 0.8261000000000001,
+      "completed_vehicles": 60,
+      "unfinished": 429,
+      "pending": 25,
+      "unfinished_vehicle_seconds": 115591.0,
+      "worst20_ATT": 295.51666666666665
+    },
+    "congestion_weighted": {
+      "ATT": 297.344262295082,
+      "AWT": 170.44262295081967,
+      "AQL": 5.8420000000000005,
+      "Queue Length": 0.8256,
+      "completed_vehicles": 61,
+      "unfinished": 428,
+      "pending": 26,
+      "unfinished_vehicle_seconds": 115505.0,
+      "worst20_ATT": 297.344262295082
+    },
+    "mean_consistency": {
+      "ATT": 295.51666666666665,
+      "AWT": 170.13333333333333,
+      "AQL": 5.86,
+      "Queue Length": 0.8261000000000001,
+      "completed_vehicles": 60,
+      "unfinished": 429,
+      "pending": 25,
+      "unfinished_vehicle_seconds": 115591.0,
+      "worst20_ATT": 295.51666666666665
+    },
+    "adaptive_scale": {
+      "ATT": 297.344262295082,
+      "AWT": 170.44262295081967,
+      "AQL": 5.8420000000000005,
+      "Queue Length": 0.8256,
+      "completed_vehicles": 61,
+      "unfinished": 428,
+      "pending": 26,
+      "unfinished_vehicle_seconds": 115505.0,
+      "worst20_ATT": 297.344262295082
+    },
+    "cost_constrained": {
+      "ATT": 297.344262295082,
+      "AWT": 170.44262295081967,
+      "AQL": 5.8420000000000005,
+      "Queue Length": 0.8256,
+      "completed_vehicles": 61,
+      "unfinished": 428,
+      "pending": 26,
+      "unfinished_vehicle_seconds": 115505.0,
+      "worst20_ATT": 297.344262295082
+    }
+  },
+  "per_traffic_seed": {
+    "baseline": {
+      "55001": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0
+      }
+    },
+    "disppo": {
+      "55001": {
+        "ATT": 295.51666666666665,
+        "AWT": 170.13333333333333,
+        "AQL": 5.86,
+        "Queue Length": 0.8261000000000001,
+        "completed_vehicles": 60,
+        "unfinished": 429,
+        "pending": 25,
+        "unfinished_vehicle_seconds": 115591.0
+      }
+    },
+    "congestion_weighted": {
+      "55001": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0
+      }
+    },
+    "mean_consistency": {
+      "55001": {
+        "ATT": 295.51666666666665,
+        "AWT": 170.13333333333333,
+        "AQL": 5.86,
+        "Queue Length": 0.8261000000000001,
+        "completed_vehicles": 60,
+        "unfinished": 429,
+        "pending": 25,
+        "unfinished_vehicle_seconds": 115591.0
+      }
+    },
+    "adaptive_scale": {
+      "55001": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0
+      }
+    },
+    "cost_constrained": {
+      "55001": {
+        "ATT": 297.344262295082,
+        "AWT": 170.44262295081967,
+        "AQL": 5.8420000000000005,
+        "Queue Length": 0.8256,
+        "completed_vehicles": 61,
+        "unfinished": 428,
+        "pending": 26,
+        "unfinished_vehicle_seconds": 115505.0
+      }
+    }
+  },
+  "known_failure_diagnostic_only": {
+    "baseline": {
+      "1400": {
+        "ATT": 293.9193548387097,
+        "AWT": 160.43548387096774,
+        "AQL": 5.851999999999999,
+        "Queue Length": 0.8482333333333333,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114775.0
+      }
+    },
+    "disppo": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    },
+    "congestion_weighted": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    },
+    "mean_consistency": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    },
+    "adaptive_scale": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    },
+    "cost_constrained": {
+      "1400": {
+        "ATT": 292.7741935483871,
+        "AWT": 159.16129032258064,
+        "AQL": 5.849,
+        "Queue Length": 0.8466222222222222,
+        "completed_vehicles": 62,
+        "unfinished": 427,
+        "pending": 24,
+        "unfinished_vehicle_seconds": 114704.0
+      }
+    }
+  },
+  "critic_diagnostics": {
+    "baseline": {
+      "2": {
+        "all": {
+          "rmse": 2.8899457098745436,
+          "mean_bias": -2.750338878373873,
+          "explained_variance": -11.454500056560832
+        },
+        "0_600": {
+          "rmse": 2.8899457098745436,
+          "mean_bias": -2.750338878373873,
+          "explained_variance": -11.454500056560832
+        }
+      },
+      "4": {
+        "all": {
+          "rmse": 2.5939943309736937,
+          "mean_bias": -2.463803723611968,
+          "explained_variance": -2.1581843816936064
+        },
+        "0_600": {
+          "rmse": 2.5939943309736937,
+          "mean_bias": -2.463803723611968,
+          "explained_variance": -2.1581843816936064
+        }
+      }
+    },
+    "disppo": {
+      "2": {
+        "all": {
+          "rmse": 1.7646857575499049,
+          "mean_bias": -1.7040035050266764,
+          "explained_variance": -2.340270266736609
+        },
+        "0_600": {
+          "rmse": 1.7646857575499049,
+          "mean_bias": -1.7040035050266764,
+          "explained_variance": -2.340270266736609
+        }
+      },
+      "4": {
+        "all": {
+          "rmse": 1.496110309934378,
+          "mean_bias": -1.416236008002867,
+          "explained_variance": -0.11576151708452187
+        },
+        "0_600": {
+          "rmse": 1.496110309934378,
+          "mean_bias": -1.416236008002867,
+          "explained_variance": -0.11576151708452187
+        }
+      }
+    },
+    "congestion_weighted": {
+      "2": {
+        "all": {
+          "rmse": 2.0042715866748906,
+          "mean_bias": -1.9468922824053039,
+          "explained_variance": -2.585906247573402
+        },
+        "0_600": {
+          "rmse": 2.0042715866748906,
+          "mean_bias": -1.9468922824053039,
+          "explained_variance": -2.585906247573402
+        }
+      },
+      "4": {
+        "all": {
+          "rmse": 1.7318610684727531,
+          "mean_bias": -1.6603571276433988,
+          "explained_variance": -0.16334921386355505
+        },
+        "0_600": {
+          "rmse": 1.7318610684727531,
+          "mean_bias": -1.6603571276433988,
+          "explained_variance": -0.16334921386355505
+        }
+      }
+    },
+    "mean_consistency": {
+      "2": {
+        "all": {
+          "rmse": 1.7729274456191133,
+          "mean_bias": -1.7126501080622527,
+          "explained_variance": -2.3341361462763857
+        },
+        "0_600": {
+          "rmse": 1.7729274456191133,
+          "mean_bias": -1.7126501080622527,
+          "explained_variance": -2.3341361462763857
+        }
+      },
+      "4": {
+        "all": {
+          "rmse": 1.5040604367227628,
+          "mean_bias": -1.424882611038443,
+          "explained_variance": -0.11233546418911411
+        },
+        "0_600": {
+          "rmse": 1.5040604367227628,
+          "mean_bias": -1.424882611038443,
+          "explained_variance": -0.11233546418911411
+        }
+      }
+    },
+    "adaptive_scale": {
+      "2": {
+        "all": {
+          "rmse": 1.7481871485233649,
+          "mean_bias": -1.6861220327668163,
+          "explained_variance": -2.3713634300549478
+        },
+        "0_600": {
+          "rmse": 1.7481871485233649,
+          "mean_bias": -1.6861220327668163,
+          "explained_variance": -2.3713634300549478
+        }
+      },
+      "4": {
+        "all": {
+          "rmse": 1.480925060322371,
+          "mean_bias": -1.3995868780049117,
+          "explained_variance": -0.12372614588754693
+        },
+        "0_600": {
+          "rmse": 1.480925060322371,
+          "mean_bias": -1.3995868780049117,
+          "explained_variance": -0.12372614588754693
+        }
+      }
+    },
+    "cost_constrained": {
+      "2": {
+        "all": {
+          "rmse": 1.5595351961478712,
+          "mean_bias": -1.4626953857426965,
+          "explained_variance": -3.629138101948463
+        },
+        "0_600": {
+          "rmse": 1.5595351961478712,
+          "mean_bias": -1.4626953857426965,
+          "explained_variance": -3.629138101948463
+        }
+      },
+      "4": {
+        "all": {
+          "rmse": 1.29245626294162,
+          "mean_bias": -1.176160230980792,
+          "explained_variance": -0.3769395250185412
+        },
+        "0_600": {
+          "rmse": 1.29245626294162,
+          "mean_bias": -1.176160230980792,
+          "explained_variance": -0.3769395250185412
+        }
+      }
+    }
+  },
+  "validation_endpoints": {
+    "baseline": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "disppo": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 181.82608695652175,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.022,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8712666666666666,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2195444263976345,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.334028020770106,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.46159420289857,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 181.82608695652175,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.022,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8712666666666666,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2195444263976345,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.334028020770106,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.46159420289857,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "congestion_weighted": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "mean_consistency": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 181.82608695652175,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.022,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8712666666666666,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2195444263976345,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.334028020770106,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.46159420289857,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 181.82608695652175,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.022,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8712666666666666,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2195444263976345,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.334028020770106,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.6811594202899,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.46159420289857,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "adaptive_scale": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.17391304347825,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8726555555555556,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.227860855326336,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.323496367154004,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.42782608695651,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.17391304347825,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8726555555555556,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.227860855326336,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.323496367154004,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.69565217391306,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.42782608695651,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    },
+    "cost_constrained": {
+      "final": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      },
+      "best_att": {
+        "selected_update": 2,
+        "aggregate": {
+          "ATT": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AWT": {
+            "mean": 182.2753623188406,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "AQL": {
+            "mean": 6.019,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Queue Length": {
+            "mean": 0.8722333333333334,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Speed": {
+            "mean": 3.2273860974671136,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Intersection Delay": {
+            "mean": 20.363698339848515,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Completion Rate": {
+            "mean": 0.115,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Time": {
+            "mean": 313.7391304347826,
+            "std": 0.0,
+            "valid_episodes": 1
+          },
+          "Trip Delay": {
+            "mean": 231.41260869565215,
+            "std": 0.0,
+            "valid_episodes": 1
+          }
+        }
+      }
+    }
+  },
+  "individual_trials": {
+    "baseline": [
+      {
+        "traffic_seed": 55001,
+        "policy_seed": 21,
+        "metrics": {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 61,
+          "simulation_seconds": 600.0,
+          "traffic_samples": 600,
+          "queue_samples": 40,
+          "ATT": 297.344262295082,
+          "AWT": 170.44262295081967,
+          "AQL": 5.8420000000000005,
+          "Queue Length": 0.8256,
+          "Speed": 3.2826540758585128,
+          "Intersection Delay": 19.621842777744135,
+          "Trip Completion Rate": 0.10166666666666667,
+          "Trip Time": 297.344262295082,
+          "Trip Delay": 214.23147540983607
+        }
+      }
+    ],
+    "disppo": [
+      {
+        "traffic_seed": 55001,
+        "policy_seed": 21,
+        "metrics": {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 60,
+          "simulation_seconds": 600.0,
+          "traffic_samples": 600,
+          "queue_samples": 40,
+          "ATT": 295.51666666666665,
+          "AWT": 170.13333333333333,
+          "AQL": 5.86,
+          "Queue Length": 0.8261000000000001,
+          "Speed": 3.2808610821413504,
+          "Intersection Delay": 19.62678162629675,
+          "Trip Completion Rate": 0.1,
+          "Trip Time": 295.51666666666665,
+          "Trip Delay": 212.59683333333334
+        }
+      }
+    ],
+    "congestion_weighted": [
+      {
+        "traffic_seed": 55001,
+        "policy_seed": 21,
+        "metrics": {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 61,
+          "simulation_seconds": 600.0,
+          "traffic_samples": 600,
+          "queue_samples": 40,
+          "ATT": 297.344262295082,
+          "AWT": 170.44262295081967,
+          "AQL": 5.8420000000000005,
+          "Queue Length": 0.8256,
+          "Speed": 3.2826540758585128,
+          "Intersection Delay": 19.621842777744135,
+          "Trip Completion Rate": 0.10166666666666667,
+          "Trip Time": 297.344262295082,
+          "Trip Delay": 214.23147540983607
+        }
+      }
+    ],
+    "mean_consistency": [
+      {
+        "traffic_seed": 55001,
+        "policy_seed": 21,
+        "metrics": {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 60,
+          "simulation_seconds": 600.0,
+          "traffic_samples": 600,
+          "queue_samples": 40,
+          "ATT": 295.51666666666665,
+          "AWT": 170.13333333333333,
+          "AQL": 5.86,
+          "Queue Length": 0.8261000000000001,
+          "Speed": 3.2808610821413504,
+          "Intersection Delay": 19.62678162629675,
+          "Trip Completion Rate": 0.1,
+          "Trip Time": 295.51666666666665,
+          "Trip Delay": 212.59683333333334
+        }
+      }
+    ],
+    "adaptive_scale": [
+      {
+        "traffic_seed": 55001,
+        "policy_seed": 21,
+        "metrics": {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 61,
+          "simulation_seconds": 600.0,
+          "traffic_samples": 600,
+          "queue_samples": 40,
+          "ATT": 297.344262295082,
+          "AWT": 170.44262295081967,
+          "AQL": 5.8420000000000005,
+          "Queue Length": 0.8256,
+          "Speed": 3.2826540758585128,
+          "Intersection Delay": 19.621842777744135,
+          "Trip Completion Rate": 0.10166666666666667,
+          "Trip Time": 297.344262295082,
+          "Trip Delay": 214.23147540983607
+        }
+      }
+    ],
+    "cost_constrained": [
+      {
+        "traffic_seed": 55001,
+        "policy_seed": 21,
+        "metrics": {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 61,
+          "simulation_seconds": 600.0,
+          "traffic_samples": 600,
+          "queue_samples": 40,
+          "ATT": 297.344262295082,
+          "AWT": 170.44262295081967,
+          "AQL": 5.8420000000000005,
+          "Queue Length": 0.8256,
+          "Speed": 3.2826540758585128,
+          "Intersection Delay": 19.621842777744135,
+          "Trip Completion Rate": 0.10166666666666667,
+          "Trip Time": 297.344262295082,
+          "Trip Delay": 214.23147540983607
+        }
+      }
+    ]
+  },
+  "final_test_seeds_used": false,
+  "next_step": "Stop this four-candidate optimization budget; no forced winner.",
+  "limitations": [
+    "One training seed; 15 policy evaluations do not constitute 15 independent trainings.",
+    "Value errors refer to each policy own visited states and finite future returns.",
+    "Worst20 ATT averages policy repetitions per traffic seed; individual trials are also retained.",
+    "Cost-constrained variant changes Actor objective; it is not only a Critic modification."
+  ]
+}

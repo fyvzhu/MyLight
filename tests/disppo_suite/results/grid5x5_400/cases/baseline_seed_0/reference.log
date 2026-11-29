@@ -1,0 +1,30 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Evaluation progress] 1/5 seed=22001
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=22001 ATT=611.497s AWT=358.863s AQL=34.477veh/intersection completed=1789
+[Paper metrics] seed=22001 Queue Length=5.046, Speed=2.035, Intersection Delay=98.071, Trip Completion Rate=0.497, Trip Time=611.497, Trip Delay=500.317
+0 || Episode Length: 240 || Episode Reward: -126.97619047619047 || Action Change: 0.5995000000000004
+[Evaluation progress] 2/5 seed=22002
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=22002 ATT=672.440s AWT=403.567s AQL=28.765veh/intersection completed=2331
+[Paper metrics] seed=22002 Queue Length=3.964, Speed=2.250, Intersection Delay=59.970, Trip Completion Rate=0.647, Trip Time=672.440, Trip Delay=558.102
+1 || Episode Length: 240 || Episode Reward: -106.66761904761913 || Action Change: 0.6953333333333325
+[Evaluation progress] 3/5 seed=22003
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=22003 ATT=662.828s AWT=414.500s AQL=35.586veh/intersection completed=1657
+[Paper metrics] seed=22003 Queue Length=5.296, Speed=1.957, Intersection Delay=97.499, Trip Completion Rate=0.460, Trip Time=662.828, Trip Delay=548.864
+2 || Episode Length: 240 || Episode Reward: -128.1838095238096 || Action Change: 0.5596666666666666
+[Evaluation progress] 4/5 seed=22004
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=22004 ATT=710.197s AWT=424.807s AQL=26.389veh/intersection completed=2707
+[Paper metrics] seed=22004 Queue Length=3.445, Speed=2.425, Intersection Delay=38.497, Trip Completion Rate=0.752, Trip Time=710.197, Trip Delay=600.160
+3 || Episode Length: 240 || Episode Reward: -100.80190476190475 || Action Change: 0.7804999999999994
+[Evaluation progress] 5/5 seed=22005
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=22005 ATT=656.203s AWT=381.702s AQL=31.019veh/intersection completed=2102
+[Paper metrics] seed=22005 Queue Length=4.337, Speed=2.201, Intersection Delay=62.072, Trip Completion Rate=0.584, Trip Time=656.203, Trip Delay=542.101
+4 || Episode Length: 240 || Episode Reward: -116.35428571428572 || Action Change: 0.6635000000000001
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/reference/data/metrics.json

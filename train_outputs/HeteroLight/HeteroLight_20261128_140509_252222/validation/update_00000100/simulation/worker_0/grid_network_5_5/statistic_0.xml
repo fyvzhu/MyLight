@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-11-28 14:34:45 by Eclipse SUMO libsumo Version 1.16.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/validation/update_00000100/simulation/worker_0/grid_network_5_5/grid_network_5_5.net.xml"/>
+        <route-files value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/validation/update_00000100/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.rou.xml"/>
+        <additional-files value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/validation/update_00000100/simulation/worker_0/grid_network_5_5/grid_network_5_5.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/validation/update_00000100/simulation/worker_0/grid_network_5_5/trip_0.xml"/>
+        <tripinfo-output.write-unfinished value="False"/>
+        <statistic-output value="/root/autodl-tmp/Unicorn-main/train_outputs/HeteroLight/HeteroLight_20261128_140509_252222/validation/update_00000100/simulation/worker_0/grid_network_5_5/statistic_0.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <no-warnings value="True"/>
+        <duration-log.statistics value="False"/>
+        <no-step-log value="True"/>
+    </report>
+
+    <random_number>
+        <seed value="21005"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+    </gui_only>
+
+</configuration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <vehicles loaded="3726" inserted="3643" running="502" waiting="83"/>
+    <teleports total="59" jam="7" yield="31" wrongLane="21"/>
+    <safety collisions="0" emergencyStops="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="3141" routeLength="1486.27" speed="3.56" duration="609.38" waitingTime="378.59" timeLoss="502.44" departDelay="148.75" departDelayWaiting="-1.00" totalTravelTime="1914065.00" totalDepartDelay="467234.93"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

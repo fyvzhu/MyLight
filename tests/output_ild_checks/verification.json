@@ -1,0 +1,23 @@
+{
+  "libsumo_full_rollout_all_buffers_observations_actions_rewards_rng_exact": true,
+  "libsumo_ild_enabled_bytes": 341462160,
+  "traci_full_rollout_all_buffers_observations_actions_rewards_rng_exact": true,
+  "traci_ild_enabled_bytes": 341462230,
+  "six_worker_train_checkpoints_and_optimizer_rng_states_exact": true,
+  "validation_and_final_evaluation_all_metrics_exact": true,
+  "heterolight_training_and_validation_off": true,
+  "joint_training_all_modules_off": true,
+  "rule_evaluation_other_ild_maps_on_off_exact": true,
+  "source_maps_unchanged": true,
+  "formal_source_has_no_tests_dependency": true,
+  "wall_seconds": 205.19349890202284,
+  "new_dependencies": [],
+  "models_and_detector_logs_retained": false,
+  "scope": "File-output correctness/equivalence, not model performance comparison.",
+  "source_hashes": {
+    "run_paths.py": "c04d18d75bd3d1a079c9ef426be6f4832daf797561f63dfca6ffae839777c0f7",
+    "parameters.py": "023f3edfd2f767a68d3979c2ceb81b3f493d1c5d136cf19a183424c4fe8af6d7",
+    "config.yaml": "e88054418191288fe35f96b392ab1c20a790419df8e5f776521f157b2e8deb3b"
+  },
+  "unit_and_existing_regression_tests_passed": 15
+}

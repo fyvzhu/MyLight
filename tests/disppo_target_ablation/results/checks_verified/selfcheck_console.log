@@ -1,0 +1,825 @@
+[baseline_seed_73][reference] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][reference] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][reference] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][reference] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][reference] [Evaluation progress] 1/1 seed=22001
+[baseline_seed_73][reference] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][reference] [Metrics] seed=22001 ATT=236.542s AWT=78.226s AQL=2.615veh/intersection completed=212
+[baseline_seed_73][reference] [Paper metrics] seed=22001 Queue Length=0.360, Speed=5.969, Intersection Delay=3.451, Trip Completion Rate=0.353, Trip Time=236.542, Trip Delay=128.909
+[baseline_seed_73][reference] 0 || Episode Length: 40 || Episode Reward: -3.4923809523809526 || Action Change: 0.66
+[baseline_seed_73][reference] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/reference/data/metrics.json
+[baseline_seed_73][train] Training output: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train
+[baseline_seed_73][train] PPO clipping: fixed_clipping
+[baseline_seed_73][train] PPO variant: unicorn
+[baseline_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[baseline_seed_73][train] 2026-11-27 22:18:16,184	INFO worker.py:1553 -- Started a local Ray instance.
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] [Checkpoint] committed update=0 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/models/checkpoints/checkpoint_00000000.pkl
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m [Sampler] worker=0 round=1 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Worker 0 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m [Sampler] worker=3 round=1 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Worker 3 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m [Sampler] worker=1 round=1 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Worker 1 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m [Sampler] worker=5 round=1 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Worker 5 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m [Sampler] worker=2 round=1 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Worker 2 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m [Sampler] worker=4 round=1 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Worker 4 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m 1 | Reward: -5.868571428571428, Length: 40, Run Time: 1.04 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m [Sampler] worker=0 round=1 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m 1 | Reward: -5.352380952380952, Length: 40, Run Time: 1.04 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m [Sampler] worker=3 round=1 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m 1 | Reward: -5.246666666666667, Length: 40, Run Time: 1.04 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m [Sampler] worker=1 round=1 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m 1 | Reward: -5.9142857142857155, Length: 40, Run Time: 1.04 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m [Sampler] worker=4 round=1 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m 1 | Reward: -5.872380952380952, Length: 40, Run Time: 1.06 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m [Sampler] worker=5 round=1 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m 1 | Reward: -5.669523809523809, Length: 40, Run Time: 1.09 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m [Sampler] worker=2 round=1 finished states=40
+[baseline_seed_73][train] [PPO] update=1 Actor+Critic epochs=6 started
+[baseline_seed_73][train] [PPO] update=1 Actor epoch=1/6
+[baseline_seed_73][train] [PPO] update=1 Actor epoch=2/6
+[baseline_seed_73][train] [PPO] update=1 Actor epoch=3/6
+[baseline_seed_73][train] [PPO] update=1 Actor epoch=4/6
+[baseline_seed_73][train] [PPO] update=1 Actor epoch=5/6
+[baseline_seed_73][train] [PPO] update=1 Actor epoch=6/6
+[baseline_seed_73][train] [PPO] update=1 Critic epoch=1/6
+[baseline_seed_73][train] [PPO] update=1 Critic epoch=2/6
+[baseline_seed_73][train] [PPO] update=1 Critic epoch=3/6
+[baseline_seed_73][train] [PPO] update=1 Critic epoch=4/6
+[baseline_seed_73][train] [PPO] update=1 Critic epoch=5/6
+[baseline_seed_73][train] [PPO] update=1 Critic epoch=6/6
+[baseline_seed_73][train] [PPO] update=1 finished in 18.8s
+[baseline_seed_73][train] [Training] completed update 1/2
+[baseline_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][train] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[baseline_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[baseline_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[baseline_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/validation/update_00000001/data/metrics.json
+[baseline_seed_73][train] [Validation] update=1 valid=True ATT=315.05797101449275 best_update=1 reason=None
+[baseline_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m [Sampler] worker=0 round=2 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Worker 0 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m [Sampler] worker=3 round=2 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Worker 3 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m [Sampler] worker=1 round=2 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Worker 1 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m [Sampler] worker=5 round=2 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Worker 5 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m [Sampler] worker=2 round=2 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Worker 2 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m [Sampler] worker=4 round=2 started
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Worker 4 || Reset Environment
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m 2 | Reward: -5.727619047619047, Length: 40, Run Time: 1.02 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15985)[0m [Sampler] worker=3 round=2 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m 2 | Reward: -5.348571428571429, Length: 40, Run Time: 1.00 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15984)[0m [Sampler] worker=2 round=2 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m 2 | Reward: -6.041904761904761, Length: 40, Run Time: 0.95 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15986)[0m [Sampler] worker=4 round=2 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m 2 | Reward: -5.898095238095238, Length: 40, Run Time: 1.10 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15983)[0m [Sampler] worker=1 round=2 finished states=40
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m 2 | Reward: -6.124761904761905, Length: 40, Run Time: 1.06 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15987)[0m [Sampler] worker=5 round=2 finished states=40
+[baseline_seed_73][train] [PPO] update=2 Actor+Critic epochs=6 started
+[baseline_seed_73][train] [PPO] update=2 Actor epoch=1/6
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m 2 | Reward: -5.870476190476192, Length: 40, Run Time: 1.16 s
+[baseline_seed_73][train] [2m[36m(Runner pid=15982)[0m [Sampler] worker=0 round=2 finished states=40
+[baseline_seed_73][train] [PPO] update=2 Actor epoch=2/6
+[baseline_seed_73][train] [PPO] update=2 Actor epoch=3/6
+[baseline_seed_73][train] [PPO] update=2 Actor epoch=4/6
+[baseline_seed_73][train] [PPO] update=2 Actor epoch=5/6
+[baseline_seed_73][train] [PPO] update=2 Actor epoch=6/6
+[baseline_seed_73][train] [PPO] update=2 Critic epoch=1/6
+[baseline_seed_73][train] [PPO] update=2 Critic epoch=2/6
+[baseline_seed_73][train] [PPO] update=2 Critic epoch=3/6
+[baseline_seed_73][train] [PPO] update=2 Critic epoch=4/6
+[baseline_seed_73][train] [PPO] update=2 Critic epoch=5/6
+[baseline_seed_73][train] [PPO] update=2 Critic epoch=6/6
+[baseline_seed_73][train] [PPO] update=2 finished in 18.0s
+[baseline_seed_73][train] [Training] completed update 2/2
+[baseline_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][train] [Metrics] seed=22001 ATT=331.158s AWT=194.066s AQL=6.099veh/intersection completed=76
+[baseline_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.877, Speed=3.179, Intersection Delay=20.556, Trip Completion Rate=0.127, Trip Time=331.158, Trip Delay=246.945
+[baseline_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.287619047619048 || Action Change: 0.7890000000000003
+[baseline_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/validation/update_00000002/data/metrics.json
+[baseline_seed_73][train] [Validation] update=2 valid=True ATT=331.1578947368421 best_update=1 reason=None
+[baseline_seed_73][train] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/models/checkpoints/checkpoint_00000002.pkl
+[baseline_seed_73][train] [Convergence] insufficient_data; estimated update=None; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/convergence/summary.json
+[baseline_seed_73][train] [Training] finished (max_episodes); best update=1; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/train/validation/selection.json
+[baseline_seed_73][evaluate_validation_final] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][evaluate_validation_final] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][evaluate_validation_final] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][evaluate_validation_final] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][evaluate_validation_final] [Evaluation progress] 1/1 seed=22001
+[baseline_seed_73][evaluate_validation_final] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/stages/2/evaluation/validation/final/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][evaluate_validation_final] [Metrics] seed=22001 ATT=331.158s AWT=194.066s AQL=6.099veh/intersection completed=76
+[baseline_seed_73][evaluate_validation_final] [Paper metrics] seed=22001 Queue Length=0.877, Speed=3.179, Intersection Delay=20.556, Trip Completion Rate=0.127, Trip Time=331.158, Trip Delay=246.945
+[baseline_seed_73][evaluate_validation_final] 0 || Episode Length: 40 || Episode Reward: -6.287619047619048 || Action Change: 0.7890000000000003
+[baseline_seed_73][evaluate_validation_final] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/stages/2/evaluation/validation/final/data/metrics.json
+[baseline_seed_73][evaluate_validation_best_att] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline_seed_73][evaluate_validation_best_att] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline_seed_73][evaluate_validation_best_att] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline_seed_73][evaluate_validation_best_att] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline_seed_73][evaluate_validation_best_att] [Evaluation progress] 1/1 seed=22001
+[baseline_seed_73][evaluate_validation_best_att] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/stages/2/evaluation/validation/best_att/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline_seed_73][evaluate_validation_best_att] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[baseline_seed_73][evaluate_validation_best_att] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[baseline_seed_73][evaluate_validation_best_att] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[baseline_seed_73][evaluate_validation_best_att] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/baseline_seed_73/stages/2/evaluation/validation/best_att/data/metrics.json
+[disppo_seed_73][train] Training output: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train
+[disppo_seed_73][train] PPO clipping: fixed_clipping
+[disppo_seed_73][train] PPO variant: disppo
+[disppo_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[disppo_seed_73][train] 2026-11-27 22:19:24,234	INFO worker.py:1553 -- Started a local Ray instance.
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] [Checkpoint] committed update=0 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/models/checkpoints/checkpoint_00000000.pkl
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m [Sampler] worker=4 round=1 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Worker 4 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m [Sampler] worker=0 round=1 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Worker 0 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m [Sampler] worker=1 round=1 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Worker 1 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m [Sampler] worker=3 round=1 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Worker 3 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m [Sampler] worker=2 round=1 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Worker 2 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m [Sampler] worker=5 round=1 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Worker 5 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m 1 | Reward: -5.9142857142857155, Length: 40, Run Time: 1.06 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m [Sampler] worker=4 round=1 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m 1 | Reward: -5.868571428571428, Length: 40, Run Time: 1.06 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m [Sampler] worker=0 round=1 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m 1 | Reward: -5.246666666666667, Length: 40, Run Time: 1.04 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m [Sampler] worker=1 round=1 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m 1 | Reward: -5.669523809523809, Length: 40, Run Time: 1.08 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m [Sampler] worker=2 round=1 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m 1 | Reward: -5.872380952380952, Length: 40, Run Time: 1.04 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m [Sampler] worker=5 round=1 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m 1 | Reward: -5.352380952380952, Length: 40, Run Time: 1.12 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m [Sampler] worker=3 round=1 finished states=40
+[disppo_seed_73][train] [PPO] update=1 Actor+Critic epochs=6 started
+[disppo_seed_73][train] [PPO] update=1 Actor epoch=1/6
+[disppo_seed_73][train] [PPO] update=1 Actor epoch=2/6
+[disppo_seed_73][train] [PPO] update=1 Actor epoch=3/6
+[disppo_seed_73][train] [PPO] update=1 Actor epoch=4/6
+[disppo_seed_73][train] [PPO] update=1 Actor epoch=5/6
+[disppo_seed_73][train] [PPO] update=1 Actor epoch=6/6
+[disppo_seed_73][train] [PPO] update=1 Critic epoch=1/6
+[disppo_seed_73][train] [PPO] update=1 Critic epoch=2/6
+[disppo_seed_73][train] [PPO] update=1 Critic epoch=3/6
+[disppo_seed_73][train] [PPO] update=1 Critic epoch=4/6
+[disppo_seed_73][train] [PPO] update=1 Critic epoch=5/6
+[disppo_seed_73][train] [PPO] update=1 Critic epoch=6/6
+[disppo_seed_73][train] [PPO] update=1 finished in 20.5s
+[disppo_seed_73][train] [Training] completed update 1/2
+[disppo_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[disppo_seed_73][train] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[disppo_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[disppo_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[disppo_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/validation/update_00000001/data/metrics.json
+[disppo_seed_73][train] [Validation] update=1 valid=True ATT=315.05797101449275 best_update=1 reason=None
+[disppo_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m [Sampler] worker=4 round=2 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Worker 4 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m [Sampler] worker=0 round=2 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Worker 0 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m [Sampler] worker=1 round=2 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Worker 1 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m [Sampler] worker=3 round=2 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Worker 3 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m [Sampler] worker=2 round=2 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Worker 2 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m [Sampler] worker=5 round=2 started
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Worker 5 || Reset Environment
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m 2 | Reward: -6.041904761904761, Length: 40, Run Time: 1.14 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17417)[0m [Sampler] worker=4 round=2 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m 2 | Reward: -5.348571428571429, Length: 40, Run Time: 1.12 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17415)[0m [Sampler] worker=2 round=2 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m 2 | Reward: -5.898095238095238, Length: 40, Run Time: 1.15 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17414)[0m [Sampler] worker=1 round=2 finished states=40
+[disppo_seed_73][train] [PPO] update=2 Actor+Critic epochs=6 started
+[disppo_seed_73][train] [PPO] update=2 Actor epoch=1/6
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m 2 | Reward: -5.870476190476192, Length: 40, Run Time: 1.23 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17413)[0m [Sampler] worker=0 round=2 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m 2 | Reward: -5.727619047619047, Length: 40, Run Time: 1.19 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17416)[0m [Sampler] worker=3 round=2 finished states=40
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m 2 | Reward: -6.124761904761905, Length: 40, Run Time: 1.15 s
+[disppo_seed_73][train] [2m[36m(Runner pid=17418)[0m [Sampler] worker=5 round=2 finished states=40
+[disppo_seed_73][train] [PPO] update=2 Actor epoch=2/6
+[disppo_seed_73][train] [PPO] update=2 Actor epoch=3/6
+[disppo_seed_73][train] [PPO] update=2 Actor epoch=4/6
+[disppo_seed_73][train] [PPO] update=2 Actor epoch=5/6
+[disppo_seed_73][train] [PPO] update=2 Actor epoch=6/6
+[disppo_seed_73][train] [PPO] update=2 Critic epoch=1/6
+[disppo_seed_73][train] [PPO] update=2 Critic epoch=2/6
+[disppo_seed_73][train] [PPO] update=2 Critic epoch=3/6
+[disppo_seed_73][train] [PPO] update=2 Critic epoch=4/6
+[disppo_seed_73][train] [PPO] update=2 Critic epoch=5/6
+[disppo_seed_73][train] [PPO] update=2 Critic epoch=6/6
+[disppo_seed_73][train] [PPO] update=2 finished in 22.3s
+[disppo_seed_73][train] [Training] completed update 2/2
+[disppo_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[disppo_seed_73][train] [Metrics] seed=22001 ATT=330.986s AWT=194.432s AQL=6.066veh/intersection completed=74
+[disppo_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.873, Speed=3.162, Intersection Delay=20.806, Trip Completion Rate=0.123, Trip Time=330.986, Trip Delay=245.827
+[disppo_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.215238095238095 || Action Change: 0.7900000000000003
+[disppo_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/validation/update_00000002/data/metrics.json
+[disppo_seed_73][train] [Validation] update=2 valid=True ATT=330.9864864864865 best_update=1 reason=None
+[disppo_seed_73][train] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/models/checkpoints/checkpoint_00000002.pkl
+[disppo_seed_73][train] [Convergence] insufficient_data; estimated update=None; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/convergence/summary.json
+[disppo_seed_73][train] [Training] finished (max_episodes); best update=1; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/train/validation/selection.json
+[disppo_seed_73][evaluate_validation_final] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][evaluate_validation_final] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][evaluate_validation_final] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][evaluate_validation_final] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][evaluate_validation_final] [Evaluation progress] 1/1 seed=22001
+[disppo_seed_73][evaluate_validation_final] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/stages/2/evaluation/validation/final/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[disppo_seed_73][evaluate_validation_final] [Metrics] seed=22001 ATT=330.986s AWT=194.432s AQL=6.066veh/intersection completed=74
+[disppo_seed_73][evaluate_validation_final] [Paper metrics] seed=22001 Queue Length=0.873, Speed=3.162, Intersection Delay=20.806, Trip Completion Rate=0.123, Trip Time=330.986, Trip Delay=245.827
+[disppo_seed_73][evaluate_validation_final] 0 || Episode Length: 40 || Episode Reward: -6.215238095238095 || Action Change: 0.7900000000000003
+[disppo_seed_73][evaluate_validation_final] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/stages/2/evaluation/validation/final/data/metrics.json
+[disppo_seed_73][evaluate_validation_best_att] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[disppo_seed_73][evaluate_validation_best_att] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[disppo_seed_73][evaluate_validation_best_att] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[disppo_seed_73][evaluate_validation_best_att] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[disppo_seed_73][evaluate_validation_best_att] [Evaluation progress] 1/1 seed=22001
+[disppo_seed_73][evaluate_validation_best_att] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/stages/2/evaluation/validation/best_att/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[disppo_seed_73][evaluate_validation_best_att] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[disppo_seed_73][evaluate_validation_best_att] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[disppo_seed_73][evaluate_validation_best_att] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[disppo_seed_73][evaluate_validation_best_att] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/reference/cases/disppo_seed_73/stages/2/evaluation/validation/best_att/data/metrics.json
+[PASS] target recurrence, 239x150 shape, unchanged Actor GAE/RNG/updates, native diagnostic loss parity
+[B control] seed=73, target=2/2; A/C are read-only
+[scalar_td_lambda_seed_73][train] Training output: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train
+[scalar_td_lambda_seed_73][train] PPO clipping: fixed_clipping
+[scalar_td_lambda_seed_73][train] PPO variant: unicorn
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[scalar_td_lambda_seed_73][train] 2026-11-27 22:20:41,492	INFO worker.py:1553 -- Started a local Ray instance.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=0 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000000.pkl
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m [Sampler] worker=0 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Worker 0 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m [Sampler] worker=2 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Worker 2 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m [Sampler] worker=3 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Worker 3 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m [Sampler] worker=1 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Worker 1 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m [Sampler] worker=5 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Worker 5 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m [Sampler] worker=4 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Worker 4 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m 1 | Reward: -5.352380952380952, Length: 40, Run Time: 1.00 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m [Sampler] worker=3 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m 1 | Reward: -5.246666666666667, Length: 40, Run Time: 1.03 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m [Sampler] worker=1 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m 1 | Reward: -5.872380952380952, Length: 40, Run Time: 1.03 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m [Sampler] worker=5 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m 1 | Reward: -5.868571428571428, Length: 40, Run Time: 1.05 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m [Sampler] worker=0 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m 1 | Reward: -5.669523809523809, Length: 40, Run Time: 1.09 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m [Sampler] worker=2 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m 1 | Reward: -5.9142857142857155, Length: 40, Run Time: 1.05 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m [Sampler] worker=4 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor+Critic epochs=6 started
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=1/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=1/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 finished in 18.7s
+[scalar_td_lambda_seed_73][train] [Training] completed update 1/2
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[scalar_td_lambda_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[scalar_td_lambda_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[scalar_td_lambda_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/validation/update_00000001/data/metrics.json
+[scalar_td_lambda_seed_73][train] [Validation] update=1 valid=True ATT=315.05797101449275 best_update=1 reason=None
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m [Sampler] worker=0 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Worker 0 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m [Sampler] worker=2 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Worker 2 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m [Sampler] worker=3 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Worker 3 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m [Sampler] worker=1 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Worker 1 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m [Sampler] worker=5 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Worker 5 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m [Sampler] worker=4 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Worker 4 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor+Critic epochs=6 started
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=1/6
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m 2 | Reward: -5.870476190476192, Length: 40, Run Time: 0.94 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18970)[0m [Sampler] worker=0 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m 2 | Reward: -5.348571428571429, Length: 40, Run Time: 0.97 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18972)[0m [Sampler] worker=2 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m 2 | Reward: -5.727619047619047, Length: 40, Run Time: 0.98 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18973)[0m [Sampler] worker=3 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m 2 | Reward: -5.898095238095238, Length: 40, Run Time: 0.95 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18971)[0m [Sampler] worker=1 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m 2 | Reward: -6.124761904761905, Length: 40, Run Time: 0.97 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18975)[0m [Sampler] worker=5 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m 2 | Reward: -6.041904761904761, Length: 40, Run Time: 0.95 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=18974)[0m [Sampler] worker=4 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=1/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 finished in 17.5s
+[scalar_td_lambda_seed_73][train] [Training] completed update 2/2
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [Metrics] seed=22001 ATT=330.986s AWT=194.432s AQL=6.066veh/intersection completed=74
+[scalar_td_lambda_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.873, Speed=3.162, Intersection Delay=20.806, Trip Completion Rate=0.123, Trip Time=330.986, Trip Delay=245.827
+[scalar_td_lambda_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.215238095238095 || Action Change: 0.7900000000000003
+[scalar_td_lambda_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/validation/update_00000002/data/metrics.json
+[scalar_td_lambda_seed_73][train] [Validation] update=2 valid=True ATT=330.9864864864865 best_update=1 reason=None
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000002.pkl
+[scalar_td_lambda_seed_73][train] [Convergence] insufficient_data; estimated update=None; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/convergence/summary.json
+[scalar_td_lambda_seed_73][train] [Training] finished (max_episodes); best update=1; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/train/validation/selection.json
+[scalar_td_lambda_seed_73][evaluate_validation_final] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][evaluate_validation_final] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][evaluate_validation_final] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][evaluate_validation_final] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Evaluation progress] 1/1 seed=22001
+[scalar_td_lambda_seed_73][evaluate_validation_final] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/final/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Metrics] seed=22001 ATT=330.986s AWT=194.432s AQL=6.066veh/intersection completed=74
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Paper metrics] seed=22001 Queue Length=0.873, Speed=3.162, Intersection Delay=20.806, Trip Completion Rate=0.123, Trip Time=330.986, Trip Delay=245.827
+[scalar_td_lambda_seed_73][evaluate_validation_final] 0 || Episode Length: 40 || Episode Reward: -6.215238095238095 || Action Change: 0.7900000000000003
+[scalar_td_lambda_seed_73][evaluate_validation_final] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/final/data/metrics.json
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Evaluation progress] 1/1 seed=22001
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/best_att/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/best_att/data/metrics.json
+[Skip] no eligible best_queue
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/reports/stage_2/validation/report.md
+[B control] seed=73, target=1/2; A/C are read-only
+[scalar_td_lambda_seed_73][train] Training output: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train
+[scalar_td_lambda_seed_73][train] PPO clipping: fixed_clipping
+[scalar_td_lambda_seed_73][train] PPO variant: unicorn
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[scalar_td_lambda_seed_73][train] 2026-11-27 22:21:49,007	INFO worker.py:1553 -- Started a local Ray instance.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=0 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000000.pkl
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m [Sampler] worker=2 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m Worker 2 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m [Sampler] worker=5 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m Worker 5 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m [Sampler] worker=3 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m Worker 3 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m [Sampler] worker=1 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m Worker 1 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m [Sampler] worker=4 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m Worker 4 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m [Sampler] worker=0 round=1 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m Worker 0 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m 1 | Reward: -5.669523809523809, Length: 40, Run Time: 1.10 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20401)[0m [Sampler] worker=2 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m 1 | Reward: -5.872380952380952, Length: 40, Run Time: 1.05 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20404)[0m [Sampler] worker=5 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m 1 | Reward: -5.352380952380952, Length: 40, Run Time: 1.03 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20402)[0m [Sampler] worker=3 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m 1 | Reward: -5.246666666666667, Length: 40, Run Time: 1.05 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20400)[0m [Sampler] worker=1 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m 1 | Reward: -5.9142857142857155, Length: 40, Run Time: 1.12 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20403)[0m [Sampler] worker=4 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m 1 | Reward: -5.868571428571428, Length: 40, Run Time: 1.04 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=20399)[0m [Sampler] worker=0 round=1 finished states=40
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor+Critic epochs=6 started
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=1/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Actor epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=1/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 Critic epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=1 finished in 19.1s
+[scalar_td_lambda_seed_73][train] [Training] completed update 1/2
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[scalar_td_lambda_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[scalar_td_lambda_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[scalar_td_lambda_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/validation/update_00000001/data/metrics.json
+[scalar_td_lambda_seed_73][train] [Validation] update=1 valid=True ATT=315.05797101449275 best_update=1 reason=None
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[scalar_td_lambda_seed_73][train] [Comparison] paused at committed boundary
+[scalar_td_lambda_seed_73][evaluate_validation_final] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][evaluate_validation_final] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][evaluate_validation_final] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][evaluate_validation_final] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Evaluation progress] 1/1 seed=22001
+[scalar_td_lambda_seed_73][evaluate_validation_final] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/1/evaluation/validation/final/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[scalar_td_lambda_seed_73][evaluate_validation_final] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[scalar_td_lambda_seed_73][evaluate_validation_final] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/1/evaluation/validation/final/data/metrics.json
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Evaluation progress] 1/1 seed=22001
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/1/evaluation/validation/best_att/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/1/evaluation/validation/best_att/data/metrics.json
+[Skip] no eligible best_queue
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/reports/stage_1/validation/report.md
+[B control] seed=73, target=2/2; A/C are read-only
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=1 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000001.pkl
+[scalar_td_lambda_seed_73][train] Training output: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train
+[scalar_td_lambda_seed_73][train] PPO clipping: fixed_clipping
+[scalar_td_lambda_seed_73][train] PPO variant: unicorn
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [Resume] completed updates=1; continuing in the same directory
+[scalar_td_lambda_seed_73][train] [Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[scalar_td_lambda_seed_73][train] 2026-11-27 22:22:32,668	INFO worker.py:1553 -- Started a local Ray instance.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m [Sampler] worker=5 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m Worker 5 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m [Sampler] worker=3 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m Worker 3 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m [Sampler] worker=4 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m Worker 4 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m [Sampler] worker=2 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m Worker 2 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m [Sampler] worker=0 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m Worker 0 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m [Sampler] worker=1 round=2 started
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m Worker 1 || Reset Environment
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m 2 | Reward: -6.124761904761905, Length: 40, Run Time: 1.04 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21686)[0m [Sampler] worker=5 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m 2 | Reward: -6.041904761904761, Length: 40, Run Time: 1.05 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21685)[0m [Sampler] worker=4 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m 2 | Reward: -5.348571428571429, Length: 40, Run Time: 1.04 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21683)[0m [Sampler] worker=2 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m 2 | Reward: -5.870476190476192, Length: 40, Run Time: 1.05 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21681)[0m [Sampler] worker=0 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor+Critic epochs=6 started
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=1/6
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m 2 | Reward: -5.727619047619047, Length: 40, Run Time: 1.10 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21684)[0m [Sampler] worker=3 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m 2 | Reward: -5.898095238095238, Length: 40, Run Time: 1.06 s
+[scalar_td_lambda_seed_73][train] [2m[36m(Runner pid=21682)[0m [Sampler] worker=1 round=2 finished states=40
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Actor epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=1/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=2/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=3/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=4/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=5/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 Critic epoch=6/6
+[scalar_td_lambda_seed_73][train] [PPO] update=2 finished in 20.8s
+[scalar_td_lambda_seed_73][train] [Training] completed update 2/2
+[scalar_td_lambda_seed_73][train] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][train] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][train] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][train] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][train] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][train] [Metrics] seed=22001 ATT=330.986s AWT=194.432s AQL=6.066veh/intersection completed=74
+[scalar_td_lambda_seed_73][train] [Paper metrics] seed=22001 Queue Length=0.873, Speed=3.162, Intersection Delay=20.806, Trip Completion Rate=0.123, Trip Time=330.986, Trip Delay=245.827
+[scalar_td_lambda_seed_73][train] 0 || Episode Length: 40 || Episode Reward: -6.215238095238095 || Action Change: 0.7900000000000003
+[scalar_td_lambda_seed_73][train] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/validation/update_00000002/data/metrics.json
+[scalar_td_lambda_seed_73][train] [Validation] update=2 valid=True ATT=330.9864864864865 best_update=1 reason=None
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000002.pkl
+[scalar_td_lambda_seed_73][train] [Convergence] insufficient_data; estimated update=None; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/convergence/summary.json
+[scalar_td_lambda_seed_73][train] [Training] finished (max_episodes); best update=1; see /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/validation/selection.json
+[scalar_td_lambda_seed_73][evaluate_validation_final] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][evaluate_validation_final] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][evaluate_validation_final] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][evaluate_validation_final] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Evaluation progress] 1/1 seed=22001
+[scalar_td_lambda_seed_73][evaluate_validation_final] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/final/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Metrics] seed=22001 ATT=330.986s AWT=194.432s AQL=6.066veh/intersection completed=74
+[scalar_td_lambda_seed_73][evaluate_validation_final] [Paper metrics] seed=22001 Queue Length=0.873, Speed=3.162, Intersection Delay=20.806, Trip Completion Rate=0.123, Trip Time=330.986, Trip Delay=245.827
+[scalar_td_lambda_seed_73][evaluate_validation_final] 0 || Episode Length: 40 || Episode Reward: -6.215238095238095 || Action Change: 0.7900000000000003
+[scalar_td_lambda_seed_73][evaluate_validation_final] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/final/data/metrics.json
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Evaluation progress] 1/1 seed=22001
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/best_att/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Metrics] seed=22001 ATT=315.058s AWT=182.551s AQL=6.088veh/intersection completed=69
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] [Paper metrics] seed=22001 Queue Length=0.880, Speed=3.232, Intersection Delay=20.948, Trip Completion Rate=0.115, Trip Time=315.058, Trip Delay=233.396
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] 0 || Episode Length: 40 || Episode Reward: -6.3980952380952365 || Action Change: 0.7880000000000004
+[scalar_td_lambda_seed_73][evaluate_validation_best_att] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/stages/2/evaluation/validation/best_att/data/metrics.json
+[Skip] no eligible best_queue
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/reports/stage_2/validation/report.md
+[B control] seed=73, target=2/2; A/C are read-only
+[scalar_td_lambda_seed_73][train] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/cases/scalar_td_lambda_seed_73/train/models/checkpoints/checkpoint_00000002.pkl
+[Skip] B final: verified evaluation exists
+[Skip] B best_att: verified evaluation exists
+[Skip] no eligible best_queue
+Report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/resumed/reports/stage_2/validation/report.md
+[Diagnostic 1/3] baseline; checkpoint update=2
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Diagnostic] baseline episode=1/1 SUMO seed=32361 policy_seed=54000
+[Sampler] worker=0 round=0 started
+Worker 0 || Reset Environment
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/diagnostics/stage_2_final_6aec3037afad/baseline/sampling/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+0 | Reward: -5.497142857142856, Length: 40, Run Time: 1.02 s
+[Sampler] worker=0 round=0 finished states=40
+[Diagnostic result] baseline seed=32361 H=10 sampled-return RMSE=1.0491
+[Diagnostic 2/3] scalar_td_lambda; checkpoint update=2
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Diagnostic] scalar_td_lambda episode=1/1 SUMO seed=32361 policy_seed=54000
+[Sampler] worker=0 round=0 started
+Worker 0 || Reset Environment
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/diagnostics/stage_2_final_6aec3037afad/scalar_td_lambda/sampling/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+0 | Reward: -5.477142857142857, Length: 40, Run Time: 1.10 s
+[Sampler] worker=0 round=0 finished states=40
+[Diagnostic result] scalar_td_lambda seed=32361 H=10 sampled-return RMSE=0.7739
+[Diagnostic 3/3] disppo; checkpoint update=2
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Diagnostic] disppo episode=1/1 SUMO seed=32361 policy_seed=54000
+[Sampler] worker=0 round=0 started
+Worker 0 || Reset Environment
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/diagnostics/stage_2_final_6aec3037afad/disppo/sampling/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+0 | Reward: -5.475238095238095, Length: 40, Run Time: 1.03 s
+[Sampler] worker=0 round=0 finished states=40
+[Diagnostic result] disppo seed=32361 H=10 sampled-return RMSE=1.1148
+Diagnostic report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/diagnostics/stage_2_final_6aec3037afad/report.md
+[Diagnostic 1/1] baseline; checkpoint update=200
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Diagnostic] baseline episode=1/1 SUMO seed=32361 policy_seed=54000
+[Sampler] worker=0 round=0 started
+Worker 0 || Reset Environment
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/full_diagnostic/diagnostics/stage_200_final_0f8cfa1cd875/baseline/sampling/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+0 | Reward: -45.1257142857143, Length: 240, Run Time: 9.37 s
+[Sampler] worker=0 round=0 finished states=240
+[Diagnostic result] baseline seed=32361 H=120 sampled-return RMSE=0.9476
+Diagnostic report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/full_diagnostic/diagnostics/stage_200_final_0f8cfa1cd875/report.md
+[Skip diagnostic 1/3] baseline: verified cache
+[Skip diagnostic 2/3] scalar_td_lambda: verified cache
+[Skip diagnostic 3/3] disppo: verified cache
+Diagnostic report: /root/autodl-tmp/Unicorn-main/tests/disppo_target_ablation/results/checks_verified/fixtures_q1bkrpj_/control/diagnostics/stage_2_final_6aec3037afad/report.md
+{
+  "status": "passed",
+  "performance_evidence": false,
+  "device": "cpu",
+  "target_math_actor_gae_rng_updates_and_native_gradient_parity": true,
+  "six_worker_training_pairing_selection_and_abc_report": true,
+  "resume_model_optimizers_rng_workers_selectors_exact": true,
+  "earlier_stage_preserved": true,
+  "completed_stage_export_repaired": true,
+  "own_policy_diagnostic_three_methods_no_updates": true,
+  "full_3600s_239_transition_diagnostic_and_return_horizons": true,
+  "diagnostic_cache_checked": true,
+  "frozen_target_settings_tamper_rejected": true,
+  "production_inputs_unchanged": true,
+  "original_reference_source_unchanged": true,
+  "wall_seconds": 342.1342176422477
+}

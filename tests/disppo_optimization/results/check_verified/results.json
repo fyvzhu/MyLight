@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "device": "cpu",
+  "math": {
+    "ordered_zero_mean_offsets_before_and_after_learning": true,
+    "dgae_matches_scalar_gae": 1.4210854715202004e-14,
+    "lambda_one_matches_bootstrapped_discount_return": true,
+    "true_terminals_and_detached_targets": true,
+    "illustrative_huber_gradients_not_training_measurements": [
+      {
+        "kappa": 1.0,
+        "weighted_center_gradient": 0.1250000149011612
+      },
+      {
+        "kappa": 5.0,
+        "weighted_center_gradient": 0.625
+      },
+      {
+        "kappa": 10.0,
+        "weighted_center_gradient": 1.25
+      }
+    ],
+    "author_reference": {
+      "targets_loss_gradients_and_value_clip_match_author": true,
+      "reference_sha256": "0f5db2dcab0d1ebc6cd9b87508cb267d40cb924108053ea9e8d158b76e8dcf1f"
+    }
+  },
+  "trajectories_sha256": "30e0a7aa72cb71f1013f5940cbcd02b5b1362557c955604678fb027dcd804f89",
+  "real_updates": {
+    "real_network_common_weights_and_scalar_center": true,
+    "unicorn_helper_matches_native_six_epoch_update_and_adam_exactly": true,
+    "disppo_helper_matches_native_six_epoch_update_and_adam_exactly": true,
+    "eta_zero_common_critic_weights_and_adam_exact": true,
+    "positive_eta_updates_quantile_head": true,
+    "test_local_critic_resume_weights_adam_rng_exact": true,
+    "scope": "Recovery checks cover the fixed-data Critic harness; no new on-policy trainer exists yet."
+  },
+  "evaluation_smoke": {
+    "seconds": 300,
+    "metrics_written": true,
+    "performance_evidence": false
+  },
+  "isolation": {
+    "ray_initialized": false,
+    "cuda_initialized": false
+  },
+  "collection": {
+    "seconds": 3600,
+    "states": 240,
+    "transitions": 239,
+    "train_seeds": [
+      32341,
+      32342
+    ],
+    "heldout_seeds": [
+      32343,
+      32344
+    ],
+    "frozen_policy": true,
+    "actor_updates": 0
+  },
+  "wall_seconds": 59.65906050801277
+}

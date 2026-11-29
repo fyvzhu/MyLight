@@ -1,0 +1,3422 @@
+{
+  "complete": true,
+  "stage": 200,
+  "aggregate_final": {
+    "J0": {
+      "ATT": {
+        "mean": 513.8307495737861,
+        "training_seed_std": 0.0
+      },
+      "AWT": {
+        "mean": 271.8900473521031,
+        "training_seed_std": 0.0
+      },
+      "AQL": {
+        "mean": 14.622366666666668,
+        "training_seed_std": 0.0
+      },
+      "Queue Length": {
+        "mean": 1.8035277777777778,
+        "training_seed_std": 0.0
+      },
+      "Speed": {
+        "mean": 3.7980934804389532,
+        "training_seed_std": 0.0
+      },
+      "Intersection Delay": {
+        "mean": 17.882607153396037,
+        "training_seed_std": 0.0
+      },
+      "Trip Completion Rate": {
+        "mean": 0.9790555555555555,
+        "training_seed_std": 0.0
+      },
+      "Trip Time": {
+        "mean": 513.8307495737861,
+        "training_seed_std": 0.0
+      },
+      "Trip Delay": {
+        "mean": 407.5817655203297,
+        "training_seed_std": 0.0
+      }
+    },
+    "J1": {
+      "ATT": {
+        "mean": 474.6965880309691,
+        "training_seed_std": 0.0
+      },
+      "AWT": {
+        "mean": 259.42229632221915,
+        "training_seed_std": 0.0
+      },
+      "AQL": {
+        "mean": 12.545133333333334,
+        "training_seed_std": 0.0
+      },
+      "Queue Length": {
+        "mean": 1.6398648148148147,
+        "training_seed_std": 0.0
+      },
+      "Speed": {
+        "mean": 3.876967065163985,
+        "training_seed_std": 0.0
+      },
+      "Intersection Delay": {
+        "mean": 26.407671062620626,
+        "training_seed_std": 0.0
+      },
+      "Trip Completion Rate": {
+        "mean": 0.9328888888888889,
+        "training_seed_std": 0.0
+      },
+      "Trip Time": {
+        "mean": 474.6965880309691,
+        "training_seed_std": 0.0
+      },
+      "Trip Delay": {
+        "mean": 369.26380943191634,
+        "training_seed_std": 0.0
+      }
+    },
+    "J2": {
+      "ATT": {
+        "mean": 498.4079671101789,
+        "training_seed_std": 0.0
+      },
+      "AWT": {
+        "mean": 271.70662894805685,
+        "training_seed_std": 0.0
+      },
+      "AQL": {
+        "mean": 14.765933333333333,
+        "training_seed_std": 0.0
+      },
+      "Queue Length": {
+        "mean": 1.8900185185185188,
+        "training_seed_std": 0.0
+      },
+      "Speed": {
+        "mean": 3.9481344802704017,
+        "training_seed_std": 0.0
+      },
+      "Intersection Delay": {
+        "mean": 22.246784924378513,
+        "training_seed_std": 0.0
+      },
+      "Trip Completion Rate": {
+        "mean": 0.9887222222222223,
+        "training_seed_std": 0.0
+      },
+      "Trip Time": {
+        "mean": 498.4079671101789,
+        "training_seed_std": 0.0
+      },
+      "Trip Delay": {
+        "mean": 393.99174937679794,
+        "training_seed_std": 0.0
+      }
+    },
+    "J3": {
+      "ATT": {
+        "mean": 442.29442238358126,
+        "training_seed_std": 0.0
+      },
+      "AWT": {
+        "mean": 232.82538383289483,
+        "training_seed_std": 0.0
+      },
+      "AQL": {
+        "mean": 12.526466666666668,
+        "training_seed_std": 0.0
+      },
+      "Queue Length": {
+        "mean": 1.6322559259259257,
+        "training_seed_std": 0.0
+      },
+      "Speed": {
+        "mean": 4.21820090853576,
+        "training_seed_std": 0.0
+      },
+      "Intersection Delay": {
+        "mean": 24.083044950619588,
+        "training_seed_std": 0.0
+      },
+      "Trip Completion Rate": {
+        "mean": 1.0072222222222222,
+        "training_seed_std": 0.0
+      },
+      "Trip Time": {
+        "mean": 442.29442238358126,
+        "training_seed_std": 0.0
+      },
+      "Trip Delay": {
+        "mean": 340.00087232317713,
+        "training_seed_std": 0.0
+      }
+    }
+  },
+  "paired": [
+    {
+      "method": "J1",
+      "seed": 0,
+      "mean_percent_change_vs_J0": {
+        "ATT": -7.6161579616008,
+        "AWT": -4.585585662772706,
+        "AQL": -14.20586270804316,
+        "Queue Length": -9.074601732201815,
+        "Speed": 2.076662544806984,
+        "Intersection Delay": 47.67237705384373,
+        "Trip Completion Rate": -4.715428701129198,
+        "Trip Time": -7.6161579616008,
+        "Trip Delay": -9.401293023866186
+      },
+      "per_evaluation_seed": [
+        {
+          "traffic_seed": 55001,
+          "completed_vehicles": 3323,
+          "baseline_completed_vehicles": 3482,
+          "delta": {
+            "ATT": -2.635072285256058,
+            "AWT": 10.736170612528923,
+            "AQL": -0.8053333333333335,
+            "Queue Length": -0.02852407407407398,
+            "Speed": 0.023439452303467334,
+            "Intersection Delay": 5.692774044128139,
+            "Trip Completion Rate": -0.04416666666666669,
+            "Trip Time": -2.635072285256058,
+            "Trip Delay": -4.014402492643967
+          }
+        },
+        {
+          "traffic_seed": 55002,
+          "completed_vehicles": 3334,
+          "baseline_completed_vehicles": 3635,
+          "delta": {
+            "ATT": 14.168040504691362,
+            "AWT": 28.12040169682706,
+            "AQL": -0.34116666666666795,
+            "Queue Length": 0.07861666666666656,
+            "Speed": -0.20960942105538782,
+            "Intersection Delay": 9.776988734308741,
+            "Trip Completion Rate": -0.08361111111111108,
+            "Trip Time": 14.168040504691362,
+            "Trip Delay": 11.374290994620878
+          }
+        },
+        {
+          "traffic_seed": 55003,
+          "completed_vehicles": 3244,
+          "baseline_completed_vehicles": 3648,
+          "delta": {
+            "ATT": 47.4742902551539,
+            "AWT": 61.614183134315425,
+            "AQL": 0.29533333333333367,
+            "Queue Length": 0.2139185185185184,
+            "Speed": -0.33198850901688237,
+            "Intersection Delay": 19.605499763590572,
+            "Trip Completion Rate": -0.11222222222222233,
+            "Trip Time": 47.4742902551539,
+            "Trip Delay": 43.250005844122484
+          }
+        },
+        {
+          "traffic_seed": 55004,
+          "completed_vehicles": 3395,
+          "baseline_completed_vehicles": 3369,
+          "delta": {
+            "ATT": -115.38703399399617,
+            "AWT": -72.72233222341274,
+            "AQL": -3.8866666666666685,
+            "Queue Length": -0.4292611111111111,
+            "Speed": 0.3163682874334932,
+            "Intersection Delay": 8.238859198329447,
+            "Trip Completion Rate": 0.007222222222222241,
+            "Trip Time": -115.38703399399617,
+            "Trip Delay": -108.22314087773344
+          }
+        },
+        {
+          "traffic_seed": 55005,
+          "completed_vehicles": 3496,
+          "baseline_completed_vehicles": 3489,
+          "delta": {
+            "ATT": -139.29103219467788,
+            "AWT": -90.08717836967836,
+            "AQL": -5.648333333333332,
+            "Queue Length": -0.6530648148148148,
+            "Speed": 0.5961581139604686,
+            "Intersection Delay": -0.6888021942339613,
+            "Trip Completion Rate": 0.0019444444444445264,
+            "Trip Time": -139.29103219467788,
+            "Trip Delay": -133.9765339104331
+          }
+        }
+      ]
+    },
+    {
+      "method": "J2",
+      "seed": 0,
+      "mean_percent_change_vs_J0": {
+        "ATT": -3.001529681981885,
+        "AWT": -0.06746050686023963,
+        "AQL": 0.9818292068543233,
+        "Queue Length": 4.795642285438517,
+        "Speed": 3.9504293563124238,
+        "Intersection Delay": 24.404594551268687,
+        "Trip Completion Rate": 0.9873460818249136,
+        "Trip Time": -3.001529681981885,
+        "Trip Delay": -3.3343042533275247
+      },
+      "per_evaluation_seed": [
+        {
+          "traffic_seed": 55001,
+          "completed_vehicles": 3243,
+          "baseline_completed_vehicles": 3482,
+          "delta": {
+            "ATT": 119.6212403226815,
+            "AWT": 106.99190223346781,
+            "AQL": 6.603999999999997,
+            "Queue Length": 0.9815055555555552,
+            "Speed": -0.595263386089588,
+            "Intersection Delay": 11.946713377025443,
+            "Trip Completion Rate": -0.06638888888888883,
+            "Trip Time": 119.6212403226815,
+            "Trip Delay": 116.46634208474114
+          }
+        },
+        {
+          "traffic_seed": 55002,
+          "completed_vehicles": 3716,
+          "baseline_completed_vehicles": 3635,
+          "delta": {
+            "ATT": -106.01609812506382,
+            "AWT": -66.36648198133503,
+            "AQL": -3.763,
+            "Queue Length": -0.41208888888888895,
+            "Speed": 0.713787730247518,
+            "Intersection Delay": 0.5226642278460254,
+            "Trip Completion Rate": 0.022499999999999964,
+            "Trip Time": -106.01609812506382,
+            "Trip Delay": -100.88659190414921
+          }
+        },
+        {
+          "traffic_seed": 55003,
+          "completed_vehicles": 3705,
+          "baseline_completed_vehicles": 3648,
+          "delta": {
+            "ATT": 6.555748144399445,
+            "AWT": 12.499738529014849,
+            "AQL": 0.5999999999999996,
+            "Queue Length": 0.10936111111111124,
+            "Speed": 0.20168057215315383,
+            "Intersection Delay": -1.9031814069428723,
+            "Trip Completion Rate": 0.015833333333333144,
+            "Trip Time": 6.555748144399445,
+            "Trip Delay": 7.926776104925807
+          }
+        },
+        {
+          "traffic_seed": 55004,
+          "completed_vehicles": 3588,
+          "baseline_completed_vehicles": 3369,
+          "delta": {
+            "ATT": -63.17929111682258,
+            "AWT": -44.123152171431286,
+            "AQL": -1.2618333333333336,
+            "Queue Length": -0.14679629629629587,
+            "Speed": 0.12310623544348864,
+            "Intersection Delay": -1.3087874239152733,
+            "Trip Completion Rate": 0.060833333333333406,
+            "Trip Time": -63.17929111682258,
+            "Trip Delay": -58.83328389824203
+          }
+        },
+        {
+          "traffic_seed": 55005,
+          "completed_vehicles": 3545,
+          "baseline_completed_vehicles": 3489,
+          "delta": {
+            "ATT": -34.095511543230145,
+            "AWT": -9.919098629947598,
+            "AQL": -1.461333333333334,
+            "Queue Length": -0.09952777777777766,
+            "Speed": 0.30689384740267034,
+            "Intersection Delay": 12.563480080899058,
+            "Trip Completion Rate": 0.015555555555555656,
+            "Trip Time": -34.095511543230145,
+            "Trip Delay": -32.62332310493474
+          }
+        }
+      ]
+    },
+    {
+      "method": "J3",
+      "seed": 0,
+      "mean_percent_change_vs_J0": {
+        "ATT": -13.922157685102142,
+        "AWT": -14.367816659584731,
+        "AQL": -14.333521021448881,
+        "Queue Length": -9.496490930840295,
+        "Speed": 11.061008115267711,
+        "Intersection Delay": 34.673007934673784,
+        "Trip Completion Rate": 2.876922203938048,
+        "Trip Time": -13.922157685102142,
+        "Trip Delay": -16.580941277114547
+      },
+      "per_evaluation_seed": [
+        {
+          "traffic_seed": 55001,
+          "completed_vehicles": 3429,
+          "baseline_completed_vehicles": 3482,
+          "delta": {
+            "ATT": -4.101132031098075,
+            "AWT": 5.96513025619069,
+            "AQL": 1.5503333333333327,
+            "Queue Length": 0.29841666666666655,
+            "Speed": -0.18099808262360018,
+            "Intersection Delay": 8.286752820680558,
+            "Trip Completion Rate": -0.014722222222222192,
+            "Trip Time": -4.101132031098075,
+            "Trip Delay": -3.8158004746821916
+          }
+        },
+        {
+          "traffic_seed": 55002,
+          "completed_vehicles": 3725,
+          "baseline_completed_vehicles": 3635,
+          "delta": {
+            "ATT": -144.5292231566703,
+            "AWT": -98.89800060928889,
+            "AQL": -5.455000000000004,
+            "Queue Length": -0.6365814814814819,
+            "Speed": 0.7526649623720805,
+            "Intersection Delay": 1.608924123637557,
+            "Trip Completion Rate": 0.025000000000000133,
+            "Trip Time": -144.5292231566703,
+            "Trip Delay": -139.16047890106444
+          }
+        },
+        {
+          "traffic_seed": 55003,
+          "completed_vehicles": 3698,
+          "baseline_completed_vehicles": 3648,
+          "delta": {
+            "ATT": -44.59255195435185,
+            "AWT": -13.18044574829446,
+            "AQL": -1.4565000000000001,
+            "Queue Length": -0.07101666666666673,
+            "Speed": 0.5101981865776164,
+            "Intersection Delay": 6.517352493311211,
+            "Trip Completion Rate": 0.01388888888888884,
+            "Trip Time": -44.59255195435185,
+            "Trip Delay": -40.265987667883564
+          }
+        },
+        {
+          "traffic_seed": 55004,
+          "completed_vehicles": 3644,
+          "baseline_completed_vehicles": 3369,
+          "delta": {
+            "ATT": -123.53164963105525,
+            "AWT": -76.58045282111487,
+            "AQL": -3.5611666666666686,
+            "Queue Length": -0.36422037037037014,
+            "Speed": 0.5988317098150908,
+            "Intersection Delay": 7.549838769324573,
+            "Trip Completion Rate": 0.07638888888888884,
+            "Trip Time": -123.53164963105525,
+            "Trip Delay": -115.89658608433126
+          }
+        },
+        {
+          "traffic_seed": 55005,
+          "completed_vehicles": 3634,
+          "baseline_completed_vehicles": 3489,
+          "delta": {
+            "ATT": -40.9270791778485,
+            "AWT": -12.629548673533748,
+            "AQL": -1.5571666666666655,
+            "Queue Length": -0.08295740740740776,
+            "Speed": 0.41984036434284633,
+            "Intersection Delay": 7.039320779163855,
+            "Trip Completion Rate": 0.040277777777777746,
+            "Trip Time": -40.9270791778485,
+            "Trip Delay": -38.76561285780156
+          }
+        }
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "method": "J0",
+      "seed": 0,
+      "endpoint": "final",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3524.6,
+      "ATT": 513.8307495737861,
+      "AWT": 271.8900473521031,
+      "AQL": 14.622366666666668,
+      "Queue Length": 1.8035277777777778,
+      "Speed": 3.7980934804389532,
+      "Intersection Delay": 17.882607153396037,
+      "Trip Completion Rate": 0.9790555555555555,
+      "Trip Time": 513.8307495737861,
+      "Trip Delay": 407.5817655203297,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3482,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 486.40034462952326,
+          "AWT": 253.59304997128086,
+          "AQL": 13.499,
+          "Queue Length": 1.6795685185185185,
+          "Speed": 3.7820380627084362,
+          "Intersection Delay": 18.824111299883825,
+          "Trip Completion Rate": 0.9672222222222222,
+          "Trip Time": 486.40034462952326,
+          "Trip Delay": 381.31321079839176
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3635,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 520.3928473177441,
+          "AWT": 276.9116918844567,
+          "AQL": 15.248500000000002,
+          "Queue Length": 1.868227777777778,
+          "Speed": 3.8028608582708334,
+          "Intersection Delay": 15.841717003464456,
+          "Trip Completion Rate": 1.0097222222222222,
+          "Trip Time": 520.3928473177441,
+          "Trip Delay": 415.6698211829436
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3648,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 454.3851425438597,
+          "AWT": 223.02576754385964,
+          "AQL": 12.5485,
+          "Queue Length": 1.5110388888888888,
+          "Speed": 4.196576410025372,
+          "Intersection Delay": 15.019949866991006,
+          "Trip Completion Rate": 1.0133333333333334,
+          "Trip Time": 454.3851425438597,
+          "Trip Delay": 350.13744791666664
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3369,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 561.7684772929653,
+          "AWT": 309.66607301869993,
+          "AQL": 15.682500000000001,
+          "Queue Length": 1.9571074074074073,
+          "Speed": 3.6495410633747927,
+          "Intersection Delay": 21.16846314250469,
+          "Trip Completion Rate": 0.9358333333333333,
+          "Trip Time": 561.7684772929653,
+          "Trip Delay": 451.86512615019296
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3489,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 546.206936084838,
+          "AWT": 296.2536543422184,
+          "AQL": 16.133333333333333,
+          "Queue Length": 2.0016962962962963,
+          "Speed": 3.5594510078153307,
+          "Intersection Delay": 18.55879445413621,
+          "Trip Completion Rate": 0.9691666666666666,
+          "Trip Time": 546.206936084838,
+          "Trip Delay": 438.92322155345374
+        }
+      ]
+    },
+    {
+      "method": "J0",
+      "seed": 0,
+      "endpoint": "best",
+      "updates": 100,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3247.6,
+      "ATT": 551.667480394127,
+      "AWT": 302.13782484903265,
+      "AQL": 18.02563333333333,
+      "Queue Length": 2.308040740740741,
+      "Speed": 3.2300204310066585,
+      "Intersection Delay": 28.564564536493823,
+      "Trip Completion Rate": 0.9021111111111111,
+      "Trip Time": 551.667480394127,
+      "Trip Delay": 444.7598673790556,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3433,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 581.8928051267113,
+          "AWT": 318.7025924847073,
+          "AQL": 16.912,
+          "Queue Length": 2.0580629629629628,
+          "Speed": 3.411217171659868,
+          "Intersection Delay": 17.430338836790746,
+          "Trip Completion Rate": 0.9536111111111111,
+          "Trip Time": 581.8928051267113,
+          "Trip Delay": 474.7087794931547
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 2929,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 535.1604643222943,
+          "AWT": 290.62922499146464,
+          "AQL": 20.1805,
+          "Queue Length": 2.650183333333333,
+          "Speed": 2.843756353416096,
+          "Intersection Delay": 38.66775573940821,
+          "Trip Completion Rate": 0.8136111111111111,
+          "Trip Time": 535.1604643222943,
+          "Trip Delay": 430.2600819392284
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3174,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 627.6906112161311,
+          "AWT": 371.48865784499054,
+          "AQL": 20.29416666666667,
+          "Queue Length": 2.6671722222222223,
+          "Speed": 3.0708059356048842,
+          "Intersection Delay": 31.790780130186008,
+          "Trip Completion Rate": 0.8816666666666667,
+          "Trip Time": 627.6906112161311,
+          "Trip Delay": 517.4794076874606
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3152,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 528.7814086294417,
+          "AWT": 285.0821700507614,
+          "AQL": 19.269166666666663,
+          "Queue Length": 2.5434759259259256,
+          "Speed": 2.9831737463039145,
+          "Intersection Delay": 40.842403274738864,
+          "Trip Completion Rate": 0.8755555555555555,
+          "Trip Time": 528.7814086294417,
+          "Trip Delay": 421.57733819796954
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3550,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 484.81211267605636,
+          "AWT": 244.78647887323945,
+          "AQL": 13.472333333333333,
+          "Queue Length": 1.6213092592592595,
+          "Speed": 3.8411489480485286,
+          "Intersection Delay": 14.091544701345283,
+          "Trip Completion Rate": 0.9861111111111112,
+          "Trip Time": 484.81211267605636,
+          "Trip Delay": 379.7737295774648
+        }
+      ]
+    },
+    {
+      "method": "J1",
+      "seed": 0,
+      "endpoint": "final",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3358.4,
+      "ATT": 474.6965880309691,
+      "AWT": 259.42229632221915,
+      "AQL": 12.545133333333334,
+      "Queue Length": 1.6398648148148147,
+      "Speed": 3.876967065163985,
+      "Intersection Delay": 26.407671062620626,
+      "Trip Completion Rate": 0.9328888888888889,
+      "Trip Time": 474.6965880309691,
+      "Trip Delay": 369.26380943191634,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3323,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 483.7652723442672,
+          "AWT": 264.3292205838098,
+          "AQL": 12.693666666666667,
+          "Queue Length": 1.6510444444444445,
+          "Speed": 3.8054775150119036,
+          "Intersection Delay": 24.516885344011964,
+          "Trip Completion Rate": 0.9230555555555555,
+          "Trip Time": 483.7652723442672,
+          "Trip Delay": 377.2988083057478
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3334,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 534.5608878224355,
+          "AWT": 305.03209358128373,
+          "AQL": 14.907333333333334,
+          "Queue Length": 1.9468444444444446,
+          "Speed": 3.5932514372154456,
+          "Intersection Delay": 25.618705737773197,
+          "Trip Completion Rate": 0.9261111111111111,
+          "Trip Time": 534.5608878224355,
+          "Trip Delay": 427.0441121775645
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3244,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 501.8594327990136,
+          "AWT": 284.63995067817507,
+          "AQL": 12.843833333333334,
+          "Queue Length": 1.7249574074074072,
+          "Speed": 3.86458790100849,
+          "Intersection Delay": 34.62544963058158,
+          "Trip Completion Rate": 0.9011111111111111,
+          "Trip Time": 501.8594327990136,
+          "Trip Delay": 393.3874537607891
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3395,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 446.3814432989691,
+          "AWT": 236.9437407952872,
+          "AQL": 11.795833333333333,
+          "Queue Length": 1.5278462962962962,
+          "Speed": 3.965909350808286,
+          "Intersection Delay": 29.40732234083414,
+          "Trip Completion Rate": 0.9430555555555555,
+          "Trip Time": 446.3814432989691,
+          "Trip Delay": 343.6419852724595
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3496,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 406.91590389016017,
+          "AWT": 206.16647597254004,
+          "AQL": 10.485000000000001,
+          "Queue Length": 1.3486314814814815,
+          "Speed": 4.155609121775799,
+          "Intersection Delay": 17.869992259902247,
+          "Trip Completion Rate": 0.9711111111111111,
+          "Trip Time": 406.91590389016017,
+          "Trip Delay": 304.94668764302065
+        }
+      ]
+    },
+    {
+      "method": "J1",
+      "seed": 0,
+      "endpoint": "best",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3358.4,
+      "ATT": 474.6965880309691,
+      "AWT": 259.42229632221915,
+      "AQL": 12.545133333333334,
+      "Queue Length": 1.6398648148148147,
+      "Speed": 3.876967065163985,
+      "Intersection Delay": 26.407671062620626,
+      "Trip Completion Rate": 0.9328888888888889,
+      "Trip Time": 474.6965880309691,
+      "Trip Delay": 369.26380943191634,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3323,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 483.7652723442672,
+          "AWT": 264.3292205838098,
+          "AQL": 12.693666666666667,
+          "Queue Length": 1.6510444444444445,
+          "Speed": 3.8054775150119036,
+          "Intersection Delay": 24.516885344011964,
+          "Trip Completion Rate": 0.9230555555555555,
+          "Trip Time": 483.7652723442672,
+          "Trip Delay": 377.2988083057478
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3334,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 534.5608878224355,
+          "AWT": 305.03209358128373,
+          "AQL": 14.907333333333334,
+          "Queue Length": 1.9468444444444446,
+          "Speed": 3.5932514372154456,
+          "Intersection Delay": 25.618705737773197,
+          "Trip Completion Rate": 0.9261111111111111,
+          "Trip Time": 534.5608878224355,
+          "Trip Delay": 427.0441121775645
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3244,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 501.8594327990136,
+          "AWT": 284.63995067817507,
+          "AQL": 12.843833333333334,
+          "Queue Length": 1.7249574074074072,
+          "Speed": 3.86458790100849,
+          "Intersection Delay": 34.62544963058158,
+          "Trip Completion Rate": 0.9011111111111111,
+          "Trip Time": 501.8594327990136,
+          "Trip Delay": 393.3874537607891
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3395,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 446.3814432989691,
+          "AWT": 236.9437407952872,
+          "AQL": 11.795833333333333,
+          "Queue Length": 1.5278462962962962,
+          "Speed": 3.965909350808286,
+          "Intersection Delay": 29.40732234083414,
+          "Trip Completion Rate": 0.9430555555555555,
+          "Trip Time": 446.3814432989691,
+          "Trip Delay": 343.6419852724595
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3496,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 406.91590389016017,
+          "AWT": 206.16647597254004,
+          "AQL": 10.485000000000001,
+          "Queue Length": 1.3486314814814815,
+          "Speed": 4.155609121775799,
+          "Intersection Delay": 17.869992259902247,
+          "Trip Completion Rate": 0.9711111111111111,
+          "Trip Time": 406.91590389016017,
+          "Trip Delay": 304.94668764302065
+        }
+      ]
+    },
+    {
+      "method": "J2",
+      "seed": 0,
+      "endpoint": "final",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3559.4,
+      "ATT": 498.4079671101789,
+      "AWT": 271.70662894805685,
+      "AQL": 14.765933333333333,
+      "Queue Length": 1.8900185185185188,
+      "Speed": 3.9481344802704017,
+      "Intersection Delay": 22.246784924378513,
+      "Trip Completion Rate": 0.9887222222222223,
+      "Trip Time": 498.4079671101789,
+      "Trip Delay": 393.99174937679794,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3243,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 606.0215849522048,
+          "AWT": 360.5849522047487,
+          "AQL": 20.102999999999998,
+          "Queue Length": 2.6610740740740737,
+          "Speed": 3.1867746766188483,
+          "Intersection Delay": 30.770824676909267,
+          "Trip Completion Rate": 0.9008333333333334,
+          "Trip Time": 606.0215849522048,
+          "Trip Delay": 497.7795528831329
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3716,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 414.3767491926803,
+          "AWT": 210.54520990312164,
+          "AQL": 11.485500000000002,
+          "Queue Length": 1.456138888888889,
+          "Speed": 4.516648588518351,
+          "Intersection Delay": 16.36438123131048,
+          "Trip Completion Rate": 1.0322222222222222,
+          "Trip Time": 414.3767491926803,
+          "Trip Delay": 314.7832292787944
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3705,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 460.9408906882591,
+          "AWT": 235.5255060728745,
+          "AQL": 13.1485,
+          "Queue Length": 1.6204,
+          "Speed": 4.398256982178526,
+          "Intersection Delay": 13.116768460048133,
+          "Trip Completion Rate": 1.0291666666666666,
+          "Trip Time": 460.9408906882591,
+          "Trip Delay": 358.06422402159245
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3588,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 498.5891861761427,
+          "AWT": 265.54292084726865,
+          "AQL": 14.420666666666667,
+          "Queue Length": 1.8103111111111114,
+          "Speed": 3.7726472988182813,
+          "Intersection Delay": 19.85967571858942,
+          "Trip Completion Rate": 0.9966666666666667,
+          "Trip Time": 498.5891861761427,
+          "Trip Delay": 393.03184225195093
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3545,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 512.1114245416079,
+          "AWT": 286.3345557122708,
+          "AQL": 14.671999999999999,
+          "Queue Length": 1.9021685185185186,
+          "Speed": 3.866344855218001,
+          "Intersection Delay": 31.122274535035267,
+          "Trip Completion Rate": 0.9847222222222223,
+          "Trip Time": 512.1114245416079,
+          "Trip Delay": 406.299898448519
+        }
+      ]
+    },
+    {
+      "method": "J2",
+      "seed": 0,
+      "endpoint": "best",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3559.4,
+      "ATT": 498.4079671101789,
+      "AWT": 271.70662894805685,
+      "AQL": 14.765933333333333,
+      "Queue Length": 1.8900185185185188,
+      "Speed": 3.9481344802704017,
+      "Intersection Delay": 22.246784924378513,
+      "Trip Completion Rate": 0.9887222222222223,
+      "Trip Time": 498.4079671101789,
+      "Trip Delay": 393.99174937679794,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3243,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 606.0215849522048,
+          "AWT": 360.5849522047487,
+          "AQL": 20.102999999999998,
+          "Queue Length": 2.6610740740740737,
+          "Speed": 3.1867746766188483,
+          "Intersection Delay": 30.770824676909267,
+          "Trip Completion Rate": 0.9008333333333334,
+          "Trip Time": 606.0215849522048,
+          "Trip Delay": 497.7795528831329
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3716,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 414.3767491926803,
+          "AWT": 210.54520990312164,
+          "AQL": 11.485500000000002,
+          "Queue Length": 1.456138888888889,
+          "Speed": 4.516648588518351,
+          "Intersection Delay": 16.36438123131048,
+          "Trip Completion Rate": 1.0322222222222222,
+          "Trip Time": 414.3767491926803,
+          "Trip Delay": 314.7832292787944
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3705,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 460.9408906882591,
+          "AWT": 235.5255060728745,
+          "AQL": 13.1485,
+          "Queue Length": 1.6204,
+          "Speed": 4.398256982178526,
+          "Intersection Delay": 13.116768460048133,
+          "Trip Completion Rate": 1.0291666666666666,
+          "Trip Time": 460.9408906882591,
+          "Trip Delay": 358.06422402159245
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3588,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 498.5891861761427,
+          "AWT": 265.54292084726865,
+          "AQL": 14.420666666666667,
+          "Queue Length": 1.8103111111111114,
+          "Speed": 3.7726472988182813,
+          "Intersection Delay": 19.85967571858942,
+          "Trip Completion Rate": 0.9966666666666667,
+          "Trip Time": 498.5891861761427,
+          "Trip Delay": 393.03184225195093
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3545,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 512.1114245416079,
+          "AWT": 286.3345557122708,
+          "AQL": 14.671999999999999,
+          "Queue Length": 1.9021685185185186,
+          "Speed": 3.866344855218001,
+          "Intersection Delay": 31.122274535035267,
+          "Trip Completion Rate": 0.9847222222222223,
+          "Trip Time": 512.1114245416079,
+          "Trip Delay": 406.299898448519
+        }
+      ]
+    },
+    {
+      "method": "J3",
+      "seed": 0,
+      "endpoint": "final",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3626.0,
+      "ATT": 442.29442238358126,
+      "AWT": 232.82538383289483,
+      "AQL": 12.526466666666668,
+      "Queue Length": 1.6322559259259257,
+      "Speed": 4.21820090853576,
+      "Intersection Delay": 24.083044950619588,
+      "Trip Completion Rate": 1.0072222222222222,
+      "Trip Time": 442.29442238358126,
+      "Trip Delay": 340.00087232317713,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3429,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 482.2992125984252,
+          "AWT": 259.55818022747155,
+          "AQL": 15.049333333333333,
+          "Queue Length": 1.977985185185185,
+          "Speed": 3.601039980084836,
+          "Intersection Delay": 27.110864120564383,
+          "Trip Completion Rate": 0.9525,
+          "Trip Time": 482.2992125984252,
+          "Trip Delay": 377.4974103237096
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3725,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 375.8636241610738,
+          "AWT": 178.0136912751678,
+          "AQL": 9.793499999999998,
+          "Queue Length": 1.2316462962962962,
+          "Speed": 4.555525820642914,
+          "Intersection Delay": 17.450641127102013,
+          "Trip Completion Rate": 1.0347222222222223,
+          "Trip Time": 375.8636241610738,
+          "Trip Delay": 276.5093422818792
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3698,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 409.7925905895078,
+          "AWT": 209.84532179556518,
+          "AQL": 11.092,
+          "Queue Length": 1.440022222222222,
+          "Speed": 4.706774596602989,
+          "Intersection Delay": 21.537302360302217,
+          "Trip Completion Rate": 1.0272222222222223,
+          "Trip Time": 409.7925905895078,
+          "Trip Delay": 309.8714602487831
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3644,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 438.23682766191,
+          "AWT": 233.08562019758506,
+          "AQL": 12.121333333333332,
+          "Queue Length": 1.5928870370370372,
+          "Speed": 4.2483727731898835,
+          "Intersection Delay": 28.718301911829265,
+          "Trip Completion Rate": 1.0122222222222221,
+          "Trip Time": 438.23682766191,
+          "Trip Delay": 335.9685400658617
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3634,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 505.27985690698955,
+          "AWT": 283.62410566868465,
+          "AQL": 14.576166666666667,
+          "Queue Length": 1.9187388888888885,
+          "Speed": 3.979291372158177,
+          "Intersection Delay": 25.598115233300064,
+          "Trip Completion Rate": 1.0094444444444444,
+          "Trip Time": 505.27985690698955,
+          "Trip Delay": 400.1576086956522
+        }
+      ]
+    },
+    {
+      "method": "J3",
+      "seed": 0,
+      "endpoint": "best",
+      "updates": 200,
+      "validation_eligible": true,
+      "completed_vehicles_mean": 3626.0,
+      "ATT": 442.29442238358126,
+      "AWT": 232.82538383289483,
+      "AQL": 12.526466666666668,
+      "Queue Length": 1.6322559259259257,
+      "Speed": 4.21820090853576,
+      "Intersection Delay": 24.083044950619588,
+      "Trip Completion Rate": 1.0072222222222222,
+      "Trip Time": 442.29442238358126,
+      "Trip Delay": 340.00087232317713,
+      "episodes": [
+        {
+          "episode": 0,
+          "seed": 55001,
+          "completed_vehicles": 3429,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 482.2992125984252,
+          "AWT": 259.55818022747155,
+          "AQL": 15.049333333333333,
+          "Queue Length": 1.977985185185185,
+          "Speed": 3.601039980084836,
+          "Intersection Delay": 27.110864120564383,
+          "Trip Completion Rate": 0.9525,
+          "Trip Time": 482.2992125984252,
+          "Trip Delay": 377.4974103237096
+        },
+        {
+          "episode": 1,
+          "seed": 55002,
+          "completed_vehicles": 3725,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 375.8636241610738,
+          "AWT": 178.0136912751678,
+          "AQL": 9.793499999999998,
+          "Queue Length": 1.2316462962962962,
+          "Speed": 4.555525820642914,
+          "Intersection Delay": 17.450641127102013,
+          "Trip Completion Rate": 1.0347222222222223,
+          "Trip Time": 375.8636241610738,
+          "Trip Delay": 276.5093422818792
+        },
+        {
+          "episode": 2,
+          "seed": 55003,
+          "completed_vehicles": 3698,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 409.7925905895078,
+          "AWT": 209.84532179556518,
+          "AQL": 11.092,
+          "Queue Length": 1.440022222222222,
+          "Speed": 4.706774596602989,
+          "Intersection Delay": 21.537302360302217,
+          "Trip Completion Rate": 1.0272222222222223,
+          "Trip Time": 409.7925905895078,
+          "Trip Delay": 309.8714602487831
+        },
+        {
+          "episode": 3,
+          "seed": 55004,
+          "completed_vehicles": 3644,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 438.23682766191,
+          "AWT": 233.08562019758506,
+          "AQL": 12.121333333333332,
+          "Queue Length": 1.5928870370370372,
+          "Speed": 4.2483727731898835,
+          "Intersection Delay": 28.718301911829265,
+          "Trip Completion Rate": 1.0122222222222221,
+          "Trip Time": 438.23682766191,
+          "Trip Delay": 335.9685400658617
+        },
+        {
+          "episode": 4,
+          "seed": 55005,
+          "completed_vehicles": 3634,
+          "simulation_seconds": 3600.0,
+          "traffic_samples": 3600,
+          "queue_samples": 240,
+          "ATT": 505.27985690698955,
+          "AWT": 283.62410566868465,
+          "AQL": 14.576166666666667,
+          "Queue Length": 1.9187388888888885,
+          "Speed": 3.979291372158177,
+          "Intersection Delay": 25.598115233300064,
+          "Trip Completion Rate": 1.0094444444444444,
+          "Trip Time": 505.27985690698955,
+          "Trip Delay": 400.1576086956522
+        }
+      ]
+    }
+  ],
+  "latest_mechanisms": {
+    "J0_seed_0": {
+      "update": 200,
+      "method": "J0",
+      "betas": {
+        "actor": 0.05337935120662157,
+        "critic": 0.05419863990588785
+      },
+      "free_nats": 0.0,
+      "actor_steps": 1200,
+      "critic_steps": 1200,
+      "training_reward": -56.92111111111111,
+      "losses": [
+        0.0015050115101378954,
+        1.6195725202560425,
+        0.24519502371549606,
+        2.106694037715594,
+        4.049791216850281,
+        0.04743840104007783,
+        2.8925760984420776,
+        0.45361081262429553,
+        52.30266125996908,
+        38.791229248046875
+      ],
+      "mechanisms": {
+        "actor": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.00020144677546340972,
+            "prediction": 2.51889880746603e-07,
+            "applied_kl": 0.004089082336425781,
+            "contrastive": 0.0024103076171875003,
+            "entropy": 3.5135122016072273e-06
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.152156800031662,
+          "primary_contrastive_cosine": 0.15229907631874084,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 7.890056967384847e-05,
+              "std": 5.1557052788307154e-05,
+              "min": 9.061060671429457e-06,
+              "p50": 6.651549345446553e-05,
+              "p90": 0.00014440209245037485,
+              "max": 0.0006594218311799112
+            },
+            "selected_kl_per_dimension_nats": [
+              4.169497442689912e-06,
+              3.6714442054026924e-06,
+              4.648879305127174e-06,
+              4.011566430515754e-06,
+              3.2078430389269192e-06,
+              3.81994723112237e-06,
+              4.275893904590428e-06,
+              3.414538917833138e-06,
+              3.4743030904941293e-06,
+              3.717399054251366e-06,
+              4.577089659117141e-06,
+              4.790066904520694e-06,
+              4.610031989240821e-06,
+              4.276294703078826e-06,
+              4.333683830771616e-06,
+              3.2122968159632252e-06,
+              3.919185235399825e-06,
+              3.1283030128430367e-06,
+              4.012712982185356e-06,
+              3.6295919197740547e-06
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 9.978003933022275e-05,
+              "std": 6.036633028230201e-05,
+              "min": 9.061060671429457e-06,
+              "p50": 8.570875149306077e-05,
+              "p90": 0.00017706055969912699,
+              "max": 0.0008689976276883577
+            },
+            "selected_mu": {
+              "mean": -1.0094057683504317e-05,
+              "std": 0.0021828669121038416,
+              "min": -0.015325330197811127,
+              "p50": -8.64267349243164e-06,
+              "p90": 0.002647541929036379,
+              "max": 0.0150027796626091
+            },
+            "posterior_variance": {
+              "mean": 1.0000105215231199,
+              "std": 0.002500062409145059,
+              "min": 0.9813641330351648,
+              "p50": 0.9999995976687287,
+              "p90": 1.0030474833179277,
+              "max": 1.0176290489472881
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              4.627581063773928e-06,
+              4.0719369603079475e-06,
+              5.186528580812219e-06,
+              4.831456197676349e-06,
+              4.478640648912967e-06,
+              4.895785012758999e-06,
+              5.532980417693015e-06,
+              3.9147153020285135e-06,
+              3.626048391760639e-06,
+              4.837956850629118e-06,
+              6.781349550210088e-06,
+              6.360054833758127e-06,
+              4.801020964672735e-06,
+              5.826119919422534e-06,
+              5.139968990424465e-06,
+              3.831979998096068e-06,
+              4.516065664536455e-06,
+              3.7916839447859985e-06,
+              4.155942243016871e-06,
+              4.0440339348988665e-06
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              4.814582181952731e-06,
+              4.13635116986403e-06,
+              4.9240120210284214e-06,
+              4.711387656701873e-06,
+              4.297553507404624e-06,
+              5.077971449476843e-06,
+              5.568314175906174e-06,
+              4.395326835474465e-06,
+              3.472584056954921e-06,
+              4.742135784116863e-06,
+              7.2049418416581834e-06,
+              6.582184336246563e-06,
+              4.648650314998428e-06,
+              6.269206830374442e-06,
+              5.191741357876397e-06,
+              4.002844656761582e-06,
+              4.719849204943259e-06,
+              4.3217422518727215e-06,
+              4.641683525793851e-06,
+              3.8146438063868456e-06
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "0.0001": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "1e-06": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 1.0,
+              "0.1": 1.0,
+              "1.0": 1.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 2.832496404647827,
+              "stable_double_sum": 2.8285854228074676,
+              "negative_float32_element_fraction": 0.00021757322175732215,
+              "absolute_element_error_mean": 2.122708966464928e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 7.729915766176498e-06,
+                    "std": 1.542982213184978e-05,
+                    "min": 4.623856852958852e-12,
+                    "p50": 9.687282727099955e-07,
+                    "p90": 2.4504441535100346e-05,
+                    "max": 0.00023245156626217067
+                  },
+                  "argmax_changed_fraction": 0.0,
+                  "entropy_change": -3.2942210737019195e-07
+                }
+              ],
+              "zero": [
+                {
+                  "policy_TV": {
+                    "mean": 0.0032322870187502187,
+                    "std": 0.005746603284842239,
+                    "min": 8.737128354141532e-09,
+                    "p50": 0.0005748470139224082,
+                    "p90": 0.010307613946497441,
+                    "max": 0.06348277628421783
+                  },
+                  "argmax_changed_fraction": 0.0027615062761506275,
+                  "entropy_change": -0.004125579260289669
+                }
+              ],
+              "mean_only": [
+                {
+                  "policy_TV": {
+                    "mean": 0.0032321284630158014,
+                    "std": 0.005746164176746052,
+                    "min": 7.04640257254141e-09,
+                    "p50": 0.0005750399723183364,
+                    "p90": 0.010313376970589167,
+                    "max": 0.06350032985210419
+                  },
+                  "argmax_changed_fraction": 0.0027615062761506275,
+                  "entropy_change": -0.004125583451241255
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 1.0276447916276938e-05,
+                    "std": 2.0199892990667622e-05,
+                    "min": 0.0,
+                    "p50": 1.245205567101948e-06,
+                    "p90": 3.3360187080688844e-05,
+                    "max": 0.00037147896364331245
+                  },
+                  "argmax_changed_fraction": 0.0,
+                  "entropy_change": 1.9261500483480631e-07
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 1.1218816369749277e-05,
+                    "std": 2.180005690414981e-05,
+                    "min": 0.0,
+                    "p50": 1.4438737707678229e-06,
+                    "p90": 3.596525384637066e-05,
+                    "max": 0.0003095712745562196
+                  },
+                  "argmax_changed_fraction": 0.0,
+                  "entropy_change": -2.226555864126567e-07
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.003481377404472058,
+                    "std": 0.006342510031116429,
+                    "min": 2.738242876887398e-08,
+                    "p50": 0.0005153510719537735,
+                    "p90": 0.011227602139115335,
+                    "max": 0.06987088918685913
+                  },
+                  "argmax_changed_fraction": 0.0034309623430962342,
+                  "entropy_change": -3.0128174330457114e-05
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        },
+        "critic": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.005394672974944115,
+            "prediction": 9.132873383350671e-08,
+            "applied_kl": 0.0177130859375,
+            "contrastive": 0.02434382568359375
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.2336556762456894,
+          "primary_contrastive_cosine": -0.34290048480033875,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 1.0673329563698313e-05,
+              "std": 5.073663757946182e-06,
+              "min": 2.80901592346784e-06,
+              "p50": 9.343126709455193e-06,
+              "p90": 1.6562023886074354e-05,
+              "max": 8.576281489385436e-05
+            },
+            "selected_kl_per_dimension_nats": [
+              4.830376950482437e-07,
+              3.7950400869838037e-07,
+              3.887906630454396e-07,
+              7.25806494182828e-07,
+              5.931945952811865e-07,
+              3.3854672147583086e-07,
+              6.658677631726896e-07,
+              5.358969629620941e-07,
+              7.064342595627405e-07,
+              5.245841710630604e-07,
+              5.839453957000346e-07,
+              4.5955963550430655e-07,
+              4.3309584300940576e-07,
+              5.124943346991947e-07,
+              6.051727289218765e-07,
+              4.532087108447112e-07,
+              3.7294632204430264e-07,
+              6.019991141920966e-07,
+              6.168231801178577e-07,
+              6.924209641720324e-07
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 1.1734700499050557e-05,
+              "std": 5.937337757051539e-06,
+              "min": 2.4150386987825985e-06,
+              "p50": 1.0187963802542315e-05,
+              "p90": 1.8570464758740306e-05,
+              "max": 9.751592008518125e-05
+            },
+            "selected_mu": {
+              "mean": -3.158198033733556e-06,
+              "std": 0.0008989866746489819,
+              "min": -0.006325662136077881,
+              "p50": -3.986526280641556e-06,
+              "p90": 0.0011547844856977462,
+              "max": 0.004996191710233688
+            },
+            "posterior_variance": {
+              "mean": 1.0001554966990074,
+              "std": 0.0007030390158839203,
+              "min": 0.9946477938074239,
+              "p50": 1.000162287278218,
+              "p90": 1.0010020647480544,
+              "max": 1.0062497902169514
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              6.711377803453719e-07,
+              6.117239446663017e-07,
+              4.072256630164509e-07,
+              1.0456208261459151e-06,
+              7.939716008848084e-07,
+              4.4897174860556547e-07,
+              8.651568824105011e-07,
+              8.168516671987658e-07,
+              6.314770536856475e-07,
+              8.137827921948912e-07,
+              8.962034076435467e-07,
+              5.790600754969704e-07,
+              6.500560423360805e-07,
+              6.537814669535448e-07,
+              8.84655039251031e-07,
+              6.071983970778143e-07,
+              5.091763533343304e-07,
+              8.471554031934114e-07,
+              6.792171019716972e-07,
+              8.041875443921935e-07
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              2.546386400961871e-07,
+              3.128161574101212e-07,
+              1.4992030266818246e-07,
+              2.685606406903284e-07,
+              2.35115390451266e-07,
+              2.0127186382671597e-07,
+              2.7283008618254654e-07,
+              2.7520171913451626e-07,
+              2.597988076702809e-07,
+              2.3246283270240692e-07,
+              2.5968210102259207e-07,
+              1.8235183240910722e-07,
+              2.6558284537185146e-07,
+              2.2728958959522094e-07,
+              2.39906134284249e-07,
+              1.7512317065507922e-07,
+              1.6331250116961762e-07,
+              3.020232405980883e-07,
+              2.7873388000864577e-07,
+              2.7026518441697865e-07
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "0.0001": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "1e-06": {
+                "pooled": 1,
+                "within_junction_phase": 0
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 1.0,
+              "0.1": 1.0,
+              "1.0": 1.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 0.38589492440223694,
+              "stable_double_sum": 0.3826388648585845,
+              "negative_float32_element_fraction": 0.0019414225941422592,
+              "absolute_element_error_mean": 2.1835134099274286e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 5.582387103196467e-05,
+                    "std": 4.558145364070205e-05,
+                    "min": 0.0,
+                    "p50": 4.5418739318847656e-05,
+                    "p90": 0.0001169443130493164,
+                    "max": 0.0004334449768066406
+                  },
+                  "value_rms_change": 7.206922600744292e-05,
+                  "value_baseline_rms": 5.578982353210449
+                }
+              ],
+              "zero": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.0953964197278189,
+                    "std": 0.051022107530674154,
+                    "min": 1.2934207916259766e-05,
+                    "p50": 0.09179210662841797,
+                    "p90": 0.16339051723480227,
+                    "max": 0.3716140687465668
+                  },
+                  "value_rms_change": 0.10818379372358322,
+                  "value_baseline_rms": 5.578982353210449
+                }
+              ],
+              "mean_only": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.09541213014624192,
+                    "std": 0.051020576601346054,
+                    "min": 2.384185791015625e-06,
+                    "p50": 0.09180331230163574,
+                    "p90": 0.16341372430324555,
+                    "max": 0.37149935960769653
+                  },
+                  "value_rms_change": 0.108196921646595,
+                  "value_baseline_rms": 5.578982353210449
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 3.9562150067032794e-05,
+                    "std": 3.609266429395203e-05,
+                    "min": 0.0,
+                    "p50": 2.956390380859375e-05,
+                    "p90": 8.630752563476562e-05,
+                    "max": 0.0004768967628479004
+                  },
+                  "value_rms_change": 5.355225584935397e-05,
+                  "value_baseline_rms": 5.578982353210449
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 7.372974850642631e-05,
+                    "std": 6.0627128941457034e-05,
+                    "min": 0.0,
+                    "p50": 5.91278076171875e-05,
+                    "p90": 0.000156402587890625,
+                    "max": 0.000518798828125
+                  },
+                  "value_rms_change": 9.545535431243479e-05,
+                  "value_baseline_rms": 5.578982353210449
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.04047354473042688,
+                    "std": 0.031069529966061264,
+                    "min": 7.152557373046875e-07,
+                    "p50": 0.03394603729248047,
+                    "p90": 0.0838667392730713,
+                    "max": 0.2192535400390625
+                  },
+                  "value_rms_change": 0.051023755222558975,
+                  "value_baseline_rms": 5.578982353210449
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        }
+      },
+      "actor": {
+        "prediction_mse": 0.07300764322280884,
+        "kl_mean_nats": 7.854106176334123e-05,
+        "kl_regularizer_in_vae": 2.819568475087484,
+        "free_nats_below_fraction": 1.0,
+        "vae_loss": 2.8925760984420776,
+        "effective_samples": 35850.0
+      },
+      "critic": {
+        "prediction_mse": 0.07019474357366562,
+        "kl_mean_nats": 1.058548529423812e-05,
+        "kl_regularizer_in_vae": 0.3834160665671031,
+        "free_nats_below_fraction": 1.0,
+        "vae_loss": 0.45361081262429553,
+        "effective_samples": 35850.0
+      }
+    },
+    "J1_seed_0": {
+      "update": 200,
+      "method": "J1",
+      "betas": {
+        "actor": 0.05337935120662157,
+        "critic": 0.05419863990588785
+      },
+      "free_nats": 0.1,
+      "actor_steps": 1200,
+      "critic_steps": 1200,
+      "training_reward": -50.64206349206349,
+      "losses": [
+        -0.0005429549516217472,
+        1.4131730794906616,
+        0.20325527588526407,
+        0.6319814150532087,
+        5.646546641985576,
+        0.019995350662308436,
+        1.4683848023414612,
+        1.0845466653505962,
+        47.33660062154134,
+        46.98857498168945
+      ],
+      "mechanisms": {
+        "actor": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.014150683768093586,
+            "prediction": 2.0127479732036592e-05,
+            "applied_kl": 0.0005423592567443848,
+            "contrastive": 0.0002986265945434571,
+            "entropy": 0.0002769114077091217
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.09265322238206863,
+          "primary_contrastive_cosine": -0.1442020684480667,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 26.702121319415177,
+              "std": 7.01110858018188,
+              "min": 11.150465964544821,
+              "p50": 26.615202785241557,
+              "p90": 34.31911441890866,
+              "max": 105.62050730458066
+            },
+            "selected_kl_per_dimension_nats": [
+              1.2158476645313576,
+              0.26978447224986724,
+              1.4632371434801412,
+              1.35873659789686,
+              1.9671497981166255,
+              2.5328429835594712,
+              2.2223062937920313,
+              0.9990083943326323,
+              1.8761071780749987,
+              1.2059232400240982,
+              0.4250197980978208,
+              2.146599906271682,
+              1.417437886586298,
+              0.4074616877016114,
+              1.4369049719717473,
+              0.14565923676209977,
+              1.9571194976947222,
+              1.4792696407030401,
+              0.7469190663141005,
+              1.4287858612539697
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 33.99242892233137,
+              "std": 14.27221608339579,
+              "min": 11.150465964544821,
+              "p50": 30.880904901970936,
+              "p90": 49.359182532470356,
+              "max": 202.30631455243656
+            },
+            "selected_mu": {
+              "mean": 0.021863842990995624,
+              "std": 0.5406788418031069,
+              "min": -6.603724956512451,
+              "p50": 0.053276294842362404,
+              "p90": 0.6106801748275756,
+              "max": 4.235909461975098
+            },
+            "posterior_variance": {
+              "mean": 0.10116913148191797,
+              "std": 0.1425824627507457,
+              "min": 0.000553986274147798,
+              "p50": 0.0354428500870919,
+              "p90": 0.32870757260930356,
+              "max": 0.9727998160165524
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              0.36608705764848065,
+              0.04369130036374529,
+              0.29407617807459147,
+              0.2940934604740654,
+              0.2531119704009533,
+              0.6746047256405696,
+              0.22225186775934438,
+              0.13367598057665758,
+              0.25725830612504164,
+              0.42615078983566906,
+              0.12617060014611273,
+              0.323711990565657,
+              0.243934228549799,
+              0.1772441794246558,
+              0.18772388145473143,
+              0.06376271388274384,
+              0.2601218897495485,
+              0.2489209414697397,
+              0.31654367716663434,
+              0.25666689850944086
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              0.1252166765610082,
+              0.029808551196105062,
+              0.2084046223875348,
+              0.12965642274233447,
+              0.2122202427776868,
+              0.6468310857753187,
+              0.26332579555601227,
+              0.05408877199744032,
+              0.26971321291879286,
+              0.37007545808249226,
+              0.08055912846420844,
+              0.26974589036988633,
+              0.178968824624399,
+              0.07782851584055879,
+              0.11749888128315251,
+              0.009745581460540467,
+              0.19594547067188706,
+              0.1366881682864921,
+              0.25618358304627803,
+              0.1255657957729756
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 20,
+                "within_junction_phase": 19
+              },
+              "0.0001": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              },
+              "1e-06": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 0.0,
+              "0.1": 0.0,
+              "1.0": 0.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 957271.0,
+              "stable_double_sum": 957271.049301034,
+              "negative_float32_element_fraction": 0.0,
+              "absolute_element_error_mean": 3.9537194460599405e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.08775762316418911,
+                    "std": 0.17217867863416955,
+                    "min": 1.6164991620826186e-06,
+                    "p50": 0.004641494480893016,
+                    "p90": 0.34979881048202527,
+                    "max": 0.9350162744522095
+                  },
+                  "argmax_changed_fraction": 0.0901534170153417,
+                  "entropy_change": 0.07675082236528397
+                }
+              ],
+              "zero": [
+                {
+                  "policy_TV": {
+                    "mean": 0.0804062894560621,
+                    "std": 0.16064337193482547,
+                    "min": 7.156286301324144e-07,
+                    "p50": 0.00353725696913898,
+                    "p90": 0.3392490983009341,
+                    "max": 0.8033360838890076
+                  },
+                  "argmax_changed_fraction": 0.08638772663877267,
+                  "entropy_change": 0.07248570024967194
+                }
+              ],
+              "mean_only": [
+                {
+                  "policy_TV": {
+                    "mean": 0.0029695505841564355,
+                    "std": 0.006214154263143294,
+                    "min": 1.7039909039340273e-07,
+                    "p50": 0.00024619523901492357,
+                    "p90": 0.009782531298697005,
+                    "max": 0.07677644491195679
+                  },
+                  "argmax_changed_fraction": 0.0027057182705718273,
+                  "entropy_change": -0.0004376154101919383
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.06385353216211008,
+                    "std": 0.15835839028848384,
+                    "min": 0.0,
+                    "p50": 0.0016480520134791732,
+                    "p90": 0.20861965417861972,
+                    "max": 0.9426796436309814
+                  },
+                  "argmax_changed_fraction": 0.06942817294281729,
+                  "entropy_change": 0.02696942538022995
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.093643265794487,
+                    "std": 0.20355398161255334,
+                    "min": 0.0,
+                    "p50": 0.0026213533710688353,
+                    "p90": 0.40671988129615805,
+                    "max": 0.9772294163703918
+                  },
+                  "argmax_changed_fraction": 0.10482566248256625,
+                  "entropy_change": 0.03579748421907425
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.004175544039756618,
+                    "std": 0.008681124568960395,
+                    "min": 2.43076783590368e-07,
+                    "p50": 0.0003417483967496082,
+                    "p90": 0.013768594898283497,
+                    "max": 0.10914522409439087
+                  },
+                  "argmax_changed_fraction": 0.003291492329149233,
+                  "entropy_change": -0.00010884323273785412
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        },
+        "critic": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.5275358557701111,
+            "prediction": 7.709649950265884e-06,
+            "applied_kl": 0.0005206977367401124,
+            "contrastive": 0.00040406188964843754
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": 0.3847300112247467,
+          "primary_contrastive_cosine": 0.6582898497581482,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 19.132340329690138,
+              "std": 3.5470280319777086,
+              "min": 11.004757949110372,
+              "p50": 18.365587099335254,
+              "p90": 24.49166316032097,
+              "max": 34.1941777343514
+            },
+            "selected_kl_per_dimension_nats": [
+              3.309872234445942,
+              0.7537221900828568,
+              0.7223862764556364,
+              0.86857620861022,
+              0.9793846250557783,
+              1.3579709281081163,
+              0.2229561915309051,
+              0.5340366551309327,
+              0.5208487571151525,
+              1.0476282107340549,
+              0.8084070235839901,
+              0.6247442147312933,
+              0.644299573690112,
+              0.7420353028343634,
+              0.8998959034795517,
+              1.5083225645862088,
+              1.611229318055654,
+              0.4684092373101631,
+              0.8406555229587489,
+              0.6669593911904603
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 19.043374842764518,
+              "std": 3.5572082669200666,
+              "min": 10.754879180229342,
+              "p50": 18.27687865838953,
+              "p90": 24.433741088577285,
+              "max": 34.1941777343514
+            },
+            "selected_mu": {
+              "mean": 0.07637655878635292,
+              "std": 0.4187023908137758,
+              "min": -1.8682146072387695,
+              "p50": 0.05858438462018967,
+              "p90": 0.5835076868534088,
+              "max": 2.136964797973633
+            },
+            "posterior_variance": {
+              "mean": 0.11138571461307291,
+              "std": 0.08605810055123561,
+              "min": 0.00020797668742975628,
+              "p50": 0.09652927167340275,
+              "p90": 0.21653467454997233,
+              "max": 0.7220983801621036
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              0.5759429819130705,
+              0.08256319427712203,
+              0.10066002156995012,
+              0.016482460266852787,
+              0.0827126038900724,
+              0.2369312503247457,
+              0.00835791410478319,
+              0.0712044684842889,
+              0.24625744700164232,
+              0.11019470554161274,
+              0.18579157790661976,
+              0.09359517593321212,
+              0.17276716808090659,
+              0.01324651764065731,
+              0.1051215052285516,
+              0.26783069574581353,
+              0.1520772775485349,
+              0.11530080155871623,
+              0.056949981453773425,
+              0.06834940118482205
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              0.140013691537801,
+              0.010885922190820048,
+              0.012497752170775008,
+              0.004582041957772503,
+              0.013071894157448288,
+              0.01890658415671764,
+              0.0055885632518827225,
+              0.013377298460772217,
+              0.03191596564893478,
+              0.01598971817614246,
+              0.022103098144558263,
+              0.0108225807121616,
+              0.019009358311576047,
+              0.00492913562971434,
+              0.020818644612520396,
+              0.03860051785050582,
+              0.02296229263569688,
+              0.012594459026858653,
+              0.010090832882620101,
+              0.017119808305874094
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 19,
+                "within_junction_phase": 17
+              },
+              "0.0001": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              },
+              "1e-06": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 0.0,
+              "0.1": 0.0,
+              "1.0": 0.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 685894.375,
+              "stable_double_sum": 685894.4008193915,
+              "negative_float32_element_fraction": 0.0,
+              "absolute_element_error_mean": 2.717092186725559e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.266411285732965,
+                    "std": 0.20674414749982464,
+                    "min": 2.2649765014648438e-06,
+                    "p50": 0.21672570705413818,
+                    "p90": 0.5490730285644533,
+                    "max": 1.3854860067367554
+                  },
+                  "value_rms_change": 0.3372211754322052,
+                  "value_baseline_rms": 4.910748481750488
+                }
+              ],
+              "zero": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.1873985587595605,
+                    "std": 0.18351466152609486,
+                    "min": 6.9141387939453125e-06,
+                    "p50": 0.12975430488586426,
+                    "p90": 0.4501869559288027,
+                    "max": 1.2762641906738281
+                  },
+                  "value_rms_change": 0.2622896134853363,
+                  "value_baseline_rms": 4.910748481750488
+                }
+              ],
+              "mean_only": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.023405130802286137,
+                    "std": 0.01867335498227453,
+                    "min": 1.12876296043396e-06,
+                    "p50": 0.01929372549057007,
+                    "p90": 0.04831111133098604,
+                    "max": 0.18550992012023926
+                  },
+                  "value_rms_change": 0.029941514134407043,
+                  "value_baseline_rms": 4.910748481750488
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.10703247208756134,
+                    "std": 0.1284392702208849,
+                    "min": 0.0,
+                    "p50": 0.061344146728515625,
+                    "p90": 0.2637575149536135,
+                    "max": 1.2107272148132324
+                  },
+                  "value_rms_change": 0.1671902984380722,
+                  "value_baseline_rms": 4.910748481750488
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.23834037786887405,
+                    "std": 0.2551310242387261,
+                    "min": 0.0,
+                    "p50": 0.14970338344573975,
+                    "p90": 0.5908653616905213,
+                    "max": 2.2039623260498047
+                  },
+                  "value_rms_change": 0.34913888573646545,
+                  "value_baseline_rms": 4.910748481750488
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.026983753027786685,
+                    "std": 0.0232783905928331,
+                    "min": 4.76837158203125e-07,
+                    "p50": 0.021242141723632812,
+                    "p90": 0.05780067443847657,
+                    "max": 0.2652425765991211
+                  },
+                  "value_rms_change": 0.03563714772462845,
+                  "value_baseline_rms": 4.910748481750488
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        }
+      },
+      "actor": {
+        "prediction_mse": 0.03860011386374632,
+        "kl_mean_nats": 26.78535270690918,
+        "kl_regularizer_in_vae": 1.4297846953074138,
+        "free_nats_below_fraction": 0.0,
+        "vae_loss": 1.4683848023414612,
+        "effective_samples": 35850.0
+      },
+      "critic": {
+        "prediction_mse": 0.052935841182867684,
+        "kl_mean_nats": 19.0338872273763,
+        "kl_regularizer_in_vae": 1.0316108266512554,
+        "free_nats_below_fraction": 0.0,
+        "vae_loss": 1.0845466653505962,
+        "effective_samples": 35850.0
+      }
+    },
+    "J2_seed_0": {
+      "update": 200,
+      "method": "J2",
+      "betas": {
+        "actor": 0.05337935120662157,
+        "critic": 0.05419863990588785
+      },
+      "free_nats": 0.0,
+      "actor_steps": 1200,
+      "critic_steps": 1200,
+      "training_reward": -61.047301587301604,
+      "losses": [
+        -0.00016217071364129274,
+        2.181896766026815,
+        0.2999817430973053,
+        1.4567923645178478,
+        12.448732535044352,
+        0.032161784777902845,
+        2.8896278142929077,
+        0.42402537167072296,
+        52.163031895955406,
+        38.6175111134847
+      ],
+      "mechanisms": {
+        "actor": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.00015718924987595528,
+            "prediction": 2.204808406531811e-07,
+            "applied_kl": 0.004403907012939454,
+            "contrastive": 0.0024730963134765626,
+            "entropy": 4.239298403263092e-06
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.13436278700828552,
+          "primary_contrastive_cosine": 0.09575169533491135,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 7.873536928976013e-05,
+              "std": 5.393923782897382e-05,
+              "min": 8.361460202895272e-06,
+              "p50": 6.597127608146651e-05,
+              "p90": 0.00014611774415247697,
+              "max": 0.0006272837455562508
+            },
+            "selected_kl_per_dimension_nats": [
+              4.346599953615663e-06,
+              3.6314636691151877e-06,
+              4.682852349416132e-06,
+              3.919598736091625e-06,
+              3.1221732451622138e-06,
+              3.965147847865795e-06,
+              4.250080421303361e-06,
+              3.4547314292710058e-06,
+              3.36753362102227e-06,
+              3.686720274954797e-06,
+              4.907336479324503e-06,
+              4.793921434080845e-06,
+              4.320838785421633e-06,
+              4.184532949482977e-06,
+              4.011266051508564e-06,
+              3.015375019786626e-06,
+              3.934285037746318e-06,
+              3.1835908963558787e-06,
+              4.245657169953706e-06,
+              3.7116639182810364e-06
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 9.486835600050239e-05,
+              "std": 5.915714466771525e-05,
+              "min": 8.361460202895272e-06,
+              "p50": 8.136800731416753e-05,
+              "p90": 0.00016940228327397386,
+              "max": 0.0007773550085949745
+            },
+            "selected_mu": {
+              "mean": 5.020637274947085e-06,
+              "std": 0.0021812646543398133,
+              "min": -0.01621803641319275,
+              "p50": 5.1800161600112915e-06,
+              "p90": 0.0026433059945702555,
+              "max": 0.014390673488378525
+            },
+            "posterior_variance": {
+              "mean": 1.0000117716355763,
+              "std": 0.0024963131850591082,
+              "min": 0.9820839115650835,
+              "p50": 1.0000005299226853,
+              "p90": 1.0030253342370834,
+              "max": 1.020876041702035
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              4.8136711721906055e-06,
+              4.098936422300957e-06,
+              5.190541797019959e-06,
+              4.634973238025503e-06,
+              4.346210164663475e-06,
+              5.10416536427102e-06,
+              5.353133909090917e-06,
+              4.134000765309708e-06,
+              3.3077406145664413e-06,
+              5.13190169742623e-06,
+              7.5469924820455724e-06,
+              6.255966018651612e-06,
+              4.181629365195828e-06,
+              5.8526458570153824e-06,
+              4.720362022242668e-06,
+              3.467803425919133e-06,
+              4.544630811222275e-06,
+              3.907573427543081e-06,
+              4.429681490921709e-06,
+              4.090960900337572e-06
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              4.45657979145469e-06,
+              4.072457832286241e-06,
+              4.836047902506352e-06,
+              4.547901903490408e-06,
+              4.1707450694215645e-06,
+              4.967785449120344e-06,
+              5.272219376621289e-06,
+              4.27136551457099e-06,
+              3.180776728398889e-06,
+              4.3512779359216755e-06,
+              6.803146678559432e-06,
+              6.247701583748394e-06,
+              3.961528014213195e-06,
+              6.087032403527146e-06,
+              4.534129340758249e-06,
+              3.286837728876229e-06,
+              4.763807381378986e-06,
+              3.9573599138478336e-06,
+              4.544149407944252e-06,
+              3.803436412892341e-06
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "0.0001": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "1e-06": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 1.0,
+              "0.1": 1.0,
+              "1.0": 1.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 2.8265585899353027,
+              "stable_double_sum": 2.8226629890379007,
+              "negative_float32_element_fraction": 0.0002817294281729428,
+              "absolute_element_error_mean": 2.12467020229195e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 9.09573025356134e-06,
+                    "std": 1.7295423501871504e-05,
+                    "min": 7.556195669167209e-10,
+                    "p50": 1.1744766652554972e-06,
+                    "p90": 2.9692729003727444e-05,
+                    "max": 0.00021163024939596653
+                  },
+                  "argmax_changed_fraction": 0.0,
+                  "entropy_change": -3.8208020214369753e-07
+                }
+              ],
+              "zero": [
+                {
+                  "policy_TV": {
+                    "mean": 0.0037284548159521405,
+                    "std": 0.006408723381945049,
+                    "min": 3.663741949821997e-07,
+                    "p50": 0.00076725595863536,
+                    "p90": 0.011995320767164232,
+                    "max": 0.08136885613203049
+                  },
+                  "argmax_changed_fraction": 0.0037099023709902374,
+                  "entropy_change": -0.004552063997834921
+                }
+              ],
+              "mean_only": [
+                {
+                  "policy_TV": {
+                    "mean": 0.003728342269464579,
+                    "std": 0.006408486121071168,
+                    "min": 3.6705478123622015e-07,
+                    "p50": 0.0007663543219678104,
+                    "p90": 0.011991236731410029,
+                    "max": 0.08142022788524628
+                  },
+                  "argmax_changed_fraction": 0.0037099023709902374,
+                  "entropy_change": -0.004551554098725319
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 1.1523607453345796e-05,
+                    "std": 2.210302083563411e-05,
+                    "min": 0.0,
+                    "p50": 1.5527912182733417e-06,
+                    "p90": 3.722347319126133e-05,
+                    "max": 0.00046769343316555023
+                  },
+                  "argmax_changed_fraction": 0.0,
+                  "entropy_change": 1.2976208552117896e-07
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 1.2516401546275175e-05,
+                    "std": 2.33411163217884e-05,
+                    "min": 0.0,
+                    "p50": 1.7314705473836511e-06,
+                    "p90": 4.0812586667016163e-05,
+                    "max": 0.00041073194006457925
+                  },
+                  "argmax_changed_fraction": 0.0,
+                  "entropy_change": -1.7706059907141025e-07
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.004089482489703077,
+                    "std": 0.007103192566215111,
+                    "min": 3.338484475534642e-07,
+                    "p50": 0.0006225421384442598,
+                    "p90": 0.013731317967176441,
+                    "max": 0.06965447962284088
+                  },
+                  "argmax_changed_fraction": 0.004239888423988842,
+                  "entropy_change": -2.8292537535890006e-05
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        },
+        "critic": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.012832523323595524,
+            "prediction": 7.623574929311871e-08,
+            "applied_kl": 0.006843089294433594,
+            "contrastive": 0.008162153930664063
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.2996496558189392,
+          "primary_contrastive_cosine": 0.017865531146526337,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 9.428180574497206e-06,
+              "std": 4.941954666389659e-06,
+              "min": 2.4559933772586583e-06,
+              "p50": 8.002023338974615e-06,
+              "p90": 1.5213141365436331e-05,
+              "max": 7.469365543822045e-05
+            },
+            "selected_kl_per_dimension_nats": [
+              4.4602321224424774e-07,
+              3.655115899742423e-07,
+              4.00759702271218e-07,
+              5.527955935380841e-07,
+              5.412208851758168e-07,
+              2.9436163041476004e-07,
+              7.148463228262509e-07,
+              4.4582359337105386e-07,
+              6.700131002457675e-07,
+              4.2210245819462633e-07,
+              5.478189550253803e-07,
+              3.9054038166439883e-07,
+              5.301542296967029e-07,
+              4.371687900396482e-07,
+              3.1347112536338583e-07,
+              4.7284378201239474e-07,
+              4.047234466787837e-07,
+              5.421998527100787e-07,
+              4.2153307295860605e-07,
+              5.142688500917594e-07
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 1.0598219122921177e-05,
+              "std": 5.721323574531208e-06,
+              "min": 1.9640203262555613e-06,
+              "p50": 9.038557886068805e-06,
+              "p90": 1.7244599746053713e-05,
+              "max": 9.586863471539416e-05
+            },
+            "selected_mu": {
+              "mean": -3.486661014317261e-05,
+              "std": 0.000831868152753496,
+              "min": -0.005110237747430801,
+              "p50": -2.93864868581295e-05,
+              "p90": 0.0010135993361473083,
+              "max": 0.005435608327388763
+            },
+            "posterior_variance": {
+              "mean": 1.000130566126636,
+              "std": 0.00069446793007183,
+              "min": 0.9935951105687458,
+              "p50": 1.000130857985909,
+              "p90": 1.0009655602335141,
+              "max": 1.0062975678458697
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              5.857718048994989e-07,
+              5.41631656019656e-07,
+              4.234956239157819e-07,
+              8.350260792837163e-07,
+              8.133096178416584e-07,
+              3.7017803809572624e-07,
+              1.0582906228971137e-06,
+              7.435076606666789e-07,
+              1.0108558307428058e-06,
+              6.507968769678543e-07,
+              8.532889945853105e-07,
+              4.7315497343087106e-07,
+              8.065789384591219e-07,
+              6.119754261645369e-07,
+              4.811353229397312e-07,
+              6.492814253850039e-07,
+              6.569047396571655e-07,
+              7.617881060627891e-07,
+              6.776701371023118e-07,
+              6.825458782489894e-07
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              2.5025987259934646e-07,
+              3.32064759174261e-07,
+              1.568514955647308e-07,
+              2.682194318829881e-07,
+              2.4931835988032827e-07,
+              1.8639635980112395e-07,
+              2.800074172685117e-07,
+              2.489941097342546e-07,
+              2.9523580833132904e-07,
+              2.3549542955661968e-07,
+              2.3044777114094508e-07,
+              1.7562955239933343e-07,
+              2.8745266704315737e-07,
+              2.378200275140827e-07,
+              2.69685023277984e-07,
+              2.0907743665057833e-07,
+              1.8337594734630239e-07,
+              2.638017396325852e-07,
+              2.559533943952483e-07,
+              2.7257043157258595e-07
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "0.0001": {
+                "pooled": 0,
+                "within_junction_phase": 0
+              },
+              "1e-06": {
+                "pooled": 2,
+                "within_junction_phase": 0
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 1.0,
+              "0.1": 1.0,
+              "1.0": 1.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 0.34127330780029297,
+              "stable_double_sum": 0.3380002735957248,
+              "negative_float32_element_fraction": 0.0020836820083682006,
+              "absolute_element_error_mean": 2.1635668546523018e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 5.203805666422079e-05,
+                    "std": 4.2010624481994943e-05,
+                    "min": 0.0,
+                    "p50": 4.2438507080078125e-05,
+                    "p90": 0.00010872185230255133,
+                    "max": 0.0004630088806152344
+                  },
+                  "value_rms_change": 6.687938002869487e-05,
+                  "value_baseline_rms": 5.714083194732666
+                }
+              ],
+              "zero": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.09909107652439565,
+                    "std": 0.056124527469395336,
+                    "min": 3.24249267578125e-05,
+                    "p50": 0.09281283617019653,
+                    "p90": 0.17426372766494752,
+                    "max": 0.3957262635231018
+                  },
+                  "value_rms_change": 0.11388152837753296,
+                  "value_baseline_rms": 5.714083194732666
+                }
+              ],
+              "mean_only": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.09909134076438024,
+                    "std": 0.05612622937065824,
+                    "min": 4.76837158203125e-06,
+                    "p50": 0.09281635284423828,
+                    "p90": 0.17427673637866975,
+                    "max": 0.395824670791626
+                  },
+                  "value_rms_change": 0.11388260126113892,
+                  "value_baseline_rms": 5.714083194732666
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 3.893094249017734e-05,
+                    "std": 3.556053904111932e-05,
+                    "min": 0.0,
+                    "p50": 2.9325485229492188e-05,
+                    "p90": 8.58306884765625e-05,
+                    "max": 0.000431060791015625
+                  },
+                  "value_rms_change": 5.2727318688994274e-05,
+                  "value_baseline_rms": 5.714083194732666
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 6.938893072608459e-05,
+                    "std": 5.719565994236925e-05,
+                    "min": 0.0,
+                    "p50": 5.555152893066406e-05,
+                    "p90": 0.00014829635620117188,
+                    "max": 0.0005585551261901855
+                  },
+                  "value_rms_change": 8.99231163202785e-05,
+                  "value_baseline_rms": 5.714083194732666
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.039636056776284505,
+                    "std": 0.030636597101330796,
+                    "min": 0.0,
+                    "p50": 0.033009350299835205,
+                    "p90": 0.0823794722557068,
+                    "max": 0.23607802391052246
+                  },
+                  "value_rms_change": 0.05009608715772629,
+                  "value_baseline_rms": 5.714083194732666
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        }
+      },
+      "actor": {
+        "prediction_mse": 0.07512105628848076,
+        "kl_mean_nats": 7.839901809347793e-05,
+        "kl_regularizer_in_vae": 2.814506769180298,
+        "free_nats_below_fraction": 1.0,
+        "vae_loss": 2.8896278142929077,
+        "effective_samples": 35850.0
+      },
+      "critic": {
+        "prediction_mse": 0.07224203025301297,
+        "kl_mean_nats": 9.71266748213869e-06,
+        "kl_regularizer_in_vae": 0.35178334017594654,
+        "free_nats_below_fraction": 1.0,
+        "vae_loss": 0.42402537167072296,
+        "effective_samples": 35850.0
+      },
+      "jepa": {
+        "actor": {
+          "auxiliary_gradient_norm": 0.00020244721963535994,
+          "covariance_penalty": 1.0536929965019226,
+          "representation_std_mean": 0.9718393484751383,
+          "target_requires_grad": 0.0,
+          "td_mse": 0.447002833088239,
+          "td_pairs": 35700.0,
+          "variance_penalty": 0.0009975546078446011,
+          "weighted_backbone_probe_gradient_norm": 0.00018600347638130188,
+          "weighted_loss": 0.0004585373202959696
+        },
+        "critic": {
+          "auxiliary_gradient_norm": 0.001452431723009795,
+          "covariance_penalty": 1.097639520963033,
+          "representation_std_mean": 0.9880552689234415,
+          "target_requires_grad": 0.0,
+          "td_mse": 0.4251962552467982,
+          "td_pairs": 35700.0,
+          "variance_penalty": 0.0008277024996156493,
+          "weighted_backbone_probe_gradient_norm": 0.00046087926626205443,
+          "weighted_loss": 0.00043700034916400906
+        }
+      }
+    },
+    "J3_seed_0": {
+      "update": 200,
+      "method": "J3",
+      "betas": {
+        "actor": 0.05337935120662157,
+        "critic": 0.05419863990588785
+      },
+      "free_nats": 0.1,
+      "actor_steps": 1200,
+      "critic_steps": 1200,
+      "training_reward": -49.00523809523808,
+      "losses": [
+        -0.0008158475611708127,
+        1.2912228504816692,
+        0.2186075821518898,
+        0.8791301747163137,
+        5.178293943405151,
+        0.025555555049019556,
+        1.2944107453028362,
+        0.8838914533456167,
+        47.23730913798014,
+        47.47024281819662
+      ],
+      "mechanisms": {
+        "actor": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.028202056884765625,
+            "prediction": 1.674148291349411e-05,
+            "applied_kl": 0.0005024153709411621,
+            "contrastive": 0.0002539452743530274,
+            "entropy": 0.00034626707434654236
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.11478186398744583,
+          "primary_contrastive_cosine": -0.17586342990398407,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 23.412512140214545,
+              "std": 5.742786162314499,
+              "min": 10.47280961545066,
+              "p50": 22.917000726353805,
+              "p90": 30.047544716880576,
+              "max": 91.38636026198088
+            },
+            "selected_kl_per_dimension_nats": [
+              1.86405500746393,
+              1.576958380908666,
+              0.9817240061588034,
+              0.6416998540386092,
+              1.3180137387439992,
+              2.4658817168844873,
+              2.1573186033581213,
+              0.45948531815285293,
+              1.4357694525776226,
+              0.9690287110688293,
+              0.6949030886926036,
+              1.3277010050751417,
+              0.9394110573107308,
+              0.8193893403706595,
+              0.268119002758298,
+              0.3507121208222588,
+              1.8495570118206393,
+              0.8153225376213242,
+              1.5825001036080162,
+              0.8949620827789491
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 29.81568680359954,
+              "std": 13.542793505253133,
+              "min": 10.47280961545066,
+              "p50": 26.38855043329508,
+              "p90": 44.02422606795404,
+              "max": 204.06263656506374
+            },
+            "selected_mu": {
+              "mean": 0.06495865095086782,
+              "std": 0.5590247726547316,
+              "min": -3.8978328704833984,
+              "p50": 0.066234290599823,
+              "p90": 0.7634013354778288,
+              "max": 4.517153739929199
+            },
+            "posterior_variance": {
+              "mean": 0.09813704357549465,
+              "std": 0.09413732498780737,
+              "min": 0.00047266256802999673,
+              "p50": 0.06989378667300507,
+              "p90": 0.2436712423951652,
+              "max": 0.5972942211671038
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              0.4856819613022862,
+              0.2602844076660804,
+              0.45344758050618234,
+              0.3679026312741379,
+              0.3078937831016794,
+              0.3246489961341216,
+              0.3202906077123525,
+              0.05563166681538987,
+              0.32336424096243227,
+              0.4830356781384943,
+              0.17857715896431212,
+              0.14784311727268734,
+              0.3004534007263364,
+              0.31792231058411524,
+              0.054711750971329264,
+              0.0834285257511915,
+              0.21435355357396957,
+              0.19368707766942292,
+              0.43767281051747337,
+              0.25449023625774414
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              0.3085809430440007,
+              0.17974675103997917,
+              0.26043420483095653,
+              0.12571220203489317,
+              0.11901952591302366,
+              0.3311376313991309,
+              0.18259886911547688,
+              0.025707835122259735,
+              0.2733727146913832,
+              0.24889638901663025,
+              0.11530804607605159,
+              0.09143897761762813,
+              0.17690499532390325,
+              0.21004263891202546,
+              0.013577185241065819,
+              0.021590519874414158,
+              0.18256342279064877,
+              0.10439538425885041,
+              0.37693301679651514,
+              0.14112334155307973
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              },
+              "0.0001": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              },
+              "1e-06": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 0.0,
+              "0.1": 0.0,
+              "1.0": 0.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 839338.5,
+              "stable_double_sum": 839338.5602266913,
+              "negative_float32_element_fraction": 0.0,
+              "absolute_element_error_mean": 3.425623550351942e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.06218897988434976,
+                    "std": 0.1336685251117894,
+                    "min": 4.2682540879468434e-07,
+                    "p50": 0.0036143134348094463,
+                    "p90": 0.21716876327991547,
+                    "max": 0.9309877753257751
+                  },
+                  "argmax_changed_fraction": 0.06555090655509066,
+                  "entropy_change": 0.059326641261577606
+                }
+              ],
+              "zero": [
+                {
+                  "policy_TV": {
+                    "mean": 0.05493220024338608,
+                    "std": 0.12469002937266575,
+                    "min": 1.0072465101984562e-06,
+                    "p50": 0.0025606995914131403,
+                    "p90": 0.1914883151650431,
+                    "max": 0.8219801783561707
+                  },
+                  "argmax_changed_fraction": 0.05737796373779638,
+                  "entropy_change": 0.05465962737798691
+                }
+              ],
+              "mean_only": [
+                {
+                  "policy_TV": {
+                    "mean": 0.002973753073283661,
+                    "std": 0.006138914065930963,
+                    "min": 1.1151183798574493e-07,
+                    "p50": 0.00023264489573193714,
+                    "p90": 0.00995272677391768,
+                    "max": 0.07859068363904953
+                  },
+                  "argmax_changed_fraction": 0.0024825662482566247,
+                  "entropy_change": -0.0003884128527715802
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.04253211106479878,
+                    "std": 0.11419283763653829,
+                    "min": 0.0,
+                    "p50": 0.0009596338495612144,
+                    "p90": 0.12805060148239145,
+                    "max": 0.9082347750663757
+                  },
+                  "argmax_changed_fraction": 0.048340306834030684,
+                  "entropy_change": 0.012159147299826145
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.05303408921533024,
+                    "std": 0.13328264820443236,
+                    "min": 0.0,
+                    "p50": 0.0013917161850258708,
+                    "p90": 0.1782750621438039,
+                    "max": 0.9263380169868469
+                  },
+                  "argmax_changed_fraction": 0.06117154811715481,
+                  "entropy_change": 0.014047155156731606
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "policy_TV": {
+                    "mean": 0.004230478092624585,
+                    "std": 0.008688366860241983,
+                    "min": 5.8356917520541174e-08,
+                    "p50": 0.0003287105355411768,
+                    "p90": 0.01427692919969559,
+                    "max": 0.09852495789527893
+                  },
+                  "argmax_changed_fraction": 0.0035425383542538355,
+                  "entropy_change": 0.00011527774040587246
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        },
+        "critic": {
+          "weighted_encoder_gradient_norm": {
+            "primary": 0.5227660536766052,
+            "prediction": 6.0497753322124485e-06,
+            "applied_kl": 0.0004246163845062256,
+            "contrastive": 0.0003789826583862305
+          },
+          "gradient_scope": "VAE encoder only, before global clipping; current first PPO epoch",
+          "primary_kl_cosine": -0.365442156791687,
+          "primary_contrastive_cosine": -0.5960410237312317,
+          "latent": {
+            "effective_selected_samples": 35850,
+            "latent_dimensions": 20,
+            "selected_kl_per_sample_nats": {
+              "mean": 15.06475062137071,
+              "std": 2.5482049723983704,
+              "min": 8.376629020851693,
+              "p50": 14.642117672563424,
+              "p90": 19.191458451711085,
+              "max": 23.485689258087888
+            },
+            "selected_kl_per_dimension_nats": [
+              3.0514261420589452,
+              0.6533682965454433,
+              0.4775455988825254,
+              1.0520929262160676,
+              0.7709435065018101,
+              1.3871395812404812,
+              0.3193649041540143,
+              0.5048986536273894,
+              0.17076656310067184,
+              0.5028482717045413,
+              0.25471151802628933,
+              0.3209966973411427,
+              0.5502706381241238,
+              0.6336431057769829,
+              0.6659069685549847,
+              1.288106685969515,
+              1.40685966990892,
+              0.13424122268582983,
+              0.4953235191741593,
+              0.4242961517768725
+            ],
+            "legal_candidate_kl_per_sample_nats": {
+              "mean": 15.010849314240211,
+              "std": 2.5577739657108514,
+              "min": 8.040160138730622,
+              "p50": 14.583253139939048,
+              "p90": 19.140351919815544,
+              "max": 23.485689258087888
+            },
+            "selected_mu": {
+              "mean": 0.05956092357727916,
+              "std": 0.3258749541445586,
+              "min": -2.500129222869873,
+              "p50": 0.05024738237261772,
+              "p90": 0.4404558181762695,
+              "max": 1.7149115800857544
+            },
+            "posterior_variance": {
+              "mean": 0.1749538456241484,
+              "std": 0.13571770718730333,
+              "min": 0.00025141288718059923,
+              "p50": 0.15239694931669004,
+              "p90": 0.3740046153520938,
+              "max": 0.9681799558260814
+            },
+            "pooled_selected_mu_variance_per_dim": [
+              0.5206655746201846,
+              0.09563117253052879,
+              0.025549383031797372,
+              0.04899220106623917,
+              0.03855186843235686,
+              0.1759605492431496,
+              0.020766338218077038,
+              0.06709301933217897,
+              0.0619428448687113,
+              0.010843803247558924,
+              0.06213945431640625,
+              0.04082785843917667,
+              0.10179316082064471,
+              0.01715780991703652,
+              0.09381023336316638,
+              0.20303929513612695,
+              0.11598914903695964,
+              0.010775375186953703,
+              0.023669159895665093,
+              0.045802459297227566
+            ],
+            "within_junction_phase_temporal_mu_variance_per_dim": [
+              0.139093949108833,
+              0.012649530402155778,
+              0.009431449552310706,
+              0.009796552975067116,
+              0.013946294570366103,
+              0.019864692281327142,
+              0.006557784071628874,
+              0.010655315645229037,
+              0.01808623580919986,
+              0.004857815249843848,
+              0.009266243129613959,
+              0.014761831689012149,
+              0.010896210501774002,
+              0.007783338211240198,
+              0.01588343732159158,
+              0.03833409927019762,
+              0.016380479748283154,
+              0.0037139451757055623,
+              0.0053600931231905045,
+              0.011758015257203462
+            ],
+            "active_dims_heuristic": {
+              "0.01": {
+                "pooled": 20,
+                "within_junction_phase": 12
+              },
+              "0.0001": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              },
+              "1e-06": {
+                "pooled": 20,
+                "within_junction_phase": 20
+              }
+            },
+            "free_nats_fraction_below_threshold_NOT_a_treatment": {
+              "0.01": 0.0,
+              "0.1": 0.0,
+              "1.0": 0.0
+            },
+            "kl_precision_audit": {
+              "production_float32_sum": 540071.25,
+              "stable_double_sum": 540071.3097761399,
+              "negative_float32_element_fraction": 0.0,
+              "absolute_element_error_mean": 2.2180303165196394e-08
+            }
+          },
+          "interventions": {
+            "identity_max_abs_error": 0.0,
+            "modes": {
+              "prior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.29152623283376755,
+                    "std": 0.2644186840810593,
+                    "min": 1.430511474609375e-06,
+                    "p50": 0.20423758029937744,
+                    "p90": 0.6943225622177125,
+                    "max": 1.7654924392700195
+                  },
+                  "value_rms_change": 0.3935794532299042,
+                  "value_baseline_rms": 5.047153472900391
+                }
+              ],
+              "zero": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.23347370771891235,
+                    "std": 0.2421221761889079,
+                    "min": 4.649162292480469e-06,
+                    "p50": 0.1381521224975586,
+                    "p90": 0.6151608347892763,
+                    "max": 1.9156990051269531
+                  },
+                  "value_rms_change": 0.336352676153183,
+                  "value_baseline_rms": 5.047153472900391
+                }
+              ],
+              "mean_only": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.02929580166530659,
+                    "std": 0.023314132017140544,
+                    "min": 4.76837158203125e-07,
+                    "p50": 0.024208709597587585,
+                    "p90": 0.060694085806608206,
+                    "max": 0.19312238693237305
+                  },
+                  "value_rms_change": 0.037440523505210876,
+                  "value_baseline_rms": 5.047153472900391
+                }
+              ],
+              "time_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.12614679909177445,
+                    "std": 0.15718700006976427,
+                    "min": 0.0,
+                    "p50": 0.06433963775634766,
+                    "p90": 0.3355677604675294,
+                    "max": 1.4095840454101562
+                  },
+                  "value_rms_change": 0.20154593884944916,
+                  "value_baseline_rms": 5.047153472900391
+                }
+              ],
+              "junction_shuffle_posterior_same_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.30391833002888174,
+                    "std": 0.33570489644503276,
+                    "min": 0.0,
+                    "p50": 0.17391479015350342,
+                    "p90": 0.7972446441650392,
+                    "max": 2.1506128311157227
+                  },
+                  "value_rms_change": 0.45284005999565125,
+                  "value_baseline_rms": 5.047153472900391
+                }
+              ],
+              "fresh_noise": [
+                {
+                  "value_abs_change": {
+                    "mean": 0.033039489374125854,
+                    "std": 0.027965401016205226,
+                    "min": 0.0,
+                    "p50": 0.026051580905914307,
+                    "p90": 0.07054858207702638,
+                    "max": 0.251340389251709
+                  },
+                  "value_rms_change": 0.043285928666591644,
+                  "value_baseline_rms": 5.047153472900391
+                }
+              ]
+            },
+            "phase_compatible_junction_permutable_fraction": 1.0,
+            "interpretation": "Output sensitivity only, not performance loss. Compare semantic interventions against fresh_noise; zero/mean alter the sampled distribution."
+          }
+        }
+      },
+      "actor": {
+        "prediction_mse": 0.03953177109360695,
+        "kl_mean_nats": 23.508697827657063,
+        "kl_regularizer_in_vae": 1.2548789978027344,
+        "free_nats_below_fraction": 0.0,
+        "vae_loss": 1.2944107453028362,
+        "effective_samples": 35850.0
+      },
+      "critic": {
+        "prediction_mse": 0.05614186202486356,
+        "kl_mean_nats": 15.272515455881754,
+        "kl_regularizer_in_vae": 0.8277495801448822,
+        "free_nats_below_fraction": 0.0,
+        "vae_loss": 0.8838914533456167,
+        "effective_samples": 35850.0
+      },
+      "jepa": {
+        "actor": {
+          "auxiliary_gradient_norm": 0.00025108078504369286,
+          "covariance_penalty": 1.1257874369621277,
+          "representation_std_mean": 0.9638563791910807,
+          "target_requires_grad": 0.0,
+          "td_mse": 0.39934666951497394,
+          "td_pairs": 35700.0,
+          "variance_penalty": 0.0015520856832154095,
+          "weighted_backbone_probe_gradient_norm": 0.00022391465306282043,
+          "weighted_loss": 0.0004121566265821457
+        },
+        "critic": {
+          "auxiliary_gradient_norm": 0.0007069659574578205,
+          "covariance_penalty": 1.029096206029256,
+          "representation_std_mean": 0.9779994289080302,
+          "target_requires_grad": 0.0,
+          "td_mse": 0.3645818730195363,
+          "td_pairs": 35700.0,
+          "variance_penalty": 0.0009174603328574449,
+          "weighted_backbone_probe_gradient_norm": 0.0005003251433372498,
+          "weighted_loss": 0.0003757902930180232
+        }
+      }
+    }
+  },
+  "calibration": {
+    "betas": {
+      "actor": 0.05337935120662157,
+      "critic": 0.05419863990588785
+    },
+    "beta_bound_touched": {
+      "actor": false,
+      "critic": false
+    },
+    "seed": 9007,
+    "records": [
+      {
+        "batch": 0,
+        "effective_samples": 35850,
+        "actor": {
+          "prediction_encoder_grad_norm": 0.04116005587663435,
+          "mean_kl_encoder_grad_norm": 0.7728579716920869,
+          "raw_beta": 0.053256946792589806,
+          "per_vector_kl": {
+            "mean": 0.08319745884786584,
+            "std": 0.01823439115208235,
+            "min": 0.03649727488441737,
+            "p50": 0.08161108465662888,
+            "p90": 0.10793355978208939,
+            "max": 0.16202918460027427
+          },
+          "free_nats_below_fraction": 0.8232635983263599
+        },
+        "critic": {
+          "prediction_encoder_grad_norm": 0.05436256652347563,
+          "mean_kl_encoder_grad_norm": 0.9995512197193603,
+          "raw_beta": 0.05438697432507638,
+          "per_vector_kl": {
+            "mean": 0.100974022525056,
+            "std": 0.017889906658978775,
+            "min": 0.0472211255765277,
+            "p50": 0.09993403978464813,
+            "p90": 0.12422749104959216,
+            "max": 0.18421766984938306
+          },
+          "free_nats_below_fraction": 0.5015341701534171
+        }
+      },
+      {
+        "batch": 1,
+        "effective_samples": 35850,
+        "actor": {
+          "prediction_encoder_grad_norm": 0.0410072417037739,
+          "mean_kl_encoder_grad_norm": 0.7664653473155155,
+          "raw_beta": 0.053501755620653346,
+          "per_vector_kl": {
+            "mean": 0.08272188225439207,
+            "std": 0.018048392444088353,
+            "min": 0.03162939560395802,
+            "p50": 0.08108047853234035,
+            "p90": 0.10685853583015499,
+            "max": 0.1688836244877448
+          },
+          "free_nats_below_fraction": 0.8328312412831241
+        },
+        "critic": {
+          "prediction_encoder_grad_norm": 0.05382391370087749,
+          "mean_kl_encoder_grad_norm": 0.9965489588673455,
+          "raw_beta": 0.05401030548669932,
+          "per_vector_kl": {
+            "mean": 0.10069310926733521,
+            "std": 0.017679304957157336,
+            "min": 0.04710108571677456,
+            "p50": 0.09937664293039555,
+            "p90": 0.12375982455511204,
+            "max": 0.18092849069805794
+          },
+          "free_nats_below_fraction": 0.5135285913528591
+        }
+      }
+    ],
+    "initial_weights_sha256": "f1330338b8d5ba18d55b5bdb90867224f2044f444652e357b16664be8be95232",
+    "optimizer_steps": 0,
+    "rule": "Separate Actor/Critic median of target_ratio * ||grad prediction|| / ||grad mean KL|| on VAE encoder; frozen before main training",
+    "uses_validation_or_test_scores": false,
+    "free_nats": 0.1,
+    "free_nats_selected_by_search": false
+  }
+}

@@ -1,0 +1,106 @@
+Training output: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099
+PPO clipping: fixed_clipping
+PPO variant: unicorn
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Advanced VAE: {'actor_kl_beta': 0.05337935120662157, 'covariance_coefficient': 0.01, 'critic_kl_beta': 0.05419863990588785, 'ema_decay': 0.99, 'free_nats': 0.1, 'initialization_seed': 9017, 'latent_dim': 32, 'log_interval': 50, 'loss_coefficient': 0.001, 'td_discount': 0.9, 'variance_coefficient': 1.0}
+[Validation] Calibrating MaxPressure completion reference on training-network validation seeds
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/reference/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=240.860s AWT=85.344s AQL=2.921veh/intersection completed=186
+[Paper metrics] seed=21001 Queue Length=0.381, Speed=5.731, Intersection Delay=3.491, Trip Completion Rate=0.310, Trip Time=240.860, Trip Delay=134.809
+0 || Episode Length: 40 || Episode Reward: -3.5961904761904764 || Action Change: 0.6920000000000001
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/reference/data/metrics.json
+[Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-25 19:30:29,313	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=380363)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=380363)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=380363)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=380363)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=380365)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=380365)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=380365)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=380365)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=380366)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=380366)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=380366)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=380366)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=380361)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=380361)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=380361)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=380361)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=380362)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=380362)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=380362)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=380362)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=380364)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=380364)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=380364)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=380364)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=380365)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=380363)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=380363)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=380366)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=380361)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=380362)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=380364)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=380365)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=380366)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=380361)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=380362)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=380364)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=380363)[0m 1 | Reward: -5.858095238095237, Length: 40, Run Time: 1.45 s
+[2m[36m(Runner pid=380365)[0m 1 | Reward: -6.375238095238095, Length: 40, Run Time: 1.60 s
+[2m[36m(Runner pid=380366)[0m 1 | Reward: -5.637142857142858, Length: 40, Run Time: 1.53 s
+[2m[36m(Runner pid=380361)[0m 1 | Reward: -5.958095238095237, Length: 40, Run Time: 1.54 s
+[2m[36m(Runner pid=380362)[0m 1 | Reward: -5.887619047619048, Length: 40, Run Time: 1.58 s
+[2m[36m(Runner pid=380364)[0m 1 | Reward: -5.886666666666666, Length: 40, Run Time: 1.59 s
+[Training] completed update 1/2
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=338.513s AWT=202.342s AQL=6.082veh/intersection completed=76
+[Paper metrics] seed=21001 Queue Length=0.873, Speed=3.167, Intersection Delay=20.906, Trip Completion Rate=0.127, Trip Time=338.513, Trip Delay=253.804
+0 || Episode Length: 40 || Episode Reward: -6.05047619047619 || Action Change: 0.7890000000000003
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/update_00000001/data/metrics.json
+[Validation] update=1 eligible=True Queue Length=0.8730000000000001 best_update=1 reason=None
+[Checkpoint] committed update=1 -> /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/models/checkpoints/checkpoint_00000001.pkl
+[2m[36m(Runner pid=380365)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=380365)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=380363)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=380363)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=380366)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=380366)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=380361)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=380361)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=380362)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=380362)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=380364)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=380364)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=380365)[0m 2 | Reward: -5.962857142857143, Length: 40, Run Time: 1.43 s
+[2m[36m(Runner pid=380363)[0m 2 | Reward: -5.885714285714284, Length: 40, Run Time: 1.45 s
+[2m[36m(Runner pid=380361)[0m 2 | Reward: -5.153333333333333, Length: 40, Run Time: 1.46 s
+[2m[36m(Runner pid=380362)[0m 2 | Reward: -5.265714285714286, Length: 40, Run Time: 1.58 s
+[2m[36m(Runner pid=380364)[0m 2 | Reward: -6.130476190476192, Length: 40, Run Time: 1.58 s
+[2m[36m(Runner pid=380366)[0m 2 | Reward: -5.582857142857142, Length: 40, Run Time: 1.59 s
+[Training] completed update 2/2
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=358.080s AWT=211.540s AQL=5.935veh/intersection completed=87
+[Paper metrics] seed=21001 Queue Length=0.851, Speed=3.282, Intersection Delay=19.214, Trip Completion Rate=0.145, Trip Time=358.080, Trip Delay=265.589
+0 || Episode Length: 40 || Episode Reward: -6.196190476190476 || Action Change: 0.7900000000000003
+Evaluation metrics: /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/update_00000002/data/metrics.json
+[Validation] update=2 eligible=True Queue Length=0.8512111111111111 best_update=2 reason=None
+[Checkpoint] committed update=2 -> /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/models/checkpoints/checkpoint_00000002.pkl
+[Training] finished (max_episodes); best update=2; see /tmp/unicorn-advanced-real-s_dvzt52/source/train_outputs/Unicorn/Unicorn_20261125_193021_001099/validation/selection.json

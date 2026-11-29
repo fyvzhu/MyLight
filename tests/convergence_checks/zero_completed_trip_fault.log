@@ -1,0 +1,138 @@
+Training output: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828
+PPO clipping: fixed_clipping
+PPO variant: unicorn
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-26 11:45:47,037	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=561917)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=561917)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=561917)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=561917)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=561922)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=561922)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=561922)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=561922)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=561920)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=561920)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=561920)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=561920)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=561918)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=561918)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=561918)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=561918)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=561919)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=561919)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=561919)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=561919)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=561921)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=561921)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=561921)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=561921)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=561920)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=561917)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=561918)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=561919)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=561922)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=561921)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=561920)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=561917)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=561918)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=561919)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=561922)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=561921)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=561917)[0m 1 | Reward: -0.2476190476190476, Length: 8, Run Time: 0.40 s
+[2m[36m(Runner pid=561918)[0m 1 | Reward: -0.2285714285714286, Length: 8, Run Time: 0.40 s
+[2m[36m(Runner pid=561922)[0m 1 | Reward: -0.24, Length: 8, Run Time: 0.38 s
+[2m[36m(Runner pid=561921)[0m 1 | Reward: -0.2523809523809524, Length: 8, Run Time: 0.38 s
+[2m[36m(Runner pid=561920)[0m 1 | Reward: -0.22000000000000003, Length: 8, Run Time: 0.45 s
+[2m[36m(Runner pid=561919)[0m 1 | Reward: -0.24857142857142855, Length: 8, Run Time: 0.44 s
+[Training] completed update 1/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=356.671s AWT=210.671s AQL=6.018veh/intersection completed=79
+[Paper metrics] seed=21001 Queue Length=0.869, Speed=3.266, Intersection Delay=20.427, Trip Completion Rate=0.132, Trip Time=356.671, Trip Delay=267.109
+0 || Episode Length: 40 || Episode Reward: -6.092380952380951 || Action Change: 0.7860000000000004
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21002 ATT=304.176s AWT=176.926s AQL=5.916veh/intersection completed=68
+[Paper metrics] seed=21002 Queue Length=0.864, Speed=3.040, Intersection Delay=26.480, Trip Completion Rate=0.113, Trip Time=304.176, Trip Delay=220.935
+1 || Episode Length: 40 || Episode Reward: -5.211428571428572 || Action Change: 0.7750000000000001
+Evaluation metrics: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000001/data/metrics.json
+[Validation] update=1 valid=False ATT=None best_update=None reason=No completed trips or invalid ATT for validation seeds [21001, 21002]
+[Checkpoint] committed update=1 -> /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/models/checkpoints/checkpoint_00000001.pkl
+[2m[36m(Runner pid=561920)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=561920)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=561917)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=561917)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=561918)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=561918)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=561919)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=561919)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=561922)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=561922)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=561921)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=561921)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=561920)[0m 2 | Reward: -0.22285714285714284, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561917)[0m 2 | Reward: -0.2657142857142857, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561918)[0m 2 | Reward: -0.23428571428571426, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561919)[0m 2 | Reward: -0.23428571428571426, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561922)[0m 2 | Reward: -0.24857142857142858, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561921)[0m 2 | Reward: -0.26380952380952377, Length: 8, Run Time: 0.29 s
+[Training] completed update 2/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=351.861s AWT=208.557s AQL=6.027veh/intersection completed=79
+[Paper metrics] seed=21001 Queue Length=0.871, Speed=3.229, Intersection Delay=20.398, Trip Completion Rate=0.132, Trip Time=351.861, Trip Delay=264.483
+0 || Episode Length: 40 || Episode Reward: -6.138095238095236 || Action Change: 0.7870000000000003
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21002 ATT=311.821s AWT=181.205s AQL=5.849veh/intersection completed=78
+[Paper metrics] seed=21002 Queue Length=0.844, Speed=3.099, Intersection Delay=24.465, Trip Completion Rate=0.130, Trip Time=311.821, Trip Delay=225.305
+1 || Episode Length: 40 || Episode Reward: -5.177142857142858 || Action Change: 0.7740000000000002
+Evaluation metrics: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000002/data/metrics.json
+[Validation] update=2 valid=False ATT=None best_update=None reason=No completed trips or invalid ATT for validation seeds [21001, 21002]
+[Checkpoint] committed update=2 -> /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/models/checkpoints/checkpoint_00000002.pkl
+[2m[36m(Runner pid=561920)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=561920)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=561917)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=561917)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=561918)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=561918)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=561919)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=561919)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=561922)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=561922)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=561921)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=561921)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=561920)[0m 3 | Reward: -0.2695238095238095, Length: 8, Run Time: 0.29 s
+[2m[36m(Runner pid=561918)[0m 3 | Reward: -0.2257142857142857, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561919)[0m 3 | Reward: -0.27523809523809517, Length: 8, Run Time: 0.29 s
+[2m[36m(Runner pid=561922)[0m 3 | Reward: -0.2523809523809524, Length: 8, Run Time: 0.29 s
+[2m[36m(Runner pid=561921)[0m 3 | Reward: -0.27904761904761904, Length: 8, Run Time: 0.28 s
+[2m[36m(Runner pid=561917)[0m 3 | Reward: -0.27999999999999997, Length: 8, Run Time: 0.32 s
+[Training] completed update 3/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000003/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=373.378s AWT=224.432s AQL=6.155veh/intersection completed=74
+[Paper metrics] seed=21001 Queue Length=0.876, Speed=3.108, Intersection Delay=20.659, Trip Completion Rate=0.123, Trip Time=373.378, Trip Delay=283.209
+0 || Episode Length: 40 || Episode Reward: -5.996190476190476 || Action Change: 0.7780000000000002
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000003/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21002 ATT=332.152s AWT=196.975s AQL=5.916veh/intersection completed=79
+[Paper metrics] seed=21002 Queue Length=0.849, Speed=3.054, Intersection Delay=24.282, Trip Completion Rate=0.132, Trip Time=332.152, Trip Delay=243.540
+1 || Episode Length: 40 || Episode Reward: -5.187619047619048 || Action Change: 0.777
+Evaluation metrics: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/update_00000003/data/metrics.json
+[Validation] update=3 valid=False ATT=None best_update=None reason=No completed trips or invalid ATT for validation seeds [21001, 21002]
+[Checkpoint] committed update=3 -> /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/models/checkpoints/checkpoint_00000003.pkl
+[Convergence] invalid_measurements; estimated update=None; see /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/convergence/summary.json
+[Training] finished (no_valid_model); best update=None; see /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114542_874828/validation/selection.json

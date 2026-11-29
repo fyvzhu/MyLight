@@ -1,0 +1,91 @@
+{
+  "format_version": "trex_validation_convergence_v1",
+  "reference": "https://doi.org/10.1186/s12544-026-00841-1",
+  "method": "Frozen-policy validation ATT; trailing full windows, terminal reference mean and minimum stable update span",
+  "analysis_config": {
+    "final_window": 5,
+    "minimum_stable_updates": 500,
+    "relative_tolerance": 0.05,
+    "smoothing_window": 3
+  },
+  "metadata": {
+    "algorithm": "HeteroLight",
+    "run_name": "HeteroLight_20261126_114513_537744",
+    "training_seed": 59,
+    "training_mode": "single",
+    "networks": [
+      "grid_network_5_5"
+    ],
+    "worker_plan": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 6
+      }
+    ],
+    "completed_updates": 2,
+    "budget_updates": 3,
+    "validation_interval": 1,
+    "validation_seeds": [
+      21001,
+      21002
+    ],
+    "validation_policy_seed": 2026,
+    "validation_max_steps": 600,
+    "training_status": "early_stopped",
+    "stop_reason": "no_significant_validation_improvement",
+    "ppo_variant": null,
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "advanced_vae": false
+  },
+  "resolution_updates": 1,
+  "overall": {
+    "status": "insufficient_data",
+    "reason": "Too few full smoothing windows for the final reference",
+    "estimated_convergence_update": null,
+    "confirmation_update": null,
+    "analysis_end_update": 2,
+    "validation_points": 2,
+    "invalid_points": 0,
+    "initial_reference_update": null,
+    "initial_att": null,
+    "final_reference_att": null,
+    "final_smoothed_att": null,
+    "best_smoothed_att": null,
+    "best_smoothed_update": null,
+    "tolerance_band": null,
+    "observed_stable_updates": null,
+    "CR": null,
+    "FPD": null,
+    "smoothed_att": [
+      null,
+      null
+    ]
+  },
+  "networks": {
+    "grid_network_5_5": {
+      "status": "insufficient_data",
+      "reason": "Too few full smoothing windows for the final reference",
+      "estimated_convergence_update": null,
+      "confirmation_update": null,
+      "analysis_end_update": 2,
+      "validation_points": 2,
+      "invalid_points": 0,
+      "initial_reference_update": null,
+      "initial_att": null,
+      "final_reference_att": null,
+      "final_smoothed_att": null,
+      "best_smoothed_att": null,
+      "best_smoothed_update": null,
+      "tolerance_band": null,
+      "observed_stable_updates": null,
+      "CR": null,
+      "FPD": null,
+      "smoothed_att": [
+        null,
+        null
+      ]
+    }
+  },
+  "interpretation": "converged means empirical stability, which can also be suboptimal or degraded; inspect final ATT, CR sign and completion flow. Null is not zero. No automatic change to max_episodes or early stopping."
+}

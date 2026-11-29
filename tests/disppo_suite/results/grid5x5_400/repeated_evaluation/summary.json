@@ -1,0 +1,1307 @@
+{
+  "methods": {
+    "baseline": {
+      "ATT": 378.04225024117,
+      "AWT": 188.57512191633103,
+      "Queue Length": 1.2826167283950618,
+      "Trip Completion Rate": 1.017962962962963,
+      "Speed": 4.983069893902315,
+      "Trip Delay": 278.2166518575478,
+      "completed_vehicles": 3664.6666666666665,
+      "running_at_end": 37.63333333333333,
+      "pending_at_end": 23.7,
+      "worst20_ATT": 403.16021760705274,
+      "traffic_seed_count": 10,
+      "policy_repetitions": 3
+    },
+    "disppo": {
+      "ATT": 363.0119619956559,
+      "AWT": 178.28136195568422,
+      "Queue Length": 1.2632214814814815,
+      "Trip Completion Rate": 1.0172685185185184,
+      "Speed": 5.034783816883522,
+      "Trip Delay": 263.7199491378756,
+      "completed_vehicles": 3662.1666666666665,
+      "running_at_end": 51.5,
+      "pending_at_end": 12.166666666666666,
+      "worst20_ATT": 395.4278885342493,
+      "traffic_seed_count": 10,
+      "policy_repetitions": 3
+    }
+  },
+  "paired_traffic_results": [
+    {
+      "traffic_seed": 1000,
+      "ATT_mean_difference": -26.27251480364968,
+      "ATT_difference_population_std": 31.710914303017493,
+      "worse_repetitions": 1,
+      "repetitions": 3,
+      "completion_mean_difference": -23.333333333333332
+    },
+    {
+      "traffic_seed": 1100,
+      "ATT_mean_difference": -51.75784459330399,
+      "ATT_difference_population_std": 17.07478054803699,
+      "worse_repetitions": 0,
+      "repetitions": 3,
+      "completion_mean_difference": 52
+    },
+    {
+      "traffic_seed": 1200,
+      "ATT_mean_difference": 21.906254035754955,
+      "ATT_difference_population_std": 18.87583494249083,
+      "worse_repetitions": 2,
+      "repetitions": 3,
+      "completion_mean_difference": -75.33333333333333
+    },
+    {
+      "traffic_seed": 1300,
+      "ATT_mean_difference": -25.16150771281042,
+      "ATT_difference_population_std": 21.31219163173178,
+      "worse_repetitions": 0,
+      "repetitions": 3,
+      "completion_mean_difference": 36
+    },
+    {
+      "traffic_seed": 1400,
+      "ATT_mean_difference": 30.022035691974015,
+      "ATT_difference_population_std": 28.076968013661375,
+      "worse_repetitions": 2,
+      "repetitions": 3,
+      "completion_mean_difference": -239.33333333333334
+    },
+    {
+      "traffic_seed": 1500,
+      "ATT_mean_difference": -7.983211132248035,
+      "ATT_difference_population_std": 34.56446032729518,
+      "worse_repetitions": 1,
+      "repetitions": 3,
+      "completion_mean_difference": 19.333333333333332
+    },
+    {
+      "traffic_seed": 1600,
+      "ATT_mean_difference": -38.20742272197816,
+      "ATT_difference_population_std": 60.67039375545667,
+      "worse_repetitions": 1,
+      "repetitions": 3,
+      "completion_mean_difference": 71
+    },
+    {
+      "traffic_seed": 1700,
+      "ATT_mean_difference": -9.251593282939249,
+      "ATT_difference_population_std": 39.41806837844793,
+      "worse_repetitions": 1,
+      "repetitions": 3,
+      "completion_mean_difference": 8.666666666666666
+    },
+    {
+      "traffic_seed": 1800,
+      "ATT_mean_difference": 17.266615813771313,
+      "ATT_difference_population_std": 29.038644587590433,
+      "worse_repetitions": 2,
+      "repetitions": 3,
+      "completion_mean_difference": 55.666666666666664
+    },
+    {
+      "traffic_seed": 1900,
+      "ATT_mean_difference": -60.863693749711764,
+      "ATT_difference_population_std": 10.279146380847594,
+      "worse_repetitions": 0,
+      "repetitions": 3,
+      "completion_mean_difference": 70.33333333333333
+    }
+  ],
+  "trajectory_localization": [
+    {
+      "traffic_seed": 1000,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.011674074074074045,
+          "arrivals_difference": -2
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": -0.02165185185185183,
+          "arrivals_difference": 11.333333333333334
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.066488888888889,
+          "arrivals_difference": 17.333333333333332
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.045570370370370185,
+          "arrivals_difference": -2
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": -0.12981481481481505,
+          "arrivals_difference": -11.666666666666666
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.09773333333333374,
+          "arrivals_difference": 31.666666666666668
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.5025481481481506,
+          "arrivals_difference": -12
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": -0.598222222222221,
+          "arrivals_difference": 4
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.3413259259259265,
+          "arrivals_difference": -41.333333333333336
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.1605925925925925,
+          "arrivals_difference": -12
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": 0.07636296296296291,
+          "arrivals_difference": -73.33333333333333
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": 0.1222592592592591,
+          "arrivals_difference": 66.66666666666667
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 600,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "np20_nt1_0",
+          "tls": "nt1",
+          "queue_mean_difference": 3.6347222222222224
+        },
+        {
+          "lane": "np16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 3.095833333333333
+        },
+        {
+          "lane": "np20_nt1_1",
+          "tls": "nt1",
+          "queue_mean_difference": 1.402777777777778
+        },
+        {
+          "lane": "nt14_nt13_0",
+          "tls": "nt13",
+          "queue_mean_difference": 1.1236111111111111
+        },
+        {
+          "lane": "np6_nt5_0",
+          "tls": "nt5",
+          "queue_mean_difference": 1.041666666666666
+        },
+        {
+          "lane": "nt5_nt4_0",
+          "tls": "nt4",
+          "queue_mean_difference": 0.9930555555555557
+        },
+        {
+          "lane": "nt15_nt14_0",
+          "tls": "nt14",
+          "queue_mean_difference": 0.95
+        },
+        {
+          "lane": "nt12_nt13_1",
+          "tls": "nt13",
+          "queue_mean_difference": 0.8013888888888889
+        },
+        {
+          "lane": "nt22_nt21_1",
+          "tls": "nt21",
+          "queue_mean_difference": 0.7763888888888889
+        },
+        {
+          "lane": "nt13_nt12_0",
+          "tls": "nt12",
+          "queue_mean_difference": 0.6916666666666667
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1100,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.013644444444444417,
+          "arrivals_difference": -8
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": -0.025111111111111212,
+          "arrivals_difference": 17.333333333333332
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.069748148148148,
+          "arrivals_difference": 10
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": -0.02609629629629569,
+          "arrivals_difference": -14.666666666666666
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": -0.09361481481481453,
+          "arrivals_difference": 28.333333333333332
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.49079259259259184,
+          "arrivals_difference": 25.333333333333332
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.9176370370370358,
+          "arrivals_difference": 17.333333333333332
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": -0.6995777777777794,
+          "arrivals_difference": 6.666666666666667
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.4326888888888886,
+          "arrivals_difference": -2.6666666666666665
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.16262962962962954,
+          "arrivals_difference": 79
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": -0.3233851851851854,
+          "arrivals_difference": 3
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": -0.11459259259259276,
+          "arrivals_difference": -109.66666666666667
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": null,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "np16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 3.9402777777777773
+        },
+        {
+          "lane": "nt21_nt22_0",
+          "tls": "nt22",
+          "queue_mean_difference": 2.4194444444444447
+        },
+        {
+          "lane": "np18_nt11_1",
+          "tls": "nt11",
+          "queue_mean_difference": 1.2666666666666666
+        },
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 1.238888888888889
+        },
+        {
+          "lane": "nt21_nt16_0",
+          "tls": "nt16",
+          "queue_mean_difference": 0.8236111111111111
+        },
+        {
+          "lane": "nt16_nt17_1",
+          "tls": "nt17",
+          "queue_mean_difference": 0.7361111111111109
+        },
+        {
+          "lane": "nt13_nt12_0",
+          "tls": "nt12",
+          "queue_mean_difference": 0.7319444444444444
+        },
+        {
+          "lane": "nt23_nt24_0",
+          "tls": "nt24",
+          "queue_mean_difference": 0.6
+        },
+        {
+          "lane": "nt12_nt11_0",
+          "tls": "nt11",
+          "queue_mean_difference": 0.5499999999999999
+        },
+        {
+          "lane": "nt5_nt4_0",
+          "tls": "nt4",
+          "queue_mean_difference": 0.5138888888888888
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1200,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.0037185185185185147,
+          "arrivals_difference": -4.666666666666667
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": 0.0028222222222221705,
+          "arrivals_difference": 15.333333333333334
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.08200740740740697,
+          "arrivals_difference": -14
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.1291407407407407,
+          "arrivals_difference": -20
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": 0.2564518518518503,
+          "arrivals_difference": 2
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.07101481481481613,
+          "arrivals_difference": -12
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": 0.0001629629629632904,
+          "arrivals_difference": 1.3333333333333333
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": 0.06583703703703543,
+          "arrivals_difference": -3.3333333333333335
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": 0.24131111111111125,
+          "arrivals_difference": 19
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": 0.2579851851851862,
+          "arrivals_difference": -71
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": 0.10245925925925913,
+          "arrivals_difference": -74
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": 0.13677037037037018,
+          "arrivals_difference": 86
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 0,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "nt1_nt2_0",
+          "tls": "nt2",
+          "queue_mean_difference": 3.038888888888889
+        },
+        {
+          "lane": "np20_nt1_0",
+          "tls": "nt1",
+          "queue_mean_difference": 2.941666666666667
+        },
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 2.209722222222222
+        },
+        {
+          "lane": "np16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 1.9083333333333332
+        },
+        {
+          "lane": "np18_nt11_0",
+          "tls": "nt11",
+          "queue_mean_difference": 1.6958333333333322
+        },
+        {
+          "lane": "nt13_nt14_1",
+          "tls": "nt14",
+          "queue_mean_difference": 1.475
+        },
+        {
+          "lane": "nt5_nt4_0",
+          "tls": "nt4",
+          "queue_mean_difference": 1.4736111111111112
+        },
+        {
+          "lane": "np18_nt11_1",
+          "tls": "nt11",
+          "queue_mean_difference": 1.409722222222222
+        },
+        {
+          "lane": "nt7_nt8_0",
+          "tls": "nt8",
+          "queue_mean_difference": 1.2722222222222221
+        },
+        {
+          "lane": "nt18_nt13_0",
+          "tls": "nt13",
+          "queue_mean_difference": 1.240277777777778
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1300,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.014044444444444401,
+          "arrivals_difference": -1.3333333333333333
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": -0.0015037037037034333,
+          "arrivals_difference": 0.6666666666666666
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.0733037037037031,
+          "arrivals_difference": 12.333333333333334
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.09819999999999977,
+          "arrivals_difference": 27.333333333333332
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": 0.25504444444444424,
+          "arrivals_difference": -56
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.15739999999999985,
+          "arrivals_difference": 82.66666666666667
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.3476148148148143,
+          "arrivals_difference": -12
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": -0.14462962962962975,
+          "arrivals_difference": 20.666666666666668
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.2118148148148149,
+          "arrivals_difference": -41.333333333333336
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.2652518518518519,
+          "arrivals_difference": 27
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": -0.23610370370370373,
+          "arrivals_difference": 37
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": -0.07951851851851857,
+          "arrivals_difference": -61
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 600,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "nt6_nt1_0",
+          "tls": "nt1",
+          "queue_mean_difference": 3.8041666666666667
+        },
+        {
+          "lane": "np20_nt1_1",
+          "tls": "nt1",
+          "queue_mean_difference": 3.3875
+        },
+        {
+          "lane": "np20_nt1_0",
+          "tls": "nt1",
+          "queue_mean_difference": 2.9569444444444444
+        },
+        {
+          "lane": "nt1_nt2_1",
+          "tls": "nt2",
+          "queue_mean_difference": 2.5500000000000003
+        },
+        {
+          "lane": "nt11_nt6_0",
+          "tls": "nt6",
+          "queue_mean_difference": 2.036111111111111
+        },
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 1.7416666666666663
+        },
+        {
+          "lane": "nt16_nt17_0",
+          "tls": "nt17",
+          "queue_mean_difference": 1.2638888888888888
+        },
+        {
+          "lane": "nt16_nt11_0",
+          "tls": "nt11",
+          "queue_mean_difference": 0.8055555555555556
+        },
+        {
+          "lane": "nt18_nt13_0",
+          "tls": "nt13",
+          "queue_mean_difference": 0.4847222222222221
+        },
+        {
+          "lane": "nt16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 0.3958333333333333
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1400,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.02533333333333337,
+          "arrivals_difference": -8
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": -0.018622222222222096,
+          "arrivals_difference": 7.666666666666667
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.08005185185185115,
+          "arrivals_difference": 18.666666666666668
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.2652592592592588,
+          "arrivals_difference": -32.666666666666664
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": 0.2259259259259263,
+          "arrivals_difference": -4.666666666666667
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": 0.37948888888889015,
+          "arrivals_difference": -33.333333333333336
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": 0.4114518518518495,
+          "arrivals_difference": -32.666666666666664
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": 0.5115851851851844,
+          "arrivals_difference": -43.333333333333336
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": 1.1555851851851855,
+          "arrivals_difference": -68
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": 1.5639555555555598,
+          "arrivals_difference": -103.66666666666667
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": 1.5243481481481458,
+          "arrivals_difference": -116.66666666666667
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": 1.2330370370370374,
+          "arrivals_difference": 177.33333333333334
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 600,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "nt13_nt14_0",
+          "tls": "nt14",
+          "queue_mean_difference": 3.6416666666666666
+        },
+        {
+          "lane": "nt23_nt24_0",
+          "tls": "nt24",
+          "queue_mean_difference": 3.468055555555556
+        },
+        {
+          "lane": "nt9_nt10_1",
+          "tls": "nt10",
+          "queue_mean_difference": 3.2694444444444444
+        },
+        {
+          "lane": "nt22_nt23_0",
+          "tls": "nt23",
+          "queue_mean_difference": 3.266666666666667
+        },
+        {
+          "lane": "nt14_nt15_1",
+          "tls": "nt15",
+          "queue_mean_difference": 3.130555555555555
+        },
+        {
+          "lane": "nt19_nt24_0",
+          "tls": "nt24",
+          "queue_mean_difference": 3.129166666666667
+        },
+        {
+          "lane": "nt20_nt19_0",
+          "tls": "nt19",
+          "queue_mean_difference": 3.084722222222222
+        },
+        {
+          "lane": "nt25_nt20_0",
+          "tls": "nt20",
+          "queue_mean_difference": 3.051388888888889
+        },
+        {
+          "lane": "np14_nt22_0",
+          "tls": "nt22",
+          "queue_mean_difference": 2.8708333333333336
+        },
+        {
+          "lane": "nt10_nt15_0",
+          "tls": "nt15",
+          "queue_mean_difference": 2.6402777777777775
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1500,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": -0.0010592592592592643,
+          "arrivals_difference": 0.6666666666666666
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": -0.04366666666666678,
+          "arrivals_difference": 28.666666666666668
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": -0.07094814814814827,
+          "arrivals_difference": -7.666666666666667
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": -0.12394074074074009,
+          "arrivals_difference": 21
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": -0.12165925925925973,
+          "arrivals_difference": -25.333333333333332
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": 0.04584444444444554,
+          "arrivals_difference": -52
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": 0.15815555555555574,
+          "arrivals_difference": 4
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": 0.10037777777777752,
+          "arrivals_difference": 9.333333333333334
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.19632592592592635,
+          "arrivals_difference": 35.666666666666664
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.17371111111111115,
+          "arrivals_difference": -37.333333333333336
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": -0.06975555555555563,
+          "arrivals_difference": 67.66666666666667
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": -0.05525925925925934,
+          "arrivals_difference": -25.333333333333332
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 1500,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 2.5277777777777777
+        },
+        {
+          "lane": "np16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 2.3694444444444445
+        },
+        {
+          "lane": "nt2_nt3_0",
+          "tls": "nt3",
+          "queue_mean_difference": 1.4097222222222223
+        },
+        {
+          "lane": "nt23_nt24_0",
+          "tls": "nt24",
+          "queue_mean_difference": 1.2680555555555555
+        },
+        {
+          "lane": "nt1_nt2_0",
+          "tls": "nt2",
+          "queue_mean_difference": 1.1694444444444445
+        },
+        {
+          "lane": "nt17_nt12_0",
+          "tls": "nt12",
+          "queue_mean_difference": 1.0930555555555557
+        },
+        {
+          "lane": "nt12_nt7_0",
+          "tls": "nt7",
+          "queue_mean_difference": 1.011111111111111
+        },
+        {
+          "lane": "nt7_nt12_0",
+          "tls": "nt12",
+          "queue_mean_difference": 0.9222222222222223
+        },
+        {
+          "lane": "nt13_nt8_0",
+          "tls": "nt8",
+          "queue_mean_difference": 0.8222222222222223
+        },
+        {
+          "lane": "nt8_nt3_0",
+          "tls": "nt3",
+          "queue_mean_difference": 0.8097222222222222
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1600,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.026333333333333358,
+          "arrivals_difference": -8
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": -0.04795555555555562,
+          "arrivals_difference": 22.666666666666668
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.027385185185184884,
+          "arrivals_difference": -24.666666666666668
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.14171111111111148,
+          "arrivals_difference": -1.3333333333333333
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": 0.09875555555555726,
+          "arrivals_difference": 4.333333333333333
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.19099259259259357,
+          "arrivals_difference": 40
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.4120148148148138,
+          "arrivals_difference": 37.333333333333336
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": -0.36649629629629454,
+          "arrivals_difference": 30.666666666666668
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.7232296296296293,
+          "arrivals_difference": -7.666666666666667
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.33010370370370384,
+          "arrivals_difference": -2
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": -0.2979259259259258,
+          "arrivals_difference": 33.666666666666664
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": -0.15074074074074095,
+          "arrivals_difference": -54
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 600,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "nt11_nt16_0",
+          "tls": "nt16",
+          "queue_mean_difference": 3.5541666666666663
+        },
+        {
+          "lane": "nt16_nt17_0",
+          "tls": "nt17",
+          "queue_mean_difference": 2.7222222222222223
+        },
+        {
+          "lane": "nt21_nt16_0",
+          "tls": "nt16",
+          "queue_mean_difference": 2.009722222222222
+        },
+        {
+          "lane": "nt16_nt17_1",
+          "tls": "nt17",
+          "queue_mean_difference": 1.8194444444444444
+        },
+        {
+          "lane": "nt6_nt11_0",
+          "tls": "nt11",
+          "queue_mean_difference": 1.5555555555555556
+        },
+        {
+          "lane": "nt17_nt22_0",
+          "tls": "nt22",
+          "queue_mean_difference": 1.3319444444444444
+        },
+        {
+          "lane": "np16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 1.1055555555555554
+        },
+        {
+          "lane": "nt17_nt18_1",
+          "tls": "nt18",
+          "queue_mean_difference": 0.6319444444444444
+        },
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 0.6097222222222219
+        },
+        {
+          "lane": "nt7_nt8_1",
+          "tls": "nt8",
+          "queue_mean_difference": 0.5458333333333333
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1700,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.014525925925925942,
+          "arrivals_difference": -4.333333333333333
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": 0.02888148148148162,
+          "arrivals_difference": 4.666666666666667
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.10717777777777733,
+          "arrivals_difference": -6.666666666666667
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.07344444444444449,
+          "arrivals_difference": -1.3333333333333333
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": -0.0921333333333334,
+          "arrivals_difference": 9.666666666666666
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": 0.1702148148148126,
+          "arrivals_difference": -10.666666666666666
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.0073259259259253655,
+          "arrivals_difference": -27.333333333333332
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": -0.2131407407407412,
+          "arrivals_difference": -17.666666666666668
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.18331111111111134,
+          "arrivals_difference": 34.666666666666664
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.18239999999999992,
+          "arrivals_difference": -19
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": -0.004866666666666843,
+          "arrivals_difference": 54.666666666666664
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": -0.00047407407407409376,
+          "arrivals_difference": -8
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 0,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 3.0430555555555556
+        },
+        {
+          "lane": "nt11_nt12_0",
+          "tls": "nt12",
+          "queue_mean_difference": 1.7888888888888888
+        },
+        {
+          "lane": "nt6_nt7_0",
+          "tls": "nt7",
+          "queue_mean_difference": 1.663888888888889
+        },
+        {
+          "lane": "nt1_nt6_0",
+          "tls": "nt6",
+          "queue_mean_difference": 1.491666666666667
+        },
+        {
+          "lane": "nt12_nt13_0",
+          "tls": "nt13",
+          "queue_mean_difference": 1.3291666666666666
+        },
+        {
+          "lane": "nt6_nt11_0",
+          "tls": "nt11",
+          "queue_mean_difference": 1.3222222222222222
+        },
+        {
+          "lane": "nt17_nt18_0",
+          "tls": "nt18",
+          "queue_mean_difference": 1.3013888888888887
+        },
+        {
+          "lane": "np20_nt1_0",
+          "tls": "nt1",
+          "queue_mean_difference": 1.0402777777777779
+        },
+        {
+          "lane": "nt12_nt13_1",
+          "tls": "nt13",
+          "queue_mean_difference": 0.8819444444444444
+        },
+        {
+          "lane": "nt18_nt19_0",
+          "tls": "nt19",
+          "queue_mean_difference": 0.8097222222222222
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1800,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.024148148148148158,
+          "arrivals_difference": -8.666666666666666
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": 0.027051851851851955,
+          "arrivals_difference": 9
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.21337777777777786,
+          "arrivals_difference": -21
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": 0.306807407407407,
+          "arrivals_difference": -9
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": 0.29000740740740777,
+          "arrivals_difference": -42
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.12053333333333442,
+          "arrivals_difference": 40
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.016733333333332972,
+          "arrivals_difference": 13
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": 0.12422962962962902,
+          "arrivals_difference": -17.666666666666668
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": 0.12373333333333421,
+          "arrivals_difference": 34
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": 0.24663703703703665,
+          "arrivals_difference": 9.333333333333334
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": 0.25262962962963015,
+          "arrivals_difference": -1
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": 0.02268148148148143,
+          "arrivals_difference": 49.666666666666664
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 0,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "np16_nt21_0",
+          "tls": "nt21",
+          "queue_mean_difference": 3.402777777777778
+        },
+        {
+          "lane": "nt11_nt16_0",
+          "tls": "nt16",
+          "queue_mean_difference": 3.0166666666666666
+        },
+        {
+          "lane": "nt1_nt2_1",
+          "tls": "nt2",
+          "queue_mean_difference": 2.8027777777777776
+        },
+        {
+          "lane": "np2_nt2_0",
+          "tls": "nt2",
+          "queue_mean_difference": 2.2347222222222225
+        },
+        {
+          "lane": "nt16_nt17_0",
+          "tls": "nt17",
+          "queue_mean_difference": 1.863888888888889
+        },
+        {
+          "lane": "nt19_nt14_0",
+          "tls": "nt14",
+          "queue_mean_difference": 1.6375
+        },
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 1.5249999999999995
+        },
+        {
+          "lane": "nt5_nt4_0",
+          "tls": "nt4",
+          "queue_mean_difference": 1.4236111111111112
+        },
+        {
+          "lane": "nt6_nt7_0",
+          "tls": "nt7",
+          "queue_mean_difference": 1.3986111111111106
+        },
+        {
+          "lane": "np20_nt1_1",
+          "tls": "nt1",
+          "queue_mean_difference": 1.3805555555555555
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    },
+    {
+      "traffic_seed": 1900,
+      "segments": [
+        {
+          "start_second": 0,
+          "queue_mean_difference": 0.0142740740740741,
+          "arrivals_difference": -7
+        },
+        {
+          "start_second": 300,
+          "queue_mean_difference": 0.0024666666666667467,
+          "arrivals_difference": 14
+        },
+        {
+          "start_second": 600,
+          "queue_mean_difference": 0.02096296296296259,
+          "arrivals_difference": -18
+        },
+        {
+          "start_second": 900,
+          "queue_mean_difference": -0.02292592592592661,
+          "arrivals_difference": 17
+        },
+        {
+          "start_second": 1200,
+          "queue_mean_difference": -0.2022666666666666,
+          "arrivals_difference": 11.333333333333334
+        },
+        {
+          "start_second": 1500,
+          "queue_mean_difference": -0.6656592592592602,
+          "arrivals_difference": 24.333333333333332
+        },
+        {
+          "start_second": 1800,
+          "queue_mean_difference": -0.5633407407407397,
+          "arrivals_difference": -0.3333333333333333
+        },
+        {
+          "start_second": 2100,
+          "queue_mean_difference": -0.5822740740740734,
+          "arrivals_difference": 3
+        },
+        {
+          "start_second": 2400,
+          "queue_mean_difference": -0.7589333333333326,
+          "arrivals_difference": -54
+        },
+        {
+          "start_second": 2700,
+          "queue_mean_difference": -0.5930666666666667,
+          "arrivals_difference": 25.333333333333332
+        },
+        {
+          "start_second": 3000,
+          "queue_mean_difference": -0.25515555555555547,
+          "arrivals_difference": 109
+        },
+        {
+          "start_second": 3300,
+          "queue_mean_difference": 0.021540740740740742,
+          "arrivals_difference": -54.333333333333336
+        }
+      ],
+      "first_two_consecutive_higher_queue_start_second": 0,
+      "top_increased_queue_lanes": [
+        {
+          "lane": "nt11_nt16_0",
+          "tls": "nt16",
+          "queue_mean_difference": 1.152777777777778
+        },
+        {
+          "lane": "np2_nt2_0",
+          "tls": "nt2",
+          "queue_mean_difference": 1.0944444444444446
+        },
+        {
+          "lane": "nt8_nt9_0",
+          "tls": "nt9",
+          "queue_mean_difference": 0.9958333333333332
+        },
+        {
+          "lane": "nt7_nt8_1",
+          "tls": "nt8",
+          "queue_mean_difference": 0.9944444444444445
+        },
+        {
+          "lane": "nt16_nt17_0",
+          "tls": "nt17",
+          "queue_mean_difference": 0.9694444444444444
+        },
+        {
+          "lane": "nt6_nt1_0",
+          "tls": "nt1",
+          "queue_mean_difference": 0.7944444444444445
+        },
+        {
+          "lane": "nt20_nt15_0",
+          "tls": "nt15",
+          "queue_mean_difference": 0.7111111111111111
+        },
+        {
+          "lane": "np10_nt25_0",
+          "tls": "nt25",
+          "queue_mean_difference": 0.6777777777777775
+        },
+        {
+          "lane": "nt21_nt22_0",
+          "tls": "nt22",
+          "queue_mean_difference": 0.4638888888888888
+        },
+        {
+          "lane": "nt13_nt14_1",
+          "tls": "nt14",
+          "queue_mean_difference": 0.425
+        }
+      ],
+      "note": "Temporal and spatial associations; these do not establish a causal failure mechanism."
+    }
+  ],
+  "note": "Known evaluation seeds are development diagnostics; repeated trajectories do not replace independent training seeds."
+}

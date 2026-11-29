@@ -1,0 +1,40 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Trial] 1/1 disppo_32363_21_21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_check_20261128_134215_712609/workspace/disppo/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_32363_21_21 simulation=300/360s decisions=20
+[Progress] disppo_32363_21_21 simulation=360/360s decisions=24
+[Metrics] seed=32363 ATT=171.692s AWT=33.729s AQL=0.807veh/intersection completed=107
+[Paper metrics] seed=32363 Queue Length=0.118, Speed=8.262, Intersection Delay=1.912, Trip Completion Rate=0.297, Trip Time=171.692, Trip Delay=70.384
+0 || Episode Length: 24 || Episode Reward: -0.9180952380952382 || Action Change: 0.49333333333333335
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_check_20261128_134215_712609/workspace/disppo/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_32363_21_21 simulation=300/360s decisions=20
+[Progress] disppo_32363_21_21 simulation=360/360s decisions=24
+[Metrics] seed=32363 ATT=171.692s AWT=33.729s AQL=0.807veh/intersection completed=107
+[Paper metrics] seed=32363 Queue Length=0.118, Speed=8.262, Intersection Delay=1.912, Trip Completion Rate=0.297, Trip Time=171.692, Trip Delay=70.384
+0 || Episode Length: 24 || Episode Reward: -0.9180952380952382 || Action Change: 0.49333333333333335
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_check_20261128_134215_712609/workspace/disppo/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_32363_21_21 simulation=300/360s decisions=20
+[Progress] disppo_32363_21_21 simulation=360/360s decisions=24
+[Metrics] seed=32363 ATT=171.692s AWT=33.729s AQL=0.807veh/intersection completed=107
+[Paper metrics] seed=32363 Queue Length=0.118, Speed=8.262, Intersection Delay=1.912, Trip Completion Rate=0.297, Trip Time=171.692, Trip Delay=70.384
+0 || Episode Length: 24 || Episode Reward: -0.9180952380952382 || Action Change: 0.49333333333333335
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_check_20261128_134215_712609/workspace/disppo/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_32363_21_21 simulation=300/300s decisions=20
+[Metrics] seed=32363 ATT=169.922s AWT=34.182s AQL=0.724veh/intersection completed=77
+[Paper metrics] seed=32363 Queue Length=0.103, Speed=8.368, Intersection Delay=1.796, Trip Completion Rate=0.257, Trip Time=169.922, Trip Delay=69.994
+0 || Episode Length: 20 || Episode Reward: -0.6847619047619049 || Action Change: 0.46799999999999997
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/risk/worker.py", line 229, in <module>
+    execute(job)
+  File "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/risk/worker.py", line 192, in execute
+    value, arrays = {'selfcheck': check_prefix(evaluator, current)}, {}
+  File "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/risk/worker.py", line 144, in check_prefix
+    _, short_arrays = collect(evaluator, shorter, False)
+  File "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/risk/worker.py", line 106, in collect
+    prefix = summarize_episode([r for r in env.traffic_data if float(r['time_sec']) <= cut],
+  File "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_check_20261128_134215_712609/source/evaluation_metrics.py", line 65, in summarize_episode
+    raise ValueError(f'Completed SUMO arrivals and TripInfo records do not match in episode {episode}')
+ValueError: Completed SUMO arrivals and TripInfo records do not match in episode 0

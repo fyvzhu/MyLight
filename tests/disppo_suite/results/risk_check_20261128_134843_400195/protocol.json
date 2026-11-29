@@ -1,0 +1,216 @@
+{
+  "version": "disppo_risk_diagnostics_v1",
+  "reference": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400",
+  "reference_protocol_sha256": "94037d2ae069c90ee3592fb15e86fb58aa5cfbcb7097b8c9a9fc6052acee0110",
+  "runtime_hashes": {
+    "_comparison_common.py": "fda7fd78c606a3c1ccd5e248279c0e3a9a808fc88fb01f3d9641922f5fddbc59",
+    "_diagnostic_losses.py": "c9d633c9f3fd2d60f8c95d5e5f59b02516a6070f62a2a5880ed543a9877bd1fc",
+    "_native_entry.py": "a7f1bd49d8b8df8c0d452fbd9229c29b4a4b54cd814a469a0588a6112ac85658",
+    "_suite_diagnostics.py": "bf27fb2f04a99c985698ece4a9133b19809c42a4350114ad7ae096ef53c38269",
+    "adapt.py": "9804d775e043a2cc099b6408361ec4fa469243d19c840abb31c77baaf8455d3c",
+    "advanced_vae.py": "5c0dff0295ef4106a0a21d2d101aaea136eebd1f9f877c40250ae2f54ea363c1",
+    "aes.py": "fd0add1d32e48f82d9722d11eccd0be19d726997ad9f38888d3ef2c624de3f03",
+    "config.yaml": "b76a91b9d98bd08283a93b0728989672fc448678be01f4697222f281a164c721",
+    "convergence.py": "d2676775369b27c917f47be307f3431fb4e1ed8004580cb140c4df2910ab6e47",
+    "disppo.py": "c039885577ad0b58aa4aec7d2b28fccdf4c3192a50d86eda5f1843fa6a0d8b90",
+    "driver_heterolight.py": "333eee970f2df6422c6f33d577b309b5e1b55217315cc7bd0aed6c4980334223",
+    "driver_unicorn.py": "35fd78ebb11ec89b744b2cc3efbe82d1278d39a566684690e09de8c3b1e02cd5",
+    "early_stopping.py": "ade5469e87e77d1b8a9312212f8e4755483e942810fff4e8f94b48eedf2f3fc6",
+    "env/matsc.py": "75b2aaa6e44d1406507602aa293781e8c51b6eba6a0850e073a44952d4988abe",
+    "env/sumo.py": "e2172f03e0ac644a54ac9a4151adea809dc4c2629008d2f9835a70aad0077e0e",
+    "env/tls.py": "ebd110ba85ba0dcf8b6189e77f5f586d2f9e4037504953b2ad1b026263a3f9a2",
+    "evaluation.py": "c8f155500573d488ef11a8d662c06a84c03a33a89587b96ed1f245174b5c6af7",
+    "evaluation_metrics.py": "1a8f92d0634a4ee4dcc4f2ea2af8964992cfad7aa6e3fa54c0e5d9ce0b43d0a0",
+    "evaluator_non_rl.py": "1ef6a19c07063f325da7e3a5ca81a13322b7cabdf434444254969238bf40a36d",
+    "evaluator_rl.py": "6eadc3ef244ac6c9c6d3fcf7a891dc141485dd1e6ed9a0233bd9319b25897474",
+    "experiment_entry.py": "45c00111c7ced2dc37dd9eee59ced160f228ab9e6a0ecc52bdda04957aa1513c",
+    "maps/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/build_file.py": "198e55d02e4be3e2b037cdd3b679b5f93972b27c4bd77b70c1b9c8438ca25d6b",
+    "maps/grid_network_5_5/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/grid_network_5_5/build_file.py": "97226549952612254bcd85061ae882e56859a1b241d5f4a9c2cda055112e4d19",
+    "maps/grid_network_5_5/grid_network_5_5.add.xml": "949a18e966371f9336179d402324d4eda26b96e63ded1d28cca32a054b9788ea",
+    "maps/grid_network_5_5/grid_network_5_5.net.xml": "5913581ff6eebbca922c360420c64c7c35331f2a2a794cb77d9ba766770ea63f",
+    "maps/grid_network_5_5/grid_network_5_5.rou.xml": "55567a305ab1a4c61b502ccda468d2fbcef8cb3529a5012d4bb373591d4a2d40",
+    "maps/grid_network_5_5/grid_network_5_5.sumocfg": "20d9aea8e09f449cac14ff9fc70e67c340c2c4cc53c999aeddb522779eb24ab4",
+    "maps/grid_network_5_5/grid_network_5_5_config.json": "5a800dfd1570fd96e631b9a68b4da3272231a3ce9c88c1e43c560f9bba3bad3f",
+    "maps/net_config_saver.py": "83c61a06e610eeb4579c06f40cec3883959f33c8151cc3bfc1f548c757895572",
+    "maps/net_simu_generator.py": "ad40eedbbb25ffc7241be9cbda78bc7a28beac6fbce38a072766ccc6e1640079",
+    "maps/randomTrips.py": "b445f0e77ec6667f90a2f4d9cfc1a7e46b90d3ae4a0ca9668baa10eefc02e6ce",
+    "model_io.py": "81cfb2bd7c59964e3b5e497f33e3dd9974125d1cc0b59766acdc84bc75e198a6",
+    "models/HeteroLight.py": "a0b05ab2abda4cc46b090fe115f936230ad66be626f86f9e02193cf1aa43fb23",
+    "models/Unicorn.py": "32283850dd6082e4eeb4da702584788a6007f06f3944a5da86f686fbdaa63ecd",
+    "parameters.py": "023f3edfd2f767a68d3979c2ceb81b3f493d1c5d136cf19a183424c4fe8af6d7",
+    "ppo_clipping.py": "667bb4bc9cbf4c05354fdf4c44d64958f63c77ff611aa81359a3234a831b5ce9",
+    "probe.py": "f74fc31421c068b96de2c2f7584bba75eb8ba2afb19ae921be40e780f1b2c4c5",
+    "run_paths.py": "c04d18d75bd3d1a079c9ef426be6f4832daf797561f63dfca6ffae839777c0f7",
+    "runner_heterolight.py": "1e56692d8a06e4d556e5385bad641f8cb7f95a6b3c649045fa7da09b4f9c2301",
+    "runner_unicorn.py": "5c949fd50c375ae1f33de2e0551f98e7053993b39789bcd0dc2df7153352f179",
+    "suite_common.py": "ae13ac7ee1367a6f7c2e360b5afcd926986b0737e74c4786ffa49b27b5e73492",
+    "summarize_evaluation.py": "1dbf3e3d464933ca04c38c6175d8a8c5b19a48cedf1a7e7abdd149498645f119",
+    "target_variant.py": "dba28f72acf8bc8f9678ca9d9bb4c6501039a2efe026cf74d21973f3739821db",
+    "training.py": "b0232a668ca3978fca284a96c045289f987d6abde2dc950a8e8f11967174a4ad",
+    "training_scenarios.py": "9263090d5ae317df326a27457ceca04ceaf83d02c1f29ad757b1fce13a09cce0",
+    "utils.py": "75be20fefe5151b1bb30f6d4f5db69603a8404bc8bee1edfb868ed8a72b05805",
+    "validation_runner.py": "06f136ede4abe2fdfc41337d741619e93a4328bd6d4f85b29af5ce7168cc3388",
+    "variants.py": "f8fbab46b586dfc2a7ec5eb6939c90ee3d9a567976a7836440778c4d5a541d73"
+  },
+  "inputs": {
+    "baseline": {
+      "original": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/inputs/baseline.pkl",
+      "sha256": "206366883a795ac884350cdbe70ced2535ce4d72603a083ecfd4d2ef9ab3b7f1",
+      "selected_update": 1400
+    },
+    "disppo": {
+      "original": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/inputs/disppo.pkl",
+      "sha256": "7f1cee16f499e934c6d4c87579cf57e5369e1bc4409e0a6e0000e0f14b1e0278",
+      "selected_update": 2000
+    }
+  },
+  "scripts": {
+    "check.py": "5d242b9c0e4b950ecfef25b537bb134574fafe3e8433b9ddd0bd33907936ba22",
+    "common.py": "17044dcfc456d6f46fdc27c0c4550db2a3bb7fcacacdf7dac21c0b8bd1b00eb8",
+    "diagnostics.py": "bd0f5961ad6a2f7438979c91f8113c459b60df92004a17d5fba076c41b6a84b4",
+    "randomness.py": "374c43f26e002be5f3d968cf4e74f5062728798a883ffd6551be1136b6997f23",
+    "report.py": "cf7d82afd4b0573b899d2ce46b04b71358d03ba4ac06c05846832a0c9d65b59e",
+    "risk_math.py": "cb9353aaee25442ac9f18da7c97da618d8196cdc8519869ef69433631cd44cf0",
+    "run.py": "496b397693f4d8b16ce8c891243012c23a61b92f0373ed8fd82e7767f7a1fb85",
+    "worker.py": "a60a8217c791925a6c35044a83c241c9ce978235982d6adf54ab97ff5db10f67"
+  },
+  "launcher_sha256": "ae13ac7ee1367a6f7c2e360b5afcd926986b0737e74c4786ffa49b27b5e73492",
+  "arguments": {
+    "traffic_seeds": [
+      32363
+    ],
+    "latent_seeds": [
+      21,
+      121
+    ],
+    "action_seeds": [
+      21,
+      121
+    ],
+    "observation_seconds": 300,
+    "horizons": [
+      2,
+      4
+    ]
+  },
+  "selection_rule": "trex_inspired_validation_att_v1",
+  "validation_config": {
+    "interval": 50,
+    "seeds": [
+      22001,
+      22002,
+      22003,
+      22004,
+      22005
+    ],
+    "policy_seed": 2026,
+    "max_steps": 3600,
+    "metric": "ATT"
+  },
+  "actor_updates": 0,
+  "critic_updates": 0,
+  "new_checkpoint_selection": false,
+  "configuration": {
+    "max_episodes": 400,
+    "output_ild": false,
+    "ppo_variant": "unicorn",
+    "disppo": {
+      "num_quantiles": 17,
+      "gae_lambda": 0.95,
+      "huber_kappa": 1.0,
+      "initial_quantile_spacing": 0.1,
+      "value_clip": null
+    },
+    "clipping": "fixed_clipping",
+    "advanced_vae": false,
+    "advanced_vae_config": {
+      "actor_kl_beta": 0.05337935120662157,
+      "critic_kl_beta": 0.05419863990588785,
+      "free_nats": 0.1,
+      "latent_dim": 32,
+      "td_discount": 0.9,
+      "ema_decay": 0.99,
+      "loss_coefficient": 0.001,
+      "variance_coefficient": 1.0,
+      "covariance_coefficient": 0.01,
+      "initialization_seed": 9017,
+      "log_interval": 50
+    },
+    "aes": false,
+    "aes_config": {
+      "q": 0.9,
+      "ema_decay": 0.95,
+      "kappa": 0.0016828572303074895,
+      "minimum": 0.0004,
+      "maximum": 0.008
+    },
+    "training": {
+      "mode": "single",
+      "seed": 0,
+      "networks": [
+        {
+          "name": "grid_network_5_5",
+          "workers": 6
+        }
+      ]
+    },
+    "validation": {
+      "interval": 50,
+      "seeds": [
+        22001,
+        22002,
+        22003,
+        22004,
+        22005
+      ],
+      "policy_seed": 2026,
+      "max_steps": 3600,
+      "metric": "ATT"
+    },
+    "convergence": {
+      "smoothing_window": 3,
+      "final_window": 5,
+      "relative_tolerance": 0.05,
+      "minimum_stable_updates": 500
+    },
+    "early_stopping": {
+      "enabled": false,
+      "min_updates": 1000,
+      "patience": 3,
+      "min_relative_improvement": 0.01
+    },
+    "checkpoints": {
+      "interval": 50,
+      "keep": 1
+    },
+    "sumo": {
+      "backend": "libsumo"
+    },
+    "evaluation": {
+      "algorithm": "Unicorn",
+      "checkpoint": null,
+      "network": "grid_network_5_5",
+      "seeds": [
+        73001,
+        73002,
+        73003,
+        73004,
+        73005,
+        73006,
+        73007,
+        73008,
+        73009,
+        73010
+      ],
+      "policy_seed": 21,
+      "max_steps": 3600
+    }
+  },
+  "limits": [
+    "Development diagnostics only; no untouched final test seeds.",
+    "Original formal checkpoints have different selected updates; not a new equal-budget efficacy comparison.",
+    "No risk Actor is trained or automatically approved by this diagnostic."
+  ]
+}

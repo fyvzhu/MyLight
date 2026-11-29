@@ -1,0 +1,356 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Probe] disppo_cost_aux 1/16 split=screening traffic=45001 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45001_21 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45001_21 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45001_21 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45001_21 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45001_21 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45001_21 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45001_21 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45001_21 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45001_21 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45001_21 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45001_21 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45001_21 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45001_21 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45001_21 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45001_21 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45001_21 simulation=4800/4800s decisions=320
+[Metrics] seed=45001 ATT=656.881s AWT=414.761s AQL=15.770veh/intersection completed=3726
+[Paper metrics] seed=45001 Queue Length=2.149, Speed=3.496, Intersection Delay=32.320, Trip Completion Rate=0.776, Trip Time=656.881, Trip Delay=547.851
+0 || Episode Length: 320 || Episode Reward: -81.82190476190483 || Action Change: 0.7078750000000003
+[Saved probe] disppo_cost_aux ATT=573.135 completed=3088
+[Probe] disppo_cost_aux 2/16 split=screening traffic=45001 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45001_121 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45001_121 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45001_121 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45001_121 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45001_121 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45001_121 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45001_121 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45001_121 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45001_121 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45001_121 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45001_121 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45001_121 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45001_121 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45001_121 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45001_121 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45001_121 simulation=4800/4800s decisions=320
+[Metrics] seed=45001 ATT=477.982s AWT=251.166s AQL=10.460veh/intersection completed=3726
+[Paper metrics] seed=45001 Queue Length=1.301, Speed=3.430, Intersection Delay=10.820, Trip Completion Rate=0.776, Trip Time=477.982, Trip Delay=375.140
+0 || Episode Length: 320 || Episode Reward: -59.882857142857155 || Action Change: 0.6848749999999998
+[Saved probe] disppo_cost_aux ATT=482.608 completed=3656
+[Probe] disppo_cost_aux 3/16 split=screening traffic=45001 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45001_221 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45001_221 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45001_221 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45001_221 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45001_221 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45001_221 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45001_221 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45001_221 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45001_221 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45001_221 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45001_221 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45001_221 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45001_221 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45001_221 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45001_221 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45001_221 simulation=4800/4800s decisions=320
+[Metrics] seed=45001 ATT=409.928s AWT=204.214s AQL=8.406veh/intersection completed=3726
+[Paper metrics] seed=45001 Queue Length=1.059, Speed=4.294, Intersection Delay=23.428, Trip Completion Rate=0.776, Trip Time=409.928, Trip Delay=309.713
+0 || Episode Length: 320 || Episode Reward: -48.58761904761912 || Action Change: 0.6727499999999995
+[Saved probe] disppo_cost_aux ATT=415.700 completed=3592
+[Probe] disppo_cost_aux 4/16 split=screening traffic=45002 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45002_21 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45002_21 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45002_21 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45002_21 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45002_21 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45002_21 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45002_21 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45002_21 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45002_21 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45002_21 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45002_21 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45002_21 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45002_21 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45002_21 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45002_21 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45002_21 simulation=4800/4800s decisions=320
+[Metrics] seed=45002 ATT=449.576s AWT=232.030s AQL=9.499veh/intersection completed=3726
+[Paper metrics] seed=45002 Queue Length=1.202, Speed=3.399, Intersection Delay=22.442, Trip Completion Rate=0.776, Trip Time=449.576, Trip Delay=346.483
+0 || Episode Length: 320 || Episode Reward: -54.221904761904746 || Action Change: 0.6813749999999998
+[Saved probe] disppo_cost_aux ATT=449.073 completed=3627
+[Probe] disppo_cost_aux 5/16 split=screening traffic=45002 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45002_121 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45002_121 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45002_121 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45002_121 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45002_121 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45002_121 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45002_121 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45002_121 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45002_121 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45002_121 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45002_121 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45002_121 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45002_121 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45002_121 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45002_121 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45002_121 simulation=4800/4800s decisions=320
+[Metrics] seed=45002 ATT=401.389s AWT=197.854s AQL=8.046veh/intersection completed=3726
+[Paper metrics] seed=45002 Queue Length=1.026, Speed=3.613, Intersection Delay=15.816, Trip Completion Rate=0.776, Trip Time=401.389, Trip Delay=299.631
+0 || Episode Length: 320 || Episode Reward: -46.99047619047622 || Action Change: 0.6821249999999998
+[Saved probe] disppo_cost_aux ATT=402.917 completed=3658
+[Probe] disppo_cost_aux 6/16 split=screening traffic=45002 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45002_221 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45002_221 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45002_221 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45002_221 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45002_221 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45002_221 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45002_221 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45002_221 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45002_221 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45002_221 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45002_221 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45002_221 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45002_221 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45002_221 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45002_221 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45002_221 simulation=4800/4800s decisions=320
+[Metrics] seed=45002 ATT=523.263s AWT=287.441s AQL=11.793veh/intersection completed=3726
+[Paper metrics] seed=45002 Queue Length=1.489, Speed=3.155, Intersection Delay=15.196, Trip Completion Rate=0.776, Trip Time=523.263, Trip Delay=418.694
+0 || Episode Length: 320 || Episode Reward: -64.27428571428572 || Action Change: 0.6882499999999998
+[Saved probe] disppo_cost_aux ATT=520.116 completed=3477
+[Probe] disppo_cost_aux 7/16 split=screening traffic=45003 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45003_21 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45003_21 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45003_21 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45003_21 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45003_21 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45003_21 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45003_21 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45003_21 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45003_21 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45003_21 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45003_21 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45003_21 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45003_21 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45003_21 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45003_21 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45003_21 simulation=4800/4800s decisions=320
+[Metrics] seed=45003 ATT=511.610s AWT=282.104s AQL=11.466veh/intersection completed=3726
+[Paper metrics] seed=45003 Queue Length=1.461, Speed=3.298, Intersection Delay=15.604, Trip Completion Rate=0.776, Trip Time=511.610, Trip Delay=408.045
+0 || Episode Length: 320 || Episode Reward: -62.894285714285765 || Action Change: 0.6872499999999997
+[Saved probe] disppo_cost_aux ATT=514.452 completed=3563
+[Probe] disppo_cost_aux 8/16 split=screening traffic=45003 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45003_121 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45003_121 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45003_121 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45003_121 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45003_121 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45003_121 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45003_121 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45003_121 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45003_121 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45003_121 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45003_121 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45003_121 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45003_121 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45003_121 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45003_121 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45003_121 simulation=4800/4800s decisions=320
+[Metrics] seed=45003 ATT=517.151s AWT=282.837s AQL=11.496veh/intersection completed=3726
+[Paper metrics] seed=45003 Queue Length=1.465, Speed=3.190, Intersection Delay=14.109, Trip Completion Rate=0.776, Trip Time=517.151, Trip Delay=410.334
+0 || Episode Length: 320 || Episode Reward: -65.70285714285714 || Action Change: 0.6901249999999999
+[Saved probe] disppo_cost_aux ATT=513.020 completed=3552
+[Probe] disppo_cost_aux 9/16 split=screening traffic=45003 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45003_221 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45003_221 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45003_221 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45003_221 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45003_221 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45003_221 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45003_221 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45003_221 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45003_221 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45003_221 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45003_221 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45003_221 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45003_221 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45003_221 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45003_221 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45003_221 simulation=4800/4800s decisions=320
+[Metrics] seed=45003 ATT=418.000s AWT=208.114s AQL=8.564veh/intersection completed=3726
+[Paper metrics] seed=45003 Queue Length=1.078, Speed=3.567, Intersection Delay=10.860, Trip Completion Rate=0.776, Trip Time=418.000, Trip Delay=315.518
+0 || Episode Length: 320 || Episode Reward: -50.25904761904757 || Action Change: 0.6754999999999999
+[Saved probe] disppo_cost_aux ATT=422.439 completed=3641
+[Probe] disppo_cost_aux 10/16 split=screening traffic=45004 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45004_21 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45004_21 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45004_21 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45004_21 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45004_21 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45004_21 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45004_21 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45004_21 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45004_21 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45004_21 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45004_21 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45004_21 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45004_21 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45004_21 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45004_21 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45004_21 simulation=4800/4800s decisions=320
+[Metrics] seed=45004 ATT=621.888s AWT=371.500s AQL=14.839veh/intersection completed=3726
+[Paper metrics] seed=45004 Queue Length=1.924, Speed=3.175, Intersection Delay=22.505, Trip Completion Rate=0.776, Trip Time=621.888, Trip Delay=514.890
+0 || Episode Length: 320 || Episode Reward: -78.06190476190483 || Action Change: 0.699125
+[Saved probe] disppo_cost_aux ATT=605.280 completed=3269
+[Probe] disppo_cost_aux 11/16 split=screening traffic=45004 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45004_121 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45004_121 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45004_121 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45004_121 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45004_121 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45004_121 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45004_121 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45004_121 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45004_121 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45004_121 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45004_121 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45004_121 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45004_121 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45004_121 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45004_121 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45004_121 simulation=4800/4800s decisions=320
+[Metrics] seed=45004 ATT=410.320s AWT=208.562s AQL=8.443veh/intersection completed=3726
+[Paper metrics] seed=45004 Queue Length=1.080, Speed=3.682, Intersection Delay=19.360, Trip Completion Rate=0.776, Trip Time=410.320, Trip Delay=310.874
+0 || Episode Length: 320 || Episode Reward: -47.56571428571429 || Action Change: 0.6782499999999996
+[Saved probe] disppo_cost_aux ATT=414.374 completed=3641
+[Probe] disppo_cost_aux 12/16 split=screening traffic=45004 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45004_221 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45004_221 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45004_221 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45004_221 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45004_221 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45004_221 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45004_221 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45004_221 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45004_221 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45004_221 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45004_221 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45004_221 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45004_221 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45004_221 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45004_221 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45004_221 simulation=4800/4800s decisions=320
+[Metrics] seed=45004 ATT=443.860s AWT=231.235s AQL=9.428veh/intersection completed=3726
+[Paper metrics] seed=45004 Queue Length=1.199, Speed=3.401, Intersection Delay=12.483, Trip Completion Rate=0.776, Trip Time=443.860, Trip Delay=342.513
+0 || Episode Length: 320 || Episode Reward: -52.84380952380952 || Action Change: 0.6752499999999996
+[Saved probe] disppo_cost_aux ATT=451.040 completed=3622
+[Probe] disppo_cost_aux 13/16 split=screening traffic=45005 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45005_21 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45005_21 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45005_21 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45005_21 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45005_21 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45005_21 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45005_21 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45005_21 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45005_21 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45005_21 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45005_21 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45005_21 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45005_21 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45005_21 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45005_21 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45005_21 simulation=4800/4800s decisions=320
+[Metrics] seed=45005 ATT=468.917s AWT=249.689s AQL=10.174veh/intersection completed=3726
+[Paper metrics] seed=45005 Queue Length=1.293, Speed=3.469, Intersection Delay=17.055, Trip Completion Rate=0.776, Trip Time=468.917, Trip Delay=366.172
+0 || Episode Length: 320 || Episode Reward: -57.86571428571435 || Action Change: 0.6927499999999995
+[Saved probe] disppo_cost_aux ATT=472.323 completed=3646
+[Probe] disppo_cost_aux 14/16 split=screening traffic=45005 policy=121
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45005_121 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45005_121 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45005_121 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45005_121 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45005_121 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45005_121 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45005_121 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45005_121 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45005_121 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45005_121 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45005_121 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45005_121 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45005_121 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45005_121 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45005_121 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45005_121 simulation=4800/4800s decisions=320
+[Metrics] seed=45005 ATT=460.751s AWT=246.209s AQL=9.925veh/intersection completed=3726
+[Paper metrics] seed=45005 Queue Length=1.275, Speed=3.520, Intersection Delay=17.127, Trip Completion Rate=0.776, Trip Time=460.751, Trip Delay=358.675
+0 || Episode Length: 320 || Episode Reward: -55.66571428571429 || Action Change: 0.68625
+[Saved probe] disppo_cost_aux ATT=468.352 completed=3591
+[Probe] disppo_cost_aux 15/16 split=screening traffic=45005 policy=221
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_45005_221 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_45005_221 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_45005_221 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_45005_221 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_45005_221 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_45005_221 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_45005_221 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_45005_221 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_45005_221 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_45005_221 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_45005_221 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_45005_221 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_45005_221 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_45005_221 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_45005_221 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_45005_221 simulation=4800/4800s decisions=320
+[Metrics] seed=45005 ATT=442.983s AWT=232.771s AQL=9.320veh/intersection completed=3726
+[Paper metrics] seed=45005 Queue Length=1.207, Speed=3.389, Intersection Delay=18.866, Trip Completion Rate=0.776, Trip Time=442.983, Trip Delay=339.682
+0 || Episode Length: 320 || Episode Reward: -54.15333333333336 || Action Change: 0.6863749999999998
+[Saved probe] disppo_cost_aux ATT=445.752 completed=3643
+[Probe] disppo_cost_aux 16/16 split=known_failure traffic=1400 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/cost_aux_grid5x5_v1/stages/100/probes/disppo_cost_aux/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] disppo_cost_aux_1400_21 simulation=300/4800s decisions=20
+[Progress] disppo_cost_aux_1400_21 simulation=600/4800s decisions=40
+[Progress] disppo_cost_aux_1400_21 simulation=900/4800s decisions=60
+[Progress] disppo_cost_aux_1400_21 simulation=1200/4800s decisions=80
+[Progress] disppo_cost_aux_1400_21 simulation=1500/4800s decisions=100
+[Progress] disppo_cost_aux_1400_21 simulation=1800/4800s decisions=120
+[Progress] disppo_cost_aux_1400_21 simulation=2100/4800s decisions=140
+[Progress] disppo_cost_aux_1400_21 simulation=2400/4800s decisions=160
+[Progress] disppo_cost_aux_1400_21 simulation=2700/4800s decisions=180
+[Progress] disppo_cost_aux_1400_21 simulation=3000/4800s decisions=200
+[Progress] disppo_cost_aux_1400_21 simulation=3300/4800s decisions=220
+[Progress] disppo_cost_aux_1400_21 simulation=3600/4800s decisions=240
+[Progress] disppo_cost_aux_1400_21 simulation=3900/4800s decisions=260
+[Progress] disppo_cost_aux_1400_21 simulation=4200/4800s decisions=280
+[Progress] disppo_cost_aux_1400_21 simulation=4500/4800s decisions=300
+[Progress] disppo_cost_aux_1400_21 simulation=4800/4800s decisions=320
+[Metrics] seed=1400 ATT=514.903s AWT=287.504s AQL=11.538veh/intersection completed=3726
+[Paper metrics] seed=1400 Queue Length=1.490, Speed=3.362, Intersection Delay=16.960, Trip Completion Rate=0.776, Trip Time=514.903, Trip Delay=410.339
+0 || Episode Length: 320 || Episode Reward: -64.15809523809524 || Action Change: 0.6803749999999993
+[Saved probe] disppo_cost_aux ATT=523.579 completed=3569

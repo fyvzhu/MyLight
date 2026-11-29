@@ -1,0 +1,1850 @@
+{
+  "version": 1,
+  "experiment": {
+    "network": "grid_network_5_5",
+    "workers": 6,
+    "max_updates": 200,
+    "stages": [
+      100,
+      200
+    ],
+    "training_seeds": [
+      0
+    ],
+    "training_seconds": 3600,
+    "validation_interval": 50,
+    "validation_seeds": [
+      21001,
+      21002,
+      21003
+    ],
+    "evaluation_seeds": [
+      55001,
+      55002,
+      55003,
+      55004,
+      55005
+    ],
+    "policy_seed": 2026,
+    "evaluation_seconds": 3600,
+    "checkpoint_interval": 25,
+    "diagnostic_updates": [
+      1,
+      10,
+      50,
+      100,
+      150,
+      200
+    ],
+    "calibration": {
+      "seed": 9007,
+      "batches": 2,
+      "traffic_seed_start": 59000,
+      "kl_to_prediction_gradient_ratio": 1.0,
+      "beta_minimum": 0.0001,
+      "beta_maximum": 100.0
+    },
+    "free_nats": 0.1,
+    "jepa": {
+      "latent_dim": 32,
+      "td_discount": 0.9,
+      "ema_decay": 0.99,
+      "loss_coefficient": 0.001,
+      "variance_coefficient": 1.0,
+      "covariance_coefficient": 0.01,
+      "initialization_seed": 9017
+    }
+  },
+  "methods": [
+    "J0",
+    "J1",
+    "J2",
+    "J3"
+  ],
+  "production_hashes": {
+    ".gitignore": "d54d3a2c72b8bb9cb762b6c91225b756709dcda0159608e08dad339a56797b3b",
+    "AES.md": "5495e3424444bebffb5b7a1b6e33ca588ccdbc3c8bb2dc8051a4cb188e5c0cb5",
+    "LICENSE": "0b5cfec4928bc8c99e7b5c43b41f246170961d5485657c637c34b114cb85b7ad",
+    "TRAINING_MODES.md": "b61ed6a17a4d6d071430b30b2bc6da8ca6af1bdc5a2a252863da0e1cdba3e964",
+    "aes.py": "fd0add1d32e48f82d9722d11eccd0be19d726997ad9f38888d3ef2c624de3f03",
+    "config.yaml": "db877af7fb1eb749134e7fc9b1fcaf9835bd063dc47c280ab6dc58ccfade350a",
+    "disppo.py": "c039885577ad0b58aa4aec7d2b28fccdf4c3192a50d86eda5f1843fa6a0d8b90",
+    "driver_heterolight.py": "333eee970f2df6422c6f33d577b309b5e1b55217315cc7bd0aed6c4980334223",
+    "driver_unicorn.py": "13a49be2277b11082579a1ef5b86b031e1f0a4a94de47fb2bd301ccfff38dea1",
+    "early_stopping.py": "c7b1763671bc66a034241d34fe000539eb8202848409f725a7107ed4fbc4f44b",
+    "env/matsc.py": "2055b9a5f8b9eadce491d93ecb610f2238cc765b924e44eec2b6c13386890311",
+    "env/sumo.py": "e2172f03e0ac644a54ac9a4151adea809dc4c2629008d2f9835a70aad0077e0e",
+    "env/tls.py": "ebd110ba85ba0dcf8b6189e77f5f586d2f9e4037504953b2ad1b026263a3f9a2",
+    "evaluation.py": "c8f155500573d488ef11a8d662c06a84c03a33a89587b96ed1f245174b5c6af7",
+    "evaluation_metrics.py": "1a8f92d0634a4ee4dcc4f2ea2af8964992cfad7aa6e3fa54c0e5d9ce0b43d0a0",
+    "evaluator_non_rl.py": "1ef6a19c07063f325da7e3a5ca81a13322b7cabdf434444254969238bf40a36d",
+    "evaluator_rl.py": "6eadc3ef244ac6c9c6d3fcf7a891dc141485dd1e6ed9a0233bd9319b25897474",
+    "images/framework.png": "6920569105a45585cfafb998c6236d5f9af1c3d5b3ca636a92f66c8a35d9cd5e",
+    "maps/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/arterial_network_4_4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/arterial_network_4_4/arterial_network_4_4.add.xml": "757459aa2681e2fb5e35f5d59fbbcf1ea56beb94ae73110245bbd469d8aa4266",
+    "maps/arterial_network_4_4/arterial_network_4_4.net.xml": "9363b8f845ce9b56ec1f8e4061cc8e2f18a36acb05fb22207804140d47fa1a82",
+    "maps/arterial_network_4_4/arterial_network_4_4.rou.xml": "eda8b57ae7d5bb2be56c9f5589afde18ab6a150d9312a99e7358a5a5e2743c3b",
+    "maps/arterial_network_4_4/arterial_network_4_4.sumocfg": "f90a4ce1bce01fcaaf9999ea30f3a3ce0c78a398cbb19047c92f10f626f93a44",
+    "maps/arterial_network_4_4/arterial_network_4_4_config.json": "9ce3585c78232c345920b64d8ae24c358ae6e8b896b37ecb34d4d043f0bd0a47",
+    "maps/arterial_network_4_4/build_file.py": "9d0e5931f384451d81bfed8234467fb1d8731600da45145c2e8519262f80d9e7",
+    "maps/build_file.py": "198e55d02e4be3e2b037cdd3b679b5f93972b27c4bd77b70c1b9c8438ca25d6b",
+    "maps/cologne_network_8/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/cologne_network_8/build_file.py": "6ff493fdc2c06a52c4d4f95af9734b041a84fa6ad9a8534d56fab516fa6cb5df",
+    "maps/cologne_network_8/cologne_network_8.net.xml": "fae09ca27d005e33f85fbff3e4cba9a87e25b74f3e430d6378248b9fbf2549f2",
+    "maps/cologne_network_8/cologne_network_8.rou.xml": "25cab1cc0d98d91bc12176743b57bc9710cd18d712f46c221b54131ee35ca646",
+    "maps/cologne_network_8/cologne_network_8.sumocfg": "439ea69c2ef91625638b3cef6d92d659938f0197fb604232143f5a04c0e79285",
+    "maps/cologne_network_8/cologne_network_8_config.json": "43555273c37530ecd70db548037bf752f3ae16320c944fffbf8319f874f8d253",
+    "maps/cologne_network_8/cologne_network_e1.add.xml": "4ce351a189dbb3fc16270698b0bdb3f659a5634e18a13dfa535c434aa9ba54a0",
+    "maps/cologne_network_8/cologne_network_e2.add.xml": "2cc50ae4e9a5df5081d4356951b8aab41b3f0b83ae670d123b351d0350021cd4",
+    "maps/grid_network_4_4/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/grid_network_4_4/build_file.py": "c812c65927d0e3fa0ed707d5ecb666801ab1131009c2ab5a1867783e194b9b95",
+    "maps/grid_network_4_4/grid_network_4_4.add.xml": "6558b1a683aeedad9da1666812fefef6af85c9cba5c130c6cd52bfb6f9f4ef9a",
+    "maps/grid_network_4_4/grid_network_4_4.net.xml": "0af71d655e4d0c0e2f0a39883b60a1f95d662e930794a9c76bf961402608869d",
+    "maps/grid_network_4_4/grid_network_4_4.rou.xml": "b47dce1c3b778699171171ea9459c8d8717e73101713f5f52c3eddcc9973d798",
+    "maps/grid_network_4_4/grid_network_4_4.sumocfg": "bc71a0c82c0263fd5d4d2946e201e1cce223c1e0070eb0d30e6dd311f8f44c5e",
+    "maps/grid_network_4_4/grid_network_4_4_config.json": "869256a3331630c03cb8e9ec4734216de3adf53d0eb59baa0c7602ca1a963f2e",
+    "maps/grid_network_5_5/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/grid_network_5_5/build_file.py": "97226549952612254bcd85061ae882e56859a1b241d5f4a9c2cda055112e4d19",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_1000.pt": "4f4e5e9e3228676dce19f782bd99253c5a41c430b57cf830598c873c59b36189",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_1500.pt": "19b98301e6a72a46dd108f96c54982c704167879accdb6c408fdec2eb3a4cfce",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_2000.pt": "7631b23a39663acec5380d4d745224a2b4ace14628cbeaac729502e829b5af68",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_2500.pt": "187f896852d493c968f746d45d6775381490c40fa681868308ec60583803ea5e",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_3000.pt": "f7cb9e66fd9e45fcb85df5df3b5d38b26f5722c82daf8afc5ab2f085db95a8d8",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_3500.pt": "b47636010d75c90ad8736650ee727d5d2ef73fd4c7c57da3e92f446374449d65",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_4000.pt": "99c25cbe4367701c5a69ec967168a2e5384e5b9ef52c27ee80b1050f069650d4",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_4500.pt": "4415bae79f4222b410a24e49351290424097932c54dd24f12e664517b91e3b62",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_500.pt": "4ff46a65c1e84ea1b5a88388fa4aff524b2413d4f92b0f508dd1cc684b99d791",
+    "maps/grid_network_5_5/gesa_training_cotrain/model_5000.pt": "bcfac48a07d4d6c8cbc39bc28a2580876d9dc0478cb2c04c184fcb15d7ed6b5f",
+    "maps/grid_network_5_5/grid_network_5_5.add.xml": "949a18e966371f9336179d402324d4eda26b96e63ded1d28cca32a054b9788ea",
+    "maps/grid_network_5_5/grid_network_5_5.net.xml": "5913581ff6eebbca922c360420c64c7c35331f2a2a794cb77d9ba766770ea63f",
+    "maps/grid_network_5_5/grid_network_5_5.rou.xml": "55567a305ab1a4c61b502ccda468d2fbcef8cb3529a5012d4bb373591d4a2d40",
+    "maps/grid_network_5_5/grid_network_5_5.sumocfg": "20d9aea8e09f449cac14ff9fc70e67c340c2c4cc53c999aeddb522779eb24ab4",
+    "maps/grid_network_5_5/grid_network_5_5_config.json": "5a800dfd1570fd96e631b9a68b4da3272231a3ce9c88c1e43c560f9bba3bad3f",
+    "maps/ingolstadt_network_21/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/ingolstadt_network_21/build_file.py": "1f6f6c428c88c4f442c0e493fab858d82acd83ab7ccad046afc40a96c4df4f69",
+    "maps/ingolstadt_network_21/ingolstadt_network_21.net.xml": "d1b9a56e93ccc146e14811feb41783b7d02c907c0ef9c9016b7c6bf79489361b",
+    "maps/ingolstadt_network_21/ingolstadt_network_21.rou.xml": "3123d5dd37b9ac5cd0ef660b65aec394e6b0c73e65f67117e0895d3b2464b812",
+    "maps/ingolstadt_network_21/ingolstadt_network_21.sumocfg": "a038de64a7f9a91133cec2ebb9010acaac9eaaa435a2a8b276594ffa0dcc92cb",
+    "maps/ingolstadt_network_21/ingolstadt_network_21_config.json": "79ed4fa8758e2b16b8d4ba8cc20747bc172d6f77baf0d459dbe0e0e8aa7ec5a2",
+    "maps/ingolstadt_network_21/ingolstadt_network_e1.add.xml": "162386d6cba4fc905df0ebfc1025051f924741784e48f7256bbfa708ab9e93da",
+    "maps/ingolstadt_network_21/ingolstadt_network_e2.add.xml": "5527f6dbea616adfa6f1ec14e1fd605d3f205833dc8265d7d2ef468a3824d81e",
+    "maps/monaco_network_30/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/monaco_network_30/build_file.py": "bf8eecd934019f9f7582d3ec17c17d982953eaeb4e3b63e9aaa532620c47cfa1",
+    "maps/monaco_network_30/monaco_network_30.add.xml": "9c5aa4fa1809eb3dff296b07319bc6cdf2c68141055bf08e26609268ecc12664",
+    "maps/monaco_network_30/monaco_network_30.net.xml": "9588ade03cb99ebb5a9ab88a8bc872de67e6943afea79e6c90c40a2f6333caf8",
+    "maps/monaco_network_30/monaco_network_30.rou.xml": "f5e39ab4490174f2855392b9d498277dff320d145325c3c86fee6e7069250ede",
+    "maps/monaco_network_30/monaco_network_30.sumocfg": "0aef8b1d88f50486cf109050b8b8c0be863bf794b4090e73dacbe76964ecc48a",
+    "maps/monaco_network_30/monaco_network_30_config.json": "cdd18efdd364374e7f69ad38869f46296d0679f9205dcf0d44033147785cea81",
+    "maps/net_config_saver.py": "83c61a06e610eeb4579c06f40cec3883959f33c8151cc3bfc1f548c757895572",
+    "maps/net_simu_generator.py": "ad40eedbbb25ffc7241be9cbda78bc7a28beac6fbce38a072766ccc6e1640079",
+    "maps/randomTrips.py": "b445f0e77ec6667f90a2f4d9cfc1a7e46b90d3ae4a0ca9668baa10eefc02e6ce",
+    "maps/shaoxing_network_7/E1_add.xml": "b5bdedc57434966812c0d9547945dc4ed849d7c6529d76a145d8d8665497cf54",
+    "maps/shaoxing_network_7/E3_add.xml": "7c6d8f1326b60342c5135eb98540465678c9db52cc579da3ede5a1f764262556",
+    "maps/shaoxing_network_7/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/shaoxing_network_7/build_file.py": "f2d78ec1f509c3066f79377ad5fee1d974034287a3302439f68d86f5a3c64b87",
+    "maps/shaoxing_network_7/e2detectors.add.xml": "7da99c975e382e3f4bc2b46516623577d0f2f14563e6bb1721c3a4e6ebd81472",
+    "maps/shaoxing_network_7/fenglin_y2z_t.net.xml": "c99a25f4d694f6c2e961157a3ccddaf75895feac0081cc7a0a9e75cd911e7aaf",
+    "maps/shaoxing_network_7/fenglin_y2z_t.rou.xml": "d79616615111fd058df693a83bc815d90b94a144e0623d697852f529744a8194",
+    "maps/shaoxing_network_7/shaoxing_network_7.rou.xml": "d79616615111fd058df693a83bc815d90b94a144e0623d697852f529744a8194",
+    "maps/shaoxing_network_7/shaoxing_network_7.sumocfg": "dd9710ce02e92d5d57638fd63c9696f486c99e9233270c5f619fc33470241c91",
+    "maps/shaoxing_network_7/shaoxing_network_7_config.json": "cb3542cab6141f3de9c44fd6c07576254bb7dc4555d3970141db592e3387287e",
+    "maps/shenzhen_network_29/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/shenzhen_network_29/build.bat": "66997bc0a3ebf3e7adf4fcc992d41d8d296ce7e70c48f1525c0f6114471bb5c4",
+    "maps/shenzhen_network_29/build_file.py": "802e18b0aa7bb97f98ea112fe9cd061d5d13061f126cd1c038efd347721c8eda",
+    "maps/shenzhen_network_29/e1detectors.add.xml": "478ea2268c4c6472c4a9f34243e4331d267f0b0840d876a4ab8551216d2706f8",
+    "maps/shenzhen_network_29/e2detectors.add.xml": "de5fc738342b55a8d025ed08348ddc36523b8ddf54718b04859d9d9af51ba24e",
+    "maps/shenzhen_network_29/osm.bus.trips.xml": "b6dd4b348586b051349b0d93b1a760b8ee53844ff9df637d0f0d78bc3379726f",
+    "maps/shenzhen_network_29/osm.net.xml": "eb03dc72bdf32348f21bc9505786d132b196d7b7ed350b86f04ecb4acd86dfcd",
+    "maps/shenzhen_network_29/osm.netccfg": "83d06078a9653bc60cf2b2c79212d17793150a9dcf201f9975200b1cf03bb462",
+    "maps/shenzhen_network_29/osm.passenger.trips.xml": "1e75ceb6682e174fbde5c080ff0dcfae9d5c5e8daf2548e8013d6e99f09fddab",
+    "maps/shenzhen_network_29/osm.poly.xml": "2549a34d221298b7ca2d4cbc4054d83a5b83a4064600241aa631035e943e0ca0",
+    "maps/shenzhen_network_29/osm.polycfg": "d9cc0153d37ab295111894f7874083d3cafbdda150b772a722c3db55fe5d3d29",
+    "maps/shenzhen_network_29/osm.truck.trips.xml": "4e81bd70ffb4425e3d1cac23413d8e0f37b3ba4fd0989925659ea798306c2ea7",
+    "maps/shenzhen_network_29/osm.view.xml": "de3ae8e8769b9177bbd3be7f10076e322767b6b98450b60388723c3fd59fb459",
+    "maps/shenzhen_network_29/osm_bbox.osm.xml.gz": "962cd80af9be6b0edeb6afebef378eb5a6731622ba59122a3ef35d23ac567614",
+    "maps/shenzhen_network_29/osm_pt.rou.xml": "29e450d9af0551d19d5a76d81145a8adcf4b675fb3160b7b1978bd32af609c17",
+    "maps/shenzhen_network_29/osm_ptlines.xml": "b0cb8f0c6f4d6f59a40a873f0582deb276a6c10498f60e61dbba91a2feffa7a6",
+    "maps/shenzhen_network_29/osm_stops.add.xml": "3939b697b3efd56a38e5edc144084af76356f72571a6056a07ffcd18fc94f309",
+    "maps/shenzhen_network_29/run.bat": "3477f82c8510cd9143c011ecb1d2f565df426ebb419a78efbbe3af19f47be8af",
+    "maps/shenzhen_network_29/shenzhen_network_29.rou.xml": "1a7ddfe0024b0fc2b3e4dbe3070802df66c25e6a84e5d29b6725fb9737aa38d2",
+    "maps/shenzhen_network_29/shenzhen_network_29.sumocfg": "81967c563ca4cc38bd0225328690477116653cabaf8db41eb14b3f278f47046e",
+    "maps/shenzhen_network_29/shenzhen_network_29_config.json": "8c1d8a0ac3af655390ad540ec830ba1496357fc8d5058933209a8e9e1d7394f6",
+    "maps/shenzhen_network_29/stopinfos.xml": "20508225a361409b90714d2fd51e5cd06a433941fffccd48fd9789d8f33615a3",
+    "maps/shenzhen_network_29/trips.trips.xml": "f69169bf749eeb8f22b6f5254a0fe7ce859767fce1c6027649dda9b959f98472",
+    "maps/shenzhen_network_29/trips.trips.xml.errorlog": "d568f734d8c562d17b4b76714f5eb08acfee28309461f536fd004747525fbd9c",
+    "maps/shenzhen_network_29/vehroutes.xml": "c8902b308026b43c420ad430255074f44cbb4bee60c9ad605d35f7ab48b2e04e",
+    "maps/shenzhen_network_55/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "maps/shenzhen_network_55/build.bat": "66997bc0a3ebf3e7adf4fcc992d41d8d296ce7e70c48f1525c0f6114471bb5c4",
+    "maps/shenzhen_network_55/build_file.py": "598c3283192548cd0ae9a7a443213e49192c86959f9a54e8909aecb60b287a5b",
+    "maps/shenzhen_network_55/e1detectors.add.xml": "478ea2268c4c6472c4a9f34243e4331d267f0b0840d876a4ab8551216d2706f8",
+    "maps/shenzhen_network_55/e2detectors.add.xml": "de5fc738342b55a8d025ed08348ddc36523b8ddf54718b04859d9d9af51ba24e",
+    "maps/shenzhen_network_55/osm.bus.trips.xml": "b6dd4b348586b051349b0d93b1a760b8ee53844ff9df637d0f0d78bc3379726f",
+    "maps/shenzhen_network_55/osm.net.xml": "eb03dc72bdf32348f21bc9505786d132b196d7b7ed350b86f04ecb4acd86dfcd",
+    "maps/shenzhen_network_55/osm.netccfg": "83d06078a9653bc60cf2b2c79212d17793150a9dcf201f9975200b1cf03bb462",
+    "maps/shenzhen_network_55/osm.passenger.trips.xml": "1e75ceb6682e174fbde5c080ff0dcfae9d5c5e8daf2548e8013d6e99f09fddab",
+    "maps/shenzhen_network_55/osm.poly.xml": "2549a34d221298b7ca2d4cbc4054d83a5b83a4064600241aa631035e943e0ca0",
+    "maps/shenzhen_network_55/osm.polycfg": "d9cc0153d37ab295111894f7874083d3cafbdda150b772a722c3db55fe5d3d29",
+    "maps/shenzhen_network_55/osm.truck.trips.xml": "4e81bd70ffb4425e3d1cac23413d8e0f37b3ba4fd0989925659ea798306c2ea7",
+    "maps/shenzhen_network_55/osm.view.xml": "de3ae8e8769b9177bbd3be7f10076e322767b6b98450b60388723c3fd59fb459",
+    "maps/shenzhen_network_55/osm_bbox.osm.xml.gz": "962cd80af9be6b0edeb6afebef378eb5a6731622ba59122a3ef35d23ac567614",
+    "maps/shenzhen_network_55/osm_pt.rou.xml": "29e450d9af0551d19d5a76d81145a8adcf4b675fb3160b7b1978bd32af609c17",
+    "maps/shenzhen_network_55/osm_ptlines.xml": "b0cb8f0c6f4d6f59a40a873f0582deb276a6c10498f60e61dbba91a2feffa7a6",
+    "maps/shenzhen_network_55/osm_stops.add.xml": "3939b697b3efd56a38e5edc144084af76356f72571a6056a07ffcd18fc94f309",
+    "maps/shenzhen_network_55/run.bat": "3477f82c8510cd9143c011ecb1d2f565df426ebb419a78efbbe3af19f47be8af",
+    "maps/shenzhen_network_55/shenzhen_network_55.sumocfg": "81967c563ca4cc38bd0225328690477116653cabaf8db41eb14b3f278f47046e",
+    "maps/shenzhen_network_55/shenzhen_network_55_config.json": "37f952c0755e819f50c9f52bfdd7dc18d7dda053d80dcb6d94e19a2c98fd7f46",
+    "maps/shenzhen_network_55/stopinfos.xml": "20508225a361409b90714d2fd51e5cd06a433941fffccd48fd9789d8f33615a3",
+    "maps/shenzhen_network_55/trips.trips.xml": "f69169bf749eeb8f22b6f5254a0fe7ce859767fce1c6027649dda9b959f98472",
+    "maps/shenzhen_network_55/vehroutes.xml": "c8902b308026b43c420ad430255074f44cbb4bee60c9ad605d35f7ab48b2e04e",
+    "model_io.py": "01f5fbf8f784cc3daeb4a6bcfdedf24f589151625e4cebed670c50d7b0173de1",
+    "models/HeteroLight.py": "a0b05ab2abda4cc46b090fe115f936230ad66be626f86f9e02193cf1aa43fb23",
+    "models/Unicorn.py": "a64ae7ebbf0eeedb86a98e061888df1d2eba3020745b9a773b1a7e9fbea00946",
+    "parameters.py": "66cff959ad09aec271c385ab34f27597969a619e44c59876dbcfc38356fa7fe2",
+    "ppo_clipping.py": "667bb4bc9cbf4c05354fdf4c44d64958f63c77ff611aa81359a3234a831b5ce9",
+    "requirements.txt": "94ebaf522e5c435ed11919c98941cff8842b7c8b2f4529d0b0c41114ad06d683",
+    "run_paths.py": "bdcb9545ecad4f439c5d042a9e090b5f9f86d5bf2609dfc13879347224e17225",
+    "runner_heterolight.py": "1e56692d8a06e4d556e5385bad641f8cb7f95a6b3c649045fa7da09b4f9c2301",
+    "runner_unicorn.py": "f16c577059a1cc5e396b929d7d1cfdb9b9f63bebc2482414adf61b8ac0ef7a65",
+    "scripts/install_libsumo.py": "f86946c0284d089d3edbc480c6e85fd1a4c1c77b81c37c351e3bf4b9af9a5982",
+    "summarize_evaluation.py": "1dbf3e3d464933ca04c38c6175d8a8c5b19a48cedf1a7e7abdd149498645f119",
+    "training.py": "af621a53f9d68f7726c306d1d0540a66958ebfbead43edb582ff32f1bee6e0a2",
+    "training_scenarios.py": "56635c25c218be2739ea00f920b5553d7c78a1e9a5c932c01f2bd12cab7bd5b8",
+    "utils.py": "75be20fefe5151b1bb30f6d4f5db69603a8404bc8bee1edfb868ed8a72b05805",
+    "validation_runner.py": "74996bee3939ab81cfca600809032dfffc763ba1aa732c53f7a3d159874a7b1d"
+  },
+  "adapter_hashes": {
+    "common.py": "4480fc37fb459a06f376a3e2324007daf1cdd46ca23ecb95cddbe01a854b777a",
+    "vae_loss.py": "a14b4d58aef6196f1c056eddaa2cbb7c3268ecd7d4aab17ab3dd7ffffcc51c59",
+    "case_entry.py": "511770d2e96505230cea176de416f798af4e0575041a451c52574577d29dafe4",
+    "pilot.py": "1cf82bcc2aa6b6a598c2ae59c5c9755a655c73233124b9183b732f38aa125b9c",
+    "isr_probe.py": "44b9666a08ccee6aa3fcff785450d5a408c749fc221d883dae3c686cddb4f584",
+    "test_mechanism.py": "ed20e9b441141cfdfbdfa90b7d5f01264fb7085e52adb018ac177683419e4ae1",
+    "jepa.py": "2e9f52ba9b6825bee1cf0b3399f3785fdf07fe745b2b76fabcdbf365a4130c4b"
+  },
+  "traffic_seeds": {
+    "0": [
+      [
+        14033,
+        4487,
+        1955,
+        32708,
+        86246,
+        68182
+      ],
+      [
+        72271,
+        13245,
+        77622,
+        8482,
+        22871,
+        4820
+      ],
+      [
+        9617,
+        21958,
+        42063,
+        58579,
+        71939,
+        27086
+      ],
+      [
+        30132,
+        87069,
+        909,
+        41496,
+        1834,
+        9824
+      ],
+      [
+        80901,
+        72663,
+        72761,
+        57476,
+        71085,
+        58989
+      ],
+      [
+        10043,
+        20560,
+        61064,
+        21813,
+        66739,
+        58262
+      ],
+      [
+        55361,
+        31577,
+        85397,
+        32417,
+        31227,
+        34523
+      ],
+      [
+        90149,
+        99879,
+        84028,
+        13438,
+        88025,
+        57016
+      ],
+      [
+        31737,
+        29308,
+        55970,
+        83823,
+        7359,
+        22022
+      ],
+      [
+        23305,
+        92956,
+        45992,
+        4465,
+        9352,
+        79374
+      ],
+      [
+        99551,
+        66222,
+        23468,
+        90492,
+        96763,
+        50862
+      ],
+      [
+        25308,
+        4314,
+        8007,
+        10229,
+        30911,
+        1335
+      ],
+      [
+        10298,
+        45903,
+        4321,
+        47266,
+        56329,
+        44711
+      ],
+      [
+        96345,
+        84504,
+        70109,
+        94113,
+        49289,
+        44979
+      ],
+      [
+        49644,
+        99927,
+        50102,
+        19109,
+        35868,
+        6327
+      ],
+      [
+        94273,
+        36304,
+        28300,
+        78568,
+        85242,
+        20355
+      ],
+      [
+        69223,
+        45520,
+        99633,
+        53654,
+        7752,
+        34802
+      ],
+      [
+        98159,
+        21296,
+        66300,
+        12375,
+        34910,
+        49990
+      ],
+      [
+        30830,
+        75008,
+        25751,
+        94283,
+        3909,
+        45360
+      ],
+      [
+        71636,
+        68698,
+        71086,
+        9781,
+        94913,
+        36066
+      ],
+      [
+        65102,
+        18867,
+        54640,
+        81389,
+        41393,
+        17437
+      ],
+      [
+        78529,
+        45536,
+        87039,
+        20742,
+        15890,
+        26672
+      ],
+      [
+        30609,
+        17860,
+        97494,
+        63841,
+        13234,
+        80238
+      ],
+      [
+        91240,
+        63967,
+        55275,
+        48669,
+        76054,
+        32371
+      ],
+      [
+        11620,
+        42584,
+        48077,
+        28090,
+        84585,
+        68499
+      ],
+      [
+        55228,
+        71700,
+        88764,
+        85403,
+        87148,
+        98216
+      ],
+      [
+        49368,
+        37893,
+        77569,
+        18202,
+        41151,
+        12723
+      ],
+      [
+        50372,
+        38642,
+        35147,
+        61257,
+        30608,
+        3706
+      ],
+      [
+        84338,
+        16237,
+        516,
+        96456,
+        7790,
+        48065
+      ],
+      [
+        5487,
+        48874,
+        37581,
+        78775,
+        71417,
+        81286
+      ],
+      [
+        25933,
+        27287,
+        96880,
+        11557,
+        81226,
+        62899
+      ],
+      [
+        91304,
+        76519,
+        22638,
+        6138,
+        73818,
+        63658
+      ],
+      [
+        34658,
+        7458,
+        88032,
+        99651,
+        35720,
+        56634
+      ],
+      [
+        37595,
+        78553,
+        48722,
+        48984,
+        87883,
+        56964
+      ],
+      [
+        40021,
+        43283,
+        97989,
+        26444,
+        4213,
+        47474
+      ],
+      [
+        7297,
+        90780,
+        68006,
+        56149,
+        24610,
+        65944
+      ],
+      [
+        69235,
+        44532,
+        84078,
+        8705,
+        19818,
+        5731
+      ],
+      [
+        22504,
+        31417,
+        75196,
+        92069,
+        90907,
+        64476
+      ],
+      [
+        81617,
+        14973,
+        66618,
+        3396,
+        22239,
+        96004
+      ],
+      [
+        68621,
+        3895,
+        18874,
+        85056,
+        87822,
+        88013
+      ],
+      [
+        78329,
+        23220,
+        87574,
+        2137,
+        28636,
+        30129
+      ],
+      [
+        22304,
+        10760,
+        92538,
+        70043,
+        36020,
+        93744
+      ],
+      [
+        92518,
+        84988,
+        30236,
+        19754,
+        40826,
+        34717
+      ],
+      [
+        22743,
+        82580,
+        64158,
+        12921,
+        71311,
+        82115
+      ],
+      [
+        47432,
+        42606,
+        5172,
+        31721,
+        19712,
+        79442
+      ],
+      [
+        89438,
+        39165,
+        94319,
+        60460,
+        42718,
+        30520
+      ],
+      [
+        90584,
+        22516,
+        88896,
+        19976,
+        68274,
+        52786
+      ],
+      [
+        14390,
+        75744,
+        19319,
+        28438,
+        98210,
+        48647
+      ],
+      [
+        64299,
+        759,
+        80486,
+        57999,
+        68362,
+        41110
+      ],
+      [
+        13524,
+        57688,
+        81209,
+        23878,
+        10961,
+        42560
+      ],
+      [
+        75712,
+        16857,
+        74280,
+        78820,
+        60573,
+        11705
+      ],
+      [
+        2257,
+        86157,
+        86958,
+        96787,
+        71749,
+        17955
+      ],
+      [
+        65599,
+        13585,
+        32862,
+        33126,
+        66780,
+        46044
+      ],
+      [
+        40447,
+        69457,
+        33708,
+        9420,
+        26407,
+        59089
+      ],
+      [
+        30350,
+        44727,
+        16843,
+        92566,
+        70814,
+        67109
+      ],
+      [
+        94460,
+        78640,
+        58726,
+        74060,
+        39438,
+        5789
+      ],
+      [
+        16432,
+        50021,
+        85679,
+        12857,
+        65344,
+        77749
+      ],
+      [
+        47248,
+        31261,
+        60200,
+        94932,
+        30305,
+        42774
+      ],
+      [
+        19282,
+        13303,
+        35251,
+        39904,
+        39511,
+        83485
+      ],
+      [
+        90761,
+        42998,
+        11765,
+        98079,
+        53584,
+        14708
+      ],
+      [
+        60194,
+        73305,
+        15132,
+        56484,
+        64153,
+        91200
+      ],
+      [
+        2833,
+        4300,
+        50130,
+        62821,
+        88316,
+        45605
+      ],
+      [
+        87331,
+        77027,
+        89949,
+        48896,
+        35815,
+        63174
+      ],
+      [
+        78045,
+        96627,
+        94004,
+        59747,
+        58327,
+        81413
+      ],
+      [
+        46890,
+        2910,
+        7160,
+        26047,
+        27725,
+        77670
+      ],
+      [
+        27047,
+        19787,
+        3241,
+        21454,
+        89893,
+        29518
+      ],
+      [
+        51128,
+        34753,
+        42865,
+        62915,
+        19871,
+        86073
+      ],
+      [
+        39051,
+        36868,
+        8912,
+        71482,
+        48547,
+        11046
+      ],
+      [
+        71914,
+        51135,
+        40097,
+        74573,
+        91806,
+        40093
+      ],
+      [
+        73198,
+        61575,
+        15329,
+        86847,
+        79175,
+        99597
+      ],
+      [
+        23704,
+        44329,
+        9428,
+        27306,
+        48290,
+        10355
+      ],
+      [
+        72266,
+        43873,
+        310,
+        87761,
+        51085,
+        99654
+      ],
+      [
+        36712,
+        62107,
+        30137,
+        1915,
+        52114,
+        63575
+      ],
+      [
+        3133,
+        39053,
+        31700,
+        12568,
+        57944,
+        47105
+      ],
+      [
+        28080,
+        31753,
+        89841,
+        11788,
+        46224,
+        6805
+      ],
+      [
+        68853,
+        99465,
+        96067,
+        33999,
+        55227,
+        38311
+      ],
+      [
+        80666,
+        13371,
+        87794,
+        33069,
+        43106,
+        46566
+      ],
+      [
+        90946,
+        36536,
+        85355,
+        62247,
+        80462,
+        92486
+      ],
+      [
+        78667,
+        75743,
+        18802,
+        35145,
+        79785,
+        91570
+      ],
+      [
+        31544,
+        3272,
+        29984,
+        78399,
+        28574,
+        24825
+      ],
+      [
+        33001,
+        13335,
+        4834,
+        12443,
+        63592,
+        25502
+      ],
+      [
+        62240,
+        16354,
+        8695,
+        80697,
+        28063,
+        1831
+      ],
+      [
+        41599,
+        51068,
+        88237,
+        36726,
+        82032,
+        40986
+      ],
+      [
+        61042,
+        25900,
+        51389,
+        64224,
+        17528,
+        24292
+      ],
+      [
+        91764,
+        40969,
+        80183,
+        10176,
+        6373,
+        47179
+      ],
+      [
+        74146,
+        95366,
+        54259,
+        10903,
+        35056,
+        11150
+      ],
+      [
+        73686,
+        50726,
+        72800,
+        79545,
+        91595,
+        88372
+      ],
+      [
+        37046,
+        16545,
+        10818,
+        63318,
+        14747,
+        39373
+      ],
+      [
+        92686,
+        74763,
+        59818,
+        30634,
+        58739,
+        81034
+      ],
+      [
+        88128,
+        69256,
+        93328,
+        47577,
+        1041,
+        26790
+      ],
+      [
+        15686,
+        16983,
+        83294,
+        21588,
+        542,
+        64323
+      ],
+      [
+        1991,
+        46545,
+        54907,
+        32042,
+        42939,
+        11097
+      ],
+      [
+        52514,
+        54285,
+        96644,
+        31871,
+        45723,
+        44823
+      ],
+      [
+        34246,
+        58275,
+        68670,
+        25801,
+        26038,
+        8530
+      ],
+      [
+        18365,
+        1111,
+        28729,
+        76127,
+        68533,
+        81537
+      ],
+      [
+        26329,
+        15754,
+        88968,
+        71753,
+        85742,
+        67140
+      ],
+      [
+        90865,
+        79285,
+        6994,
+        52014,
+        11200,
+        16186
+      ],
+      [
+        55407,
+        58642,
+        88009,
+        44676,
+        1913,
+        88378
+      ],
+      [
+        88033,
+        96491,
+        9521,
+        74253,
+        51683,
+        88306
+      ],
+      [
+        87897,
+        27611,
+        49790,
+        10208,
+        7779,
+        72529
+      ],
+      [
+        57925,
+        94953,
+        91733,
+        62400,
+        52129,
+        87725
+      ],
+      [
+        86295,
+        74664,
+        67000,
+        26565,
+        64806,
+        38967
+      ],
+      [
+        53202,
+        844,
+        78569,
+        34586,
+        20567,
+        823
+      ],
+      [
+        213,
+        76627,
+        34553,
+        89280,
+        79013,
+        23622
+      ],
+      [
+        98739,
+        48363,
+        7225,
+        55874,
+        25158,
+        65636
+      ],
+      [
+        37972,
+        66491,
+        83006,
+        85182,
+        71823,
+        11378
+      ],
+      [
+        79734,
+        47604,
+        10008,
+        47993,
+        23964,
+        29931
+      ],
+      [
+        73189,
+        89261,
+        19617,
+        96104,
+        26288,
+        68297
+      ],
+      [
+        13566,
+        69134,
+        94308,
+        32028,
+        51745,
+        11593
+      ],
+      [
+        60408,
+        98205,
+        97213,
+        62782,
+        89494,
+        87170
+      ],
+      [
+        17297,
+        64224,
+        15195,
+        15467,
+        98593,
+        88095
+      ],
+      [
+        74955,
+        62272,
+        18065,
+        75869,
+        68786,
+        91117
+      ],
+      [
+        40853,
+        68690,
+        49746,
+        35181,
+        82648,
+        64664
+      ],
+      [
+        49872,
+        33882,
+        69993,
+        92164,
+        75643,
+        35124
+      ],
+      [
+        77560,
+        34790,
+        51875,
+        47754,
+        51058,
+        32368
+      ],
+      [
+        62951,
+        65321,
+        1458,
+        51392,
+        34851,
+        48004
+      ],
+      [
+        66526,
+        63675,
+        74473,
+        43908,
+        17713,
+        15658
+      ],
+      [
+        59188,
+        31208,
+        21431,
+        66487,
+        84865,
+        14448
+      ],
+      [
+        93778,
+        95092,
+        46967,
+        61841,
+        31917,
+        25294
+      ],
+      [
+        15056,
+        3179,
+        2042,
+        18474,
+        14189,
+        75278
+      ],
+      [
+        14749,
+        38102,
+        56256,
+        97259,
+        98493,
+        79390
+      ],
+      [
+        26630,
+        66278,
+        4335,
+        62476,
+        48578,
+        43829
+      ],
+      [
+        45791,
+        78650,
+        77226,
+        8664,
+        14153,
+        25060
+      ],
+      [
+        35691,
+        52339,
+        81229,
+        30281,
+        9524,
+        63036
+      ],
+      [
+        41857,
+        34455,
+        45668,
+        98727,
+        37271,
+        17771
+      ],
+      [
+        5107,
+        73187,
+        47691,
+        39242,
+        5163,
+        49760
+      ],
+      [
+        15930,
+        63674,
+        2119,
+        78484,
+        52445,
+        23211
+      ],
+      [
+        56328,
+        47471,
+        7236,
+        77889,
+        14229,
+        6372
+      ],
+      [
+        37352,
+        43235,
+        53634,
+        42252,
+        46819,
+        28072
+      ],
+      [
+        88556,
+        30086,
+        64588,
+        91189,
+        54303,
+        371
+      ],
+      [
+        54332,
+        9795,
+        49005,
+        54513,
+        38203,
+        49634
+      ],
+      [
+        60608,
+        9821,
+        71915,
+        5925,
+        7268,
+        2549
+      ],
+      [
+        46887,
+        7219,
+        11056,
+        76725,
+        68546,
+        1493
+      ],
+      [
+        39734,
+        2195,
+        1863,
+        70131,
+        74559,
+        64052
+      ],
+      [
+        86721,
+        87977,
+        63548,
+        55783,
+        37986,
+        3278
+      ],
+      [
+        18584,
+        5530,
+        49225,
+        48093,
+        38018,
+        12436
+      ],
+      [
+        35315,
+        81623,
+        33234,
+        39516,
+        73911,
+        20867
+      ],
+      [
+        26245,
+        82403,
+        86857,
+        41729,
+        33935,
+        44748
+      ],
+      [
+        96418,
+        153,
+        33510,
+        91387,
+        95580,
+        73753
+      ],
+      [
+        5519,
+        39271,
+        77342,
+        20661,
+        78697,
+        31832
+      ],
+      [
+        76065,
+        80340,
+        22271,
+        7956,
+        4300,
+        18073
+      ],
+      [
+        10337,
+        49,
+        66230,
+        82121,
+        2510,
+        65847
+      ],
+      [
+        92741,
+        35360,
+        56989,
+        43971,
+        8293,
+        61039
+      ],
+      [
+        81043,
+        54134,
+        67975,
+        23789,
+        55970,
+        7480
+      ],
+      [
+        75649,
+        34794,
+        66704,
+        21718,
+        6739,
+        22774
+      ],
+      [
+        90408,
+        97813,
+        64102,
+        79498,
+        10220,
+        42967
+      ],
+      [
+        1868,
+        39731,
+        12651,
+        19146,
+        85301,
+        58697
+      ],
+      [
+        49568,
+        86343,
+        10789,
+        77330,
+        99258,
+        33558
+      ],
+      [
+        48036,
+        53818,
+        5759,
+        95217,
+        20617,
+        81861
+      ],
+      [
+        54267,
+        78455,
+        26177,
+        27584,
+        35918,
+        80971
+      ],
+      [
+        53860,
+        53655,
+        31588,
+        15715,
+        84616,
+        29267
+      ],
+      [
+        7878,
+        64576,
+        58215,
+        81586,
+        48505,
+        3638
+      ],
+      [
+        26229,
+        56659,
+        17488,
+        69806,
+        53945,
+        72308
+      ],
+      [
+        72243,
+        5278,
+        75198,
+        40460,
+        35134,
+        12096
+      ],
+      [
+        72950,
+        77755,
+        13854,
+        47880,
+        49563,
+        13391
+      ],
+      [
+        95871,
+        52657,
+        10430,
+        9208,
+        18814,
+        49242
+      ],
+      [
+        27181,
+        39920,
+        45315,
+        84428,
+        69190,
+        90747
+      ],
+      [
+        97228,
+        42361,
+        35592,
+        61061,
+        71480,
+        51673
+      ],
+      [
+        59327,
+        77414,
+        4292,
+        66795,
+        1329,
+        66360
+      ],
+      [
+        78968,
+        16616,
+        12258,
+        2316,
+        98388,
+        46816
+      ],
+      [
+        25484,
+        71867,
+        51256,
+        46724,
+        67968,
+        46540
+      ],
+      [
+        26125,
+        76172,
+        92382,
+        2196,
+        77554,
+        85789
+      ],
+      [
+        94453,
+        74310,
+        83712,
+        32399,
+        98888,
+        85001
+      ],
+      [
+        29682,
+        26010,
+        43096,
+        6304,
+        4173,
+        80229
+      ],
+      [
+        20058,
+        82367,
+        1389,
+        21361,
+        39008,
+        10766
+      ],
+      [
+        84097,
+        735,
+        26660,
+        9386,
+        17914,
+        23974
+      ],
+      [
+        20134,
+        93895,
+        64781,
+        94409,
+        1207,
+        62190
+      ],
+      [
+        59775,
+        62476,
+        22371,
+        20347,
+        96864,
+        28875
+      ],
+      [
+        61503,
+        98554,
+        64884,
+        79016,
+        7543,
+        87691
+      ],
+      [
+        22827,
+        11852,
+        88627,
+        50175,
+        9226,
+        25135
+      ],
+      [
+        68940,
+        8048,
+        29886,
+        21135,
+        4479,
+        66649
+      ],
+      [
+        48788,
+        32660,
+        73217,
+        28830,
+        61445,
+        80559
+      ],
+      [
+        66605,
+        69843,
+        68678,
+        43047,
+        10060,
+        47295
+      ],
+      [
+        96055,
+        15603,
+        69555,
+        57782,
+        48643,
+        13405
+      ],
+      [
+        87218,
+        19740,
+        60180,
+        17682,
+        94655,
+        41119
+      ],
+      [
+        16528,
+        47459,
+        36538,
+        15237,
+        42646,
+        54226
+      ],
+      [
+        12144,
+        13945,
+        17002,
+        25254,
+        65162,
+        57184
+      ],
+      [
+        84511,
+        41166,
+        51871,
+        16208,
+        50327,
+        48756
+      ],
+      [
+        64374,
+        51419,
+        29793,
+        57096,
+        87269,
+        56846
+      ],
+      [
+        14250,
+        14718,
+        39946,
+        87466,
+        67685,
+        87823
+      ],
+      [
+        90980,
+        75685,
+        23254,
+        37431,
+        78628,
+        49586
+      ],
+      [
+        53114,
+        4616,
+        295,
+        80270,
+        70544,
+        50976
+      ],
+      [
+        64931,
+        6096,
+        99905,
+        33971,
+        40947,
+        39788
+      ],
+      [
+        31705,
+        70320,
+        77153,
+        12134,
+        59640,
+        12624
+      ],
+      [
+        86957,
+        44746,
+        3311,
+        47021,
+        6806,
+        94092
+      ],
+      [
+        11853,
+        24018,
+        16993,
+        47370,
+        21679,
+        12419
+      ],
+      [
+        5897,
+        50688,
+        1050,
+        21000,
+        13254,
+        14189
+      ],
+      [
+        39321,
+        17260,
+        88189,
+        14055,
+        49458,
+        86097
+      ],
+      [
+        78778,
+        90808,
+        1999,
+        87044,
+        7987,
+        75579
+      ],
+      [
+        29711,
+        46851,
+        82670,
+        30361,
+        39723,
+        23992
+      ],
+      [
+        13282,
+        24978,
+        92131,
+        80987,
+        12939,
+        75198
+      ],
+      [
+        82043,
+        57312,
+        51100,
+        70292,
+        73061,
+        29332
+      ],
+      [
+        36608,
+        2516,
+        9377,
+        26976,
+        82490,
+        87632
+      ],
+      [
+        43424,
+        25267,
+        23553,
+        87806,
+        70268,
+        85341
+      ],
+      [
+        78440,
+        88623,
+        14547,
+        2712,
+        71058,
+        50590
+      ],
+      [
+        92242,
+        68815,
+        27306,
+        38782,
+        69080,
+        43415
+      ],
+      [
+        20551,
+        7929,
+        46191,
+        32963,
+        18659,
+        19727
+      ],
+      [
+        6081,
+        56216,
+        41495,
+        86624,
+        95470,
+        64651
+      ],
+      [
+        28515,
+        64434,
+        7105,
+        76819,
+        91124,
+        73320
+      ],
+      [
+        76382,
+        31669,
+        29290,
+        31921,
+        14080,
+        56300
+      ]
+    ]
+  },
+  "reference_hashes": {
+    "/root/autodl-tmp/参考代码/ISR和VAE改进/dreamerv3-main/dreamerv3/rssm.py": "d6d50166914e94fb8bd17a5d5dbda9d42cdd37b85819bb1e9fff3a64d4ad2eb6",
+    "/root/autodl-tmp/参考代码/ISR和VAE改进/td_jepa-main/metamotivo/agents/td_jepa/agent.py": "86438a114119907bd3eb7573870d055d31bc143ce8cc55b01e6b82d7a7694250",
+    "/root/autodl-tmp/参考代码/ISR和VAE改进/ICLR-2026-td-jepa-latent-predictive-representations-for-zero-shot-reinforcement-learning-Paper-Conference.pdf": "8153e49f01785ed0834475e2aa2f6cae72b8bfdf801e43fa49c2a62dc46d7264",
+    "/root/autodl-tmp/参考代码/ISR和VAE改进/Mastering diverse control tasks through world models.pdf": "b34e999951cb5b8b84594f3936b1c395e9d51e563e0932273e9197cee66e37ef"
+  },
+  "cross": "https://arxiv.org/html/2603.24930v1",
+  "baseline": "Current corrected scalar Unicorn, fixed clipping, fixed entropy .002, original contrastive loss",
+  "scope": "J0 baseline; J1 calibrated KL + Free Nats; J2 original VAE + TD-inspired successor features; J3 both. Not full Dreamer/TD-JEPA.",
+  "primary_endpoint": "final model at equal completed updates; validation-selected best is secondary",
+  "calibration_uses_evaluation_scores": false,
+  "dependencies": {
+    "torch": "1.13.0+cu117",
+    "numpy": "1.24.2",
+    "PyYAML": "6.0",
+    "ray": "2.3.1",
+    "pandas": "1.5.3",
+    "tensorboard": "2.13.0",
+    "libsumo": "1.16.0"
+  },
+  "new_dependencies": []
+}

@@ -1,0 +1,34 @@
+# 2026-11-19: SUMO 1.16.0 official source installation
+# This is an installation record. The APT/source entries below are comments, not pip requirements.
+# SUMO source: https://sumo.dlr.de/releases/1.16.0/sumo-src-1.16.0.tar.gz
+# SUMO_HOME=/root/autodl-tmp/software/sumo-1.16.0
+# Built with system GCC/CMake, Release configuration, two parallel jobs.
+# Existing build-essential, cmake, wget and ca-certificates were reused.
+# Direct system dependencies added through APT:
+# apt: python3=3.10.6-1~22.04.1
+# apt: python3-setuptools=59.6.0-1.2ubuntu0.22.04.3
+# apt: libxerces-c-dev=3.2.3+debian-3ubuntu0.1
+# apt: libfox-1.6-dev=1.6.57-1build1
+# apt: libproj-dev=8.2.1-1
+# apt: libgdal-dev=3.4.1+dfsg-1build4
+# apt: libgl2ps-dev=1.4.2+dfsg1-2
+# APT also installed 117 indirect dependencies and updated 24 existing system packages.
+# No NVIDIA driver or CUDA package was installed or updated.
+# Full system package changes: /root/autodl-tmp/software/sumo-install-20261119_085543/system-package-changes.json
+# No Python package was added. Removed the incompatible prebuilt eclipse-sumo==1.16.0.
+# Existing Python versions retained: traci==1.16.0, sumolib==1.16.0, torch==1.13.0+cu117, numpy==1.24.2
+# Installation and validation records: /root/autodl-tmp/software/sumo-install-20261119_085543
+
+# 2026-11-19: selectable native SUMO backend and query cache
+# Checked CoLLMLight-master/.venv and Unicorn-main/.venv before installation.
+# Reused Unicorn PyYAML==6.0, setuptools==84.2.1, wheel==0.45.1,
+# traci==1.16.0, sumolib==1.16.0 and the existing system GCC/SUMO source build.
+# CoLLMLight already had PyYAML==6.0.3; neither environment had libsumo or SWIG.
+# New packages were installed ONLY in Unicorn-main/.venv; CoLLMLight was not modified.
+swig==4.2.1
+# libsumo is installed from a locally built wheel, not a prebuilt SUMO binary.
+# First install SWIG, then run scripts/install_libsumo.py with SUMO_HOME pointing
+# to the existing 1.16.0 source build; see SUMO_SETUP.md for complete commands.
+# Do not use this record to replace that native build with an unverified wheel.
+libsumo==1.16.0
+# Native build/verification log: /root/autodl-tmp/software/unicorn-libsumo-1.16.0

@@ -1,0 +1,88 @@
+stage: evaluate
+algorithm: Unicorn
+run_dir: /root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261128_001502_394968
+sumo:
+  BACKEND: libsumo
+  ALL_DATASETS:
+  - cologne_network_8
+  - ingolstadt_network_21
+  - arterial_network_4_4
+  - grid_network_4_4
+  - shaoxing_network_7
+  - shenzhen_network_29
+  NET_NAME: grid_network_5_5
+  CO_TRAIN: false
+  GUI: false
+  RANDOM_SEED: true
+  OBS_SHARING: false
+  REWARD_DETECTOR: true
+  REGIONAL_REWARD: true
+  MAX_DISTANCE: null
+  SEED: 1
+  MAX_SUMO_STEP: 3600
+  GREEN_DURATION: 15
+  YELLOW_DURATION: 5
+  TELEPORT_TIME: 300
+  END_TIME: 300
+  PERIOD: 2
+  MIN_DIS: 200
+  FRINGE_FACTOR: 3
+  PEAK_FLOW1: 1100
+  PEAK_FLOW2: 925
+  INIT_DENSITY: 0
+  FLOW: 325
+  SG_FLOW: 1100
+  NET_PATH: /root/autodl-tmp/Unicorn-main/maps/grid_network_5_5
+  CONFIG_PATH: /root/autodl-tmp/Unicorn-main/maps/grid_network_5_5/grid_network_5_5_config.json
+output_ild: false
+evaluation:
+  ALGORITHM: Unicorn
+  CHECKPOINT: train_outputs/Unicorn/Unicorn_20261127_144326_423813/models/best_model.pkl
+  NETWORK: grid_network_5_5
+  SEEDS:
+  - 1000
+  - 1100
+  - 1200
+  - 1300
+  - 1400
+  - 1500
+  - 1600
+  - 1700
+  - 1800
+  - 1900
+  POLICY_SEED: 21
+  MAX_STEPS: 3600
+checkpoint:
+  path: /root/autodl-tmp/Unicorn-main/train_outputs/Unicorn/Unicorn_20261127_144326_423813/models/best_model.pkl
+  sha256: 7f1cee16f499e934c6d4c87579cf57e5369e1bc4409e0a6e0000e0f14b1e0278
+model_source:
+  training_network: grid_network_5_5
+  completed_updates: 2000
+  schema:
+    algorithm: Unicorn
+    observation: V1
+    input_dim:
+    - 12
+    - 8
+    int_vec_dim: 55
+    max_phases: 5
+  selection:
+    rule: trex_inspired_validation_att_v1
+    metric: ATT
+    score: 368.1156836454601
+    validation_seeds:
+    - 21001
+    - 21002
+    - 21003
+    - 21004
+    - 21005
+    aggregation: equal weight per network mean over validation seeds
+  ppo:
+    variant: disppo
+    disppo:
+      num_quantiles: 17
+      gae_lambda: 0.95
+      huber_kappa: 1.0
+      initial_quantile_spacing: 0.1
+      value_clip: null
+    value_head: phase_sum_zero_mean_offsets

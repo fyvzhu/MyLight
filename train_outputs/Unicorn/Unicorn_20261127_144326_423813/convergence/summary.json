@@ -1,0 +1,146 @@
+{
+  "format_version": "trex_validation_convergence_v1",
+  "reference": "https://doi.org/10.1186/s12544-026-00841-1",
+  "method": "Frozen-policy validation ATT; trailing full windows, terminal reference mean and minimum stable update span",
+  "analysis_config": {
+    "smoothing_window": 3,
+    "final_window": 5,
+    "relative_tolerance": 0.05,
+    "minimum_stable_updates": 500
+  },
+  "metadata": {
+    "algorithm": "Unicorn",
+    "run_name": "Unicorn_20261127_144326_423813",
+    "training_seed": 0,
+    "training_mode": "single",
+    "networks": [
+      "grid_network_5_5"
+    ],
+    "worker_plan": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 6
+      }
+    ],
+    "completed_updates": 2500,
+    "budget_updates": 2500,
+    "validation_interval": 100,
+    "validation_seeds": [
+      21001,
+      21002,
+      21003,
+      21004,
+      21005
+    ],
+    "validation_policy_seed": 2026,
+    "validation_max_steps": 3600,
+    "training_status": "budget_exhausted",
+    "stop_reason": "max_episodes",
+    "ppo_variant": "disppo",
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "advanced_vae": false
+  },
+  "resolution_updates": 100,
+  "overall": {
+    "status": "converged",
+    "reason": "Tolerance band holds through the end of observation",
+    "estimated_convergence_update": 600,
+    "confirmation_update": 1100,
+    "analysis_end_update": 2500,
+    "validation_points": 25,
+    "invalid_points": 0,
+    "initial_reference_update": 300,
+    "initial_att": 480.4671613928722,
+    "final_reference_att": 384.4169200069606,
+    "final_smoothed_att": 388.83322231355334,
+    "best_smoothed_att": 377.72015674800787,
+    "best_smoothed_update": 1300,
+    "tolerance_band": [
+      365.19607400661255,
+      403.63776600730864
+    ],
+    "observed_stable_updates": 1900,
+    "CR": 0.0016666666666666668,
+    "FPD": 0.02942142580164033,
+    "smoothed_att": [
+      null,
+      null,
+      480.4671613928722,
+      452.67261427637527,
+      429.711162706687,
+      395.8350899749277,
+      388.039676692977,
+      380.85631056817925,
+      378.8723916021752,
+      378.30574270214674,
+      378.03663245491697,
+      378.0039815639121,
+      377.72015674800787,
+      385.1852072550728,
+      383.55757273073954,
+      385.75285256696515,
+      377.91205895542595,
+      378.15053706479006,
+      380.9026103157485,
+      379.73037187718484,
+      378.3952106375303,
+      377.8749727614077,
+      384.64105528490995,
+      392.3401390374017,
+      388.83322231355334
+    ]
+  },
+  "networks": {
+    "grid_network_5_5": {
+      "status": "converged",
+      "reason": "Tolerance band holds through the end of observation",
+      "estimated_convergence_update": 600,
+      "confirmation_update": 1100,
+      "analysis_end_update": 2500,
+      "validation_points": 25,
+      "invalid_points": 0,
+      "initial_reference_update": 300,
+      "initial_att": 480.4671613928722,
+      "final_reference_att": 384.4169200069606,
+      "final_smoothed_att": 388.83322231355334,
+      "best_smoothed_att": 377.72015674800787,
+      "best_smoothed_update": 1300,
+      "tolerance_band": [
+        365.19607400661255,
+        403.63776600730864
+      ],
+      "observed_stable_updates": 1900,
+      "CR": 0.0016666666666666668,
+      "FPD": 0.02942142580164033,
+      "smoothed_att": [
+        null,
+        null,
+        480.4671613928722,
+        452.67261427637527,
+        429.711162706687,
+        395.8350899749277,
+        388.039676692977,
+        380.85631056817925,
+        378.8723916021752,
+        378.30574270214674,
+        378.03663245491697,
+        378.0039815639121,
+        377.72015674800787,
+        385.1852072550728,
+        383.55757273073954,
+        385.75285256696515,
+        377.91205895542595,
+        378.15053706479006,
+        380.9026103157485,
+        379.73037187718484,
+        378.3952106375303,
+        377.8749727614077,
+        384.64105528490995,
+        392.3401390374017,
+        388.83322231355334
+      ]
+    }
+  },
+  "interpretation": "converged means empirical stability, which can also be suboptimal or degraded; inspect final ATT, CR sign and completion flow. Null is not zero. No automatic change to max_episodes or early stopping."
+}

@@ -1,0 +1,53 @@
+Training output: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887
+PPO clipping: fixed_clipping
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-25 21:43:15,488	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=409115)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=409115)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=409115)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=409115)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=409115)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=409115)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=409115)[0m 1 | Reward: -0.27904761904761904, Length: 8, Run Time: 0.33 s
+[Training] completed update 1/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=325.353s AWT=195.392s AQL=6.198veh/intersection completed=51
+[Paper metrics] seed=21001 Queue Length=0.901, Speed=2.988, Intersection Delay=24.685, Trip Completion Rate=0.085, Trip Time=325.353, Trip Delay=241.902
+0 || Episode Length: 40 || Episode Reward: -6.556190476190476 || Action Change: 0.746
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/update_00000001/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21002 ATT=304.625s AWT=172.982s AQL=5.853veh/intersection completed=56
+[Paper metrics] seed=21002 Queue Length=0.825, Speed=3.162, Intersection Delay=21.472, Trip Completion Rate=0.093, Trip Time=304.625, Trip Delay=223.056
+1 || Episode Length: 40 || Episode Reward: -5.689523809523807 || Action Change: 0.7700000000000001
+Evaluation metrics: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/update_00000001/data/metrics.json
+[Validation] update=1 valid=True ATT=314.9889705882353 best_update=1 reason=None
+[Checkpoint] committed update=1 -> /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/models/checkpoints/checkpoint_00000001.pkl
+[2m[36m(Runner pid=409115)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=409115)[0m Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=409115)[0m 2 | Reward: -0.2657142857142857, Length: 8, Run Time: 0.24 s
+[Training] completed update 2/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21001 ATT=323.640s AWT=195.560s AQL=6.208veh/intersection completed=50
+[Paper metrics] seed=21001 Queue Length=0.904, Speed=2.973, Intersection Delay=24.661, Trip Completion Rate=0.083, Trip Time=323.640, Trip Delay=241.369
+0 || Episode Length: 40 || Episode Reward: -6.535238095238097 || Action Change: 0.7449999999999999
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=21002 ATT=299.704s AWT=173.389s AQL=5.917veh/intersection completed=54
+[Paper metrics] seed=21002 Queue Length=0.825, Speed=3.083, Intersection Delay=21.715, Trip Completion Rate=0.090, Trip Time=299.704, Trip Delay=219.838
+1 || Episode Length: 40 || Episode Reward: -5.4314285714285715 || Action Change: 0.7630000000000001
+Evaluation metrics: /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/update_00000002/data/metrics.json
+[Validation] update=2 valid=True ATT=311.67185185185184 best_update=2 reason=None
+[Checkpoint] committed update=2 -> /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/models/checkpoints/checkpoint_00000002.pkl
+[Early stopping] update=2; consecutive validations without significant improvement=1; best_update=2
+[Training] finished (no_significant_validation_improvement); best update=2; see /tmp/unicorn-att-check-i_v1rbi7/controlled/train_outputs/HeteroLight/HeteroLight_20261125_214311_367887/validation/selection.json

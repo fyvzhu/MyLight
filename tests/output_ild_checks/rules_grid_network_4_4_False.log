@@ -1,0 +1,12 @@
+Evaluation output: /tmp/unicorn-ild-check-bbvmcphh/source/evaluate_outputs/MaxPressure/MaxPressure_20261126_131751_043026
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Random seeds: [1000]
+Generate Grid4x4 sumocfg file: /grid_network_4_4_0.sumocfg.
+[Metrics] seed=1000 ATT=N/A (no completed trips) AWT=N/A AQL=0.047veh/intersection completed=0
+[Paper metrics] seed=1000 Queue Length=0.003, Speed=9.651, Intersection Delay=0.300, Trip Completion Rate=0.000, Trip Time=N/A, Trip Delay=N/A
+0 || Episode Length: 4 || Episode Reward: -0.0015625 || Action Change: 0.0625
+Evaluation metrics: /tmp/unicorn-ild-check-bbvmcphh/source/evaluate_outputs/MaxPressure/MaxPressure_20261126_131751_043026/data/metrics.json
+Finish output the evaluation data!

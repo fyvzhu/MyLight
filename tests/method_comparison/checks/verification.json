@@ -1,0 +1,29 @@
+{
+  "selector_boundary_tests": 2,
+  "five_methods_real_six_worker_two_updates": true,
+  "paired_initialization_and_first_rollout": {
+    "59": {
+      "common_initial_weights": true,
+      "first_rollout_common_buffers": true
+    }
+  },
+  "available_endpoints_and_no_eligible_queue_paths_verified": true,
+  "method_switches_clocks_and_no_ild_verified": true,
+  "resume_model_adam_rng_ema_and_both_selectors_exact": true,
+  "completed_resume_repairs_missing_final_export": true,
+  "fixed_budget_intermediate_stage_resume_matches_continuous": true,
+  "earlier_stage_weights_and_evaluation_preserved": true,
+  "frozen_configuration_tamper_rejected": true,
+  "production_inputs_unchanged": true,
+  "performance_evidence": false,
+  "wall_seconds": 339.38331731408834,
+  "methods": [
+    "baseline",
+    "disppo",
+    "joint",
+    "kl2clip",
+    "aes"
+  ],
+  "default_pause_update": 100,
+  "fixed_budget_updates": 400
+}

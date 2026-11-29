@@ -1,0 +1,22 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Probe calibration] 1/3 traffic=32361 policy=2026
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/calibration/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=32361 ATT=341.839s AWT=161.785s AQL=8.394veh/intersection completed=3726
+[Paper metrics] seed=32361 Queue Length=1.120, Speed=5.033, Intersection Delay=35.164, Trip Completion Rate=1.035, Trip Time=341.839, Trip Delay=243.470
+0 || Episode Length: 240 || Episode Reward: -34.66857142857144 || Action Change: 0.5468333333333331
+[Probe result] ATT=341.839, completed=3726, running=0, pending=0
+[Probe calibration] 2/3 traffic=32362 policy=2026
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/calibration/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=32362 ATT=326.921s AWT=150.418s AQL=7.788veh/intersection completed=3726
+[Paper metrics] seed=32362 Queue Length=1.041, Speed=5.503, Intersection Delay=22.429, Trip Completion Rate=1.035, Trip Time=326.921, Trip Delay=230.341
+0 || Episode Length: 240 || Episode Reward: -32.69714285714286 || Action Change: 0.5000000000000006
+[Probe result] ATT=326.921, completed=3726, running=0, pending=0
+[Probe calibration] 3/3 traffic=32363 policy=2026
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/grid5x5_400/calibration/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=32363 ATT=387.226s AWT=199.311s AQL=10.318veh/intersection completed=3726
+[Paper metrics] seed=32363 Queue Length=1.377, Speed=5.150, Intersection Delay=21.134, Trip Completion Rate=1.035, Trip Time=387.226, Trip Delay=289.054
+0 || Episode Length: 240 || Episode Reward: -43.15047619047623 || Action Change: 0.5323333333333331
+[Probe result] ATT=387.226, completed=3726, running=0, pending=0

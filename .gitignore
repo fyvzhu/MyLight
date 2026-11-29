@@ -1,9 +1,50 @@
-/.idea
-*.pyc
-/README.md
-/tests/
-/0、2026_Unicorn_A_Universal_and_Collaborative_Reinforcement_Learning_Approach_Toward_Generalizable_Network-Wide_Traffic_Signal_Control.pdf
-/sumo_requirements.txt
-/md文档/
-/train_outputs/
-/evaluate_outputs/
+# Keep project documentation, dependency records and experiment artifacts.
+# These exceptions also override machine-local output-directory exclusions.
+!/README.md
+!/sumo_requirements.txt
+!/md文档/
+!/md文档/**
+!/tests/
+!/tests/**
+!/train_outputs/
+!/train_outputs/**
+!/evaluate_outputs/
+!/evaluate_outputs/**
+
+# Machine-local environments, editor settings, credentials and Python caches.
+/.idea/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+
+# Model weights and complete training/recovery checkpoints only.
+# Do not ignore all *.pt or *.pkl: these extensions may also contain data.
+model_*.pt
+model_*.pth
+model_*.pkl
+checkpoint_*.pt
+checkpoint_*.pth
+checkpoint_*.pkl
+recovery.pt
+sampling_weights.pth
+best_model.pkl
+best_model.pt
+best_model.pth
+best_att.pkl
+best_queue.pkl
+final.pkl
+policy.pkl
+updated_scalar.pkl
+input_model.pkl
+baseline.pkl
+disppo.pkl
+*.ckpt
+*.safetensors
+*.onnx
+
+# Oversized trajectory dataset; excluded from ordinary Git uploads.
+/tests/disppo_optimization/results/check_verified/trajectories.pt

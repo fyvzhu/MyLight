@@ -1,0 +1,10 @@
+Training output: /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114424_314115
+PPO clipping: fixed_clipping
+PPO variant: unicorn
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Resume] completed updates=2; continuing in the same directory
+[Convergence] insufficient_data; estimated update=None; see /tmp/unicorn-convergence-check-1gzhpgot/new/train_outputs/Unicorn/Unicorn_20261126_114424_314115/convergence/summary.json
+[Training] already finished (max_episodes); no updates or validation repeated

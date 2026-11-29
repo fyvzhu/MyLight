@@ -1,0 +1,53 @@
+stage: evaluate
+algorithm: MaxPressure
+run_dir: /root/autodl-tmp/Unicorn-main/evaluate_outputs/MaxPressure/MaxPressure_20261122_204445_262893
+sumo:
+  BACKEND: libsumo
+  ALL_DATASETS:
+  - cologne_network_8
+  - ingolstadt_network_21
+  - arterial_network_4_4
+  - grid_network_4_4
+  - shaoxing_network_7
+  - shenzhen_network_29
+  NET_NAME: grid_network_5_5
+  CO_TRAIN: false
+  GUI: false
+  RANDOM_SEED: true
+  OBS_SHARING: false
+  REWARD_DETECTOR: true
+  REGIONAL_REWARD: true
+  MAX_DISTANCE: null
+  SEED: 1
+  MAX_SUMO_STEP: 3600
+  GREEN_DURATION: 15
+  YELLOW_DURATION: 5
+  TELEPORT_TIME: 300
+  END_TIME: 300
+  PERIOD: 2
+  MIN_DIS: 200
+  FRINGE_FACTOR: 3
+  PEAK_FLOW1: 1100
+  PEAK_FLOW2: 925
+  INIT_DENSITY: 0
+  FLOW: 325
+  SG_FLOW: 1100
+  NET_PATH: /root/autodl-tmp/Unicorn-main/maps/grid_network_5_5
+  CONFIG_PATH: /root/autodl-tmp/Unicorn-main/maps/grid_network_5_5/grid_network_5_5_config.json
+evaluation:
+  ALGORITHM: MaxPressure
+  CHECKPOINT: null
+  NETWORK: grid_network_5_5
+  SEEDS:
+  - 1000
+  - 1100
+  - 1200
+  - 1300
+  - 1400
+  - 1500
+  - 1600
+  - 1700
+  - 1800
+  - 1900
+  POLICY_SEED: 21
+  MAX_STEPS: 3600

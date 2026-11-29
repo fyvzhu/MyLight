@@ -1,0 +1,31 @@
+{
+  "output": "/root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_check_20261128_134253_875754",
+  "identity": "0a2b65308ae13086d51317baf6e26daaa613abc0a8fd017efb2e2db7d9e2dc08",
+  "method": "baseline",
+  "checkpoint_sha256": "206366883a795ac884350cdbe70ced2535ce4d72603a083ecfd4d2ef9ab3b7f1",
+  "cases": [
+    {
+      "traffic_seed": 32363,
+      "latent_seed": 21,
+      "action_seed": 21
+    }
+  ],
+  "critic_seed": 190001,
+  "selfcheck": true,
+  "traffic_seeds": [
+    32363
+  ],
+  "latent_seeds": [
+    21,
+    121
+  ],
+  "action_seeds": [
+    21,
+    121
+  ],
+  "observation_seconds": 300,
+  "horizons": [
+    2,
+    4
+  ]
+}

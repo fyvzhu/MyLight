@@ -1,0 +1,12 @@
+Evaluation output: /tmp/unicorn-ild-check-bbvmcphh/source/evaluate_outputs/MaxPressure/MaxPressure_20261126_131754_720774
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Random seeds: [1000]
+Generate Monaco sumocfg file: /tmp/unicorn-ild-check-bbvmcphh/source/evaluate_outputs/MaxPressure/MaxPressure_20261126_131754_720774/simulation/worker_0/monaco_network_30/monaco_network_30_0.sumocfg.
+[Metrics] seed=1000 ATT=N/A (no completed trips) AWT=N/A AQL=0.062veh/intersection completed=0
+[Paper metrics] seed=1000 Queue Length=0.009, Speed=9.085, Intersection Delay=0.838, Trip Completion Rate=0.000, Trip Time=N/A, Trip Delay=N/A
+0 || Episode Length: 4 || Episode Reward: -0.008928571428571428 || Action Change: 0.03571428571428571
+Evaluation metrics: /tmp/unicorn-ild-check-bbvmcphh/source/evaluate_outputs/MaxPressure/MaxPressure_20261126_131754_720774/data/metrics.json
+Finish output the evaluation data!

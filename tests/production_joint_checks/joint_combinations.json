@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "unicorn",
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "unicorn",
+    "clipping": "fixed_clipping",
+    "aes": true,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "unicorn",
+    "clipping": "kl2clip",
+    "aes": false,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "unicorn",
+    "clipping": "kl2clip",
+    "aes": true,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "unicorn",
+    "clipping": "dppo_full_tv",
+    "aes": false,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "unicorn",
+    "clipping": "dppo_full_tv",
+    "aes": true,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "disppo",
+    "clipping": "fixed_clipping",
+    "aes": false,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "disppo",
+    "clipping": "fixed_clipping",
+    "aes": true,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "disppo",
+    "clipping": "kl2clip",
+    "aes": false,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "disppo",
+    "clipping": "kl2clip",
+    "aes": true,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "disppo",
+    "clipping": "dppo_full_tv",
+    "aes": false,
+    "finite_six_epoch_update": true
+  },
+  {
+    "variant": "disppo",
+    "clipping": "dppo_full_tv",
+    "aes": true,
+    "finite_six_epoch_update": true
+  }
+]

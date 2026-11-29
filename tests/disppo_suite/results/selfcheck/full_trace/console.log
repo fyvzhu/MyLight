@@ -1,0 +1,10 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Probe disppo] 1/1 traffic=1800 policy=21
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/selfcheck_v2/fixture_22d58trd/suite/full_trace/workspace/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=1800 ATT=397.147s AWT=203.811s AQL=10.648veh/intersection completed=3718
+[Paper metrics] seed=1800 Queue Length=1.406, Speed=4.565, Intersection Delay=22.079, Trip Completion Rate=1.033, Trip Time=397.147, Trip Delay=296.955
+0 || Episode Length: 240 || Episode Reward: -43.61523809523811 || Action Change: 0.5343333333333334
+[Probe result] ATT=397.147, completed=3718, running=8, pending=0

@@ -1,0 +1,676 @@
+{
+  "split": "test",
+  "calibrated_weights": {
+    "low": 1.26987052,
+    "high": 5.07948209
+  },
+  "aggregate": {
+    "final": {
+      "baseline": {
+        "ATT": {
+          "mean": 367.40277777777777,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.86111111111111,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.872,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8530333333333334,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.3014513010968356,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 26.108011265219286,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.12,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 270.81111111111113,
+          "training_seed_std": null
+        }
+      },
+      "disppo": {
+        "ATT": {
+          "mean": 365.1515151515151,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 216.75757575757575,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.968999999999999,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.870788888888889,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.1436944495137245,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 28.22592652487464,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.11,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 267.8727272727273,
+          "training_seed_std": null
+        }
+      },
+      "hybrid_low": {
+        "ATT": {
+          "mean": 367.40277777777777,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.86111111111111,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.872,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8530333333333334,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.3014513010968356,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 26.108011265219286,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.12,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 270.81111111111113,
+          "training_seed_std": null
+        }
+      },
+      "hybrid_high": {
+        "ATT": {
+          "mean": 367.40277777777777,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.86111111111111,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.872,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8530333333333334,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.3014513010968356,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 26.108011265219286,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.12,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 270.81111111111113,
+          "training_seed_std": null
+        }
+      }
+    },
+    "best_att": {
+      "baseline": {
+        "ATT": {
+          "mean": 365.6507936507937,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.984126984127,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.976,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8683666666666666,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.100983818364463,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 28.21797227135469,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.105,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 267.27015873015876,
+          "training_seed_std": null
+        }
+      },
+      "disppo": {
+        "ATT": {
+          "mean": 365.6507936507937,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.984126984127,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.976,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8683666666666666,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.100983818364463,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 28.21797227135469,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.105,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 267.27015873015876,
+          "training_seed_std": null
+        }
+      },
+      "hybrid_low": {
+        "ATT": {
+          "mean": 365.6507936507937,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.984126984127,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.976,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8683666666666666,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.100983818364463,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 28.21797227135469,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.105,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 267.27015873015876,
+          "training_seed_std": null
+        }
+      },
+      "hybrid_high": {
+        "ATT": {
+          "mean": 365.6507936507937,
+          "training_seed_std": null
+        },
+        "AWT": {
+          "mean": 217.984126984127,
+          "training_seed_std": null
+        },
+        "AQL": {
+          "mean": 5.976,
+          "training_seed_std": null
+        },
+        "Queue Length": {
+          "mean": 0.8683666666666666,
+          "training_seed_std": null
+        },
+        "Speed": {
+          "mean": 3.100983818364463,
+          "training_seed_std": null
+        },
+        "Intersection Delay": {
+          "mean": 28.21797227135469,
+          "training_seed_std": null
+        },
+        "Trip Completion Rate": {
+          "mean": 0.105,
+          "training_seed_std": null
+        },
+        "Trip Delay": {
+          "mean": 267.27015873015876,
+          "training_seed_std": null
+        }
+      }
+    },
+    "best_queue": {}
+  },
+  "runs": [
+    {
+      "method": "baseline",
+      "training_seed": 73,
+      "endpoint": "final",
+      "update": 2,
+      "ATT": 367.40277777777777,
+      "AWT": 217.86111111111111,
+      "AQL": 5.872,
+      "Queue Length": 0.8530333333333334,
+      "Speed": 3.3014513010968356,
+      "Intersection Delay": 26.108011265219286,
+      "Trip Completion Rate": 0.12,
+      "Trip Delay": 270.81111111111113
+    },
+    {
+      "method": "baseline",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "update": 1,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Delay": 267.27015873015876
+    },
+    {
+      "method": "disppo",
+      "training_seed": 73,
+      "endpoint": "final",
+      "update": 2,
+      "ATT": 365.1515151515151,
+      "AWT": 216.75757575757575,
+      "AQL": 5.968999999999999,
+      "Queue Length": 0.870788888888889,
+      "Speed": 3.1436944495137245,
+      "Intersection Delay": 28.22592652487464,
+      "Trip Completion Rate": 0.11,
+      "Trip Delay": 267.8727272727273
+    },
+    {
+      "method": "disppo",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "update": 1,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Delay": 267.27015873015876
+    },
+    {
+      "method": "hybrid_low",
+      "training_seed": 73,
+      "endpoint": "final",
+      "update": 2,
+      "ATT": 367.40277777777777,
+      "AWT": 217.86111111111111,
+      "AQL": 5.872,
+      "Queue Length": 0.8530333333333334,
+      "Speed": 3.3014513010968356,
+      "Intersection Delay": 26.108011265219286,
+      "Trip Completion Rate": 0.12,
+      "Trip Delay": 270.81111111111113
+    },
+    {
+      "method": "hybrid_low",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "update": 1,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Delay": 267.27015873015876
+    },
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "final",
+      "update": 2,
+      "ATT": 367.40277777777777,
+      "AWT": 217.86111111111111,
+      "AQL": 5.872,
+      "Queue Length": 0.8530333333333334,
+      "Speed": 3.3014513010968356,
+      "Intersection Delay": 26.108011265219286,
+      "Trip Completion Rate": 0.12,
+      "Trip Delay": 270.81111111111113
+    },
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "update": 1,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Delay": 267.27015873015876
+    }
+  ],
+  "paired_percent_changes": [
+    {
+      "method": "disppo",
+      "training_seed": 73,
+      "endpoint": "final",
+      "percent_change": {
+        "ATT": -0.6127505730575411,
+        "AWT": -0.5065315915755875,
+        "AQL": 1.6519073569482234,
+        "Queue Length": 2.08146093027497,
+        "Speed": -4.778409166014352,
+        "Intersection Delay": 8.112127875771268,
+        "Trip Completion Rate": -8.333333333333325,
+        "Trip Delay": -1.0850307531060865
+      }
+    },
+    {
+      "method": "disppo",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "percent_change": {
+        "ATT": 0.0,
+        "AWT": 0.0,
+        "AQL": 0.0,
+        "Queue Length": 0.0,
+        "Speed": 0.0,
+        "Intersection Delay": 0.0,
+        "Trip Completion Rate": 0.0,
+        "Trip Delay": 0.0
+      }
+    },
+    {
+      "method": "hybrid_low",
+      "training_seed": 73,
+      "endpoint": "final",
+      "percent_change": {
+        "ATT": 0.0,
+        "AWT": 0.0,
+        "AQL": 0.0,
+        "Queue Length": 0.0,
+        "Speed": 0.0,
+        "Intersection Delay": 0.0,
+        "Trip Completion Rate": 0.0,
+        "Trip Delay": 0.0
+      }
+    },
+    {
+      "method": "hybrid_low",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "percent_change": {
+        "ATT": 0.0,
+        "AWT": 0.0,
+        "AQL": 0.0,
+        "Queue Length": 0.0,
+        "Speed": 0.0,
+        "Intersection Delay": 0.0,
+        "Trip Completion Rate": 0.0,
+        "Trip Delay": 0.0
+      }
+    },
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "final",
+      "percent_change": {
+        "ATT": 0.0,
+        "AWT": 0.0,
+        "AQL": 0.0,
+        "Queue Length": 0.0,
+        "Speed": 0.0,
+        "Intersection Delay": 0.0,
+        "Trip Completion Rate": 0.0,
+        "Trip Delay": 0.0
+      }
+    },
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "percent_change": {
+        "ATT": 0.0,
+        "AWT": 0.0,
+        "AQL": 0.0,
+        "Queue Length": 0.0,
+        "Speed": 0.0,
+        "Intersection Delay": 0.0,
+        "Trip Completion Rate": 0.0,
+        "Trip Delay": 0.0
+      }
+    }
+  ],
+  "per_traffic_seed": [
+    {
+      "method": "baseline",
+      "training_seed": 73,
+      "endpoint": "final",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 72,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 367.40277777777777,
+      "AWT": 217.86111111111111,
+      "AQL": 5.872,
+      "Queue Length": 0.8530333333333334,
+      "Speed": 3.3014513010968356,
+      "Intersection Delay": 26.108011265219286,
+      "Trip Completion Rate": 0.12,
+      "Trip Time": 367.40277777777777,
+      "Trip Delay": 270.81111111111113
+    },
+    {
+      "method": "baseline",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 63,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Time": 365.6507936507937,
+      "Trip Delay": 267.27015873015876
+    },
+    {
+      "method": "disppo",
+      "training_seed": 73,
+      "endpoint": "final",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 66,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 365.1515151515151,
+      "AWT": 216.75757575757575,
+      "AQL": 5.968999999999999,
+      "Queue Length": 0.870788888888889,
+      "Speed": 3.1436944495137245,
+      "Intersection Delay": 28.22592652487464,
+      "Trip Completion Rate": 0.11,
+      "Trip Time": 365.1515151515151,
+      "Trip Delay": 267.8727272727273
+    },
+    {
+      "method": "disppo",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 63,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Time": 365.6507936507937,
+      "Trip Delay": 267.27015873015876
+    },
+    {
+      "method": "hybrid_low",
+      "training_seed": 73,
+      "endpoint": "final",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 72,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 367.40277777777777,
+      "AWT": 217.86111111111111,
+      "AQL": 5.872,
+      "Queue Length": 0.8530333333333334,
+      "Speed": 3.3014513010968356,
+      "Intersection Delay": 26.108011265219286,
+      "Trip Completion Rate": 0.12,
+      "Trip Time": 367.40277777777777,
+      "Trip Delay": 270.81111111111113
+    },
+    {
+      "method": "hybrid_low",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 63,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Time": 365.6507936507937,
+      "Trip Delay": 267.27015873015876
+    },
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "final",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 72,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 367.40277777777777,
+      "AWT": 217.86111111111111,
+      "AQL": 5.872,
+      "Queue Length": 0.8530333333333334,
+      "Speed": 3.3014513010968356,
+      "Intersection Delay": 26.108011265219286,
+      "Trip Completion Rate": 0.12,
+      "Trip Time": 367.40277777777777,
+      "Trip Delay": 270.81111111111113
+    },
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "best_att",
+      "episode": 0,
+      "seed": 72001,
+      "completed_vehicles": 63,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 365.6507936507937,
+      "AWT": 217.984126984127,
+      "AQL": 5.976,
+      "Queue Length": 0.8683666666666666,
+      "Speed": 3.100983818364463,
+      "Intersection Delay": 28.21797227135469,
+      "Trip Completion Rate": 0.105,
+      "Trip Time": 365.6507936507937,
+      "Trip Delay": 267.27015873015876
+    }
+  ],
+  "missing": [
+    {
+      "method": "baseline",
+      "seed": 73,
+      "endpoint": "best_queue"
+    },
+    {
+      "method": "disppo",
+      "seed": 73,
+      "endpoint": "best_queue"
+    },
+    {
+      "method": "hybrid_low",
+      "seed": 73,
+      "endpoint": "best_queue"
+    },
+    {
+      "method": "hybrid_high",
+      "seed": 73,
+      "endpoint": "best_queue"
+    }
+  ]
+}

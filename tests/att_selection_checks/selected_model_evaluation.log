@@ -1,0 +1,12 @@
+Evaluation output: /tmp/unicorn-att-check-i_v1rbi7/single/evaluate_outputs/Unicorn/Unicorn_20261125_214201_746075
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Random seeds: [51001]
+Generate Grid 5x5 sumocfg file: /tmp/unicorn-att-check-i_v1rbi7/single/evaluate_outputs/Unicorn/Unicorn_20261125_214201_746075/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=51001 ATT=379.618s AWT=232.491s AQL=6.465veh/intersection completed=55
+[Paper metrics] seed=51001 Queue Length=0.945, Speed=2.940, Intersection Delay=23.760, Trip Completion Rate=0.092, Trip Time=379.618, Trip Delay=292.718
+0 || Episode Length: 40 || Episode Reward: -6.171428571428573 || Action Change: 0.8050000000000003
+Evaluation metrics: /tmp/unicorn-att-check-i_v1rbi7/single/evaluate_outputs/Unicorn/Unicorn_20261125_214201_746075/data/metrics.json
+Finish output the evaluation data!

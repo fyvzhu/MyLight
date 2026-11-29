@@ -1,0 +1,26 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Trial] 1/1 baseline_1400_21_21_legacy
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/disppo_suite/results/risk_legacy_1400_v1/workspace/baseline/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Progress] baseline_1400_21_21_legacy simulation=300/4800s decisions=20
+[Progress] baseline_1400_21_21_legacy simulation=600/4800s decisions=40
+[Progress] baseline_1400_21_21_legacy simulation=900/4800s decisions=60
+[Progress] baseline_1400_21_21_legacy simulation=1200/4800s decisions=80
+[Progress] baseline_1400_21_21_legacy simulation=1500/4800s decisions=100
+[Progress] baseline_1400_21_21_legacy simulation=1800/4800s decisions=120
+[Progress] baseline_1400_21_21_legacy simulation=2100/4800s decisions=140
+[Progress] baseline_1400_21_21_legacy simulation=2400/4800s decisions=160
+[Progress] baseline_1400_21_21_legacy simulation=2700/4800s decisions=180
+[Progress] baseline_1400_21_21_legacy simulation=3000/4800s decisions=200
+[Progress] baseline_1400_21_21_legacy simulation=3300/4800s decisions=220
+[Progress] baseline_1400_21_21_legacy simulation=3600/4800s decisions=240
+[Progress] baseline_1400_21_21_legacy simulation=3900/4800s decisions=260
+[Progress] baseline_1400_21_21_legacy simulation=4200/4800s decisions=280
+[Progress] baseline_1400_21_21_legacy simulation=4500/4800s decisions=300
+[Progress] baseline_1400_21_21_legacy simulation=4800/4800s decisions=320
+[Metrics] seed=1400 ATT=333.409s AWT=152.269s AQL=6.072veh/intersection completed=3726
+[Paper metrics] seed=1400 Queue Length=0.791, Speed=3.859, Intersection Delay=11.820, Trip Completion Rate=0.776, Trip Time=333.409, Trip Delay=235.704
+0 || Episode Length: 320 || Episode Reward: -35.42857142857144 || Action Change: 0.40162500000000145
+[Saved] baseline_1400_21_21_legacy 23.1s

@@ -1,0 +1,1037 @@
+Training output: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train
+PPO clipping: fixed_clipping
+PPO variant: unicorn
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Advanced VAE: {'actor_kl_beta': 0.05337935120662157, 'critic_kl_beta': 0.05419863990588785, 'free_nats': 0.1, 'latent_dim': 32, 'td_discount': 0.9, 'ema_decay': 0.99, 'loss_coefficient': 0.001, 'variance_coefficient': 1.0, 'covariance_coefficient': 0.01, 'initialization_seed': 9017, 'log_interval': 50}
+[Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-27 14:25:32,273	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=816313)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=816313)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=816313)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=816313)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=816312)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=816312)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=816312)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=816312)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=816317)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=816317)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=816317)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=816317)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=816316)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=816316)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=816316)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=816316)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=816314)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=816314)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=816314)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=816314)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[2m[36m(Runner pid=816315)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=816315)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=816315)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=816315)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816316)[0m 1 | Reward: -126.0314285714286, Length: 240, Run Time: 16.19 s
+[2m[36m(Runner pid=816314)[0m 1 | Reward: -122.74095238095231, Length: 240, Run Time: 16.97 s
+[2m[36m(Runner pid=816315)[0m 1 | Reward: -124.0028571428571, Length: 240, Run Time: 17.38 s
+[2m[36m(Runner pid=816312)[0m 1 | Reward: -127.33333333333337, Length: 240, Run Time: 17.61 s
+[2m[36m(Runner pid=816317)[0m 1 | Reward: -128.46095238095234, Length: 240, Run Time: 17.77 s
+[2m[36m(Runner pid=816313)[0m 1 | Reward: -132.99142857142854, Length: 240, Run Time: 18.43 s
+[Training] completed update 1/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816314)[0m 2 | Reward: -117.91047619047622, Length: 240, Run Time: 14.28 s
+[2m[36m(Runner pid=816313)[0m 2 | Reward: -136.55523809523805, Length: 240, Run Time: 15.04 s
+[2m[36m(Runner pid=816317)[0m 2 | Reward: -124.05999999999997, Length: 240, Run Time: 15.44 s
+[2m[36m(Runner pid=816315)[0m 2 | Reward: -125.63238095238096, Length: 240, Run Time: 15.83 s
+[2m[36m(Runner pid=816316)[0m 2 | Reward: -130.45714285714283, Length: 240, Run Time: 15.94 s
+[2m[36m(Runner pid=816312)[0m 2 | Reward: -124.51047619047617, Length: 240, Run Time: 16.13 s
+[Training] completed update 2/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 3 | Reward: -128.8552380952381, Length: 240, Run Time: 16.08 s
+[2m[36m(Runner pid=816314)[0m 3 | Reward: -118.17428571428572, Length: 240, Run Time: 16.96 s
+[2m[36m(Runner pid=816317)[0m 3 | Reward: -125.07904761904761, Length: 240, Run Time: 17.57 s
+[2m[36m(Runner pid=816316)[0m 3 | Reward: -125.70190476190471, Length: 240, Run Time: 17.94 s
+[2m[36m(Runner pid=816312)[0m 3 | Reward: -127.70190476190487, Length: 240, Run Time: 18.07 s
+[2m[36m(Runner pid=816315)[0m 3 | Reward: -130.6076190476191, Length: 240, Run Time: 18.53 s
+[Training] completed update 3/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 4 | Reward: -131.85714285714286, Length: 240, Run Time: 15.09 s
+[2m[36m(Runner pid=816317)[0m 4 | Reward: -128.19904761904755, Length: 240, Run Time: 16.19 s
+[2m[36m(Runner pid=816314)[0m 4 | Reward: -130.64952380952386, Length: 240, Run Time: 16.32 s
+[2m[36m(Runner pid=816312)[0m 4 | Reward: -132.28380952380945, Length: 240, Run Time: 17.20 s
+[2m[36m(Runner pid=816316)[0m 4 | Reward: -134.73904761904765, Length: 240, Run Time: 17.53 s
+[2m[36m(Runner pid=816315)[0m 4 | Reward: -136.01523809523815, Length: 240, Run Time: 17.82 s
+[Training] completed update 4/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 5 | Reward: -132.53047619047618, Length: 240, Run Time: 15.78 s
+[2m[36m(Runner pid=816316)[0m 5 | Reward: -120.57142857142863, Length: 240, Run Time: 16.84 s
+[2m[36m(Runner pid=816315)[0m 5 | Reward: -122.42857142857136, Length: 240, Run Time: 16.84 s
+[2m[36m(Runner pid=816312)[0m 5 | Reward: -125.25619047619047, Length: 240, Run Time: 17.25 s
+[2m[36m(Runner pid=816314)[0m 5 | Reward: -130.96190476190478, Length: 240, Run Time: 17.74 s
+[2m[36m(Runner pid=816317)[0m 5 | Reward: -139.34571428571428, Length: 240, Run Time: 18.94 s
+[Training] completed update 5/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 6 | Reward: -137.09904761904758, Length: 240, Run Time: 15.58 s
+[2m[36m(Runner pid=816312)[0m 6 | Reward: -123.15428571428569, Length: 240, Run Time: 16.47 s
+[2m[36m(Runner pid=816316)[0m 6 | Reward: -140.40285714285707, Length: 240, Run Time: 18.71 s
+[2m[36m(Runner pid=816317)[0m 6 | Reward: -139.13714285714283, Length: 240, Run Time: 19.18 s
+[2m[36m(Runner pid=816315)[0m 6 | Reward: -137.33333333333331, Length: 240, Run Time: 19.50 s
+[2m[36m(Runner pid=816314)[0m 6 | Reward: -141.50476190476186, Length: 240, Run Time: 19.58 s
+[Training] completed update 6/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 7 | Reward: -128.51428571428568, Length: 240, Run Time: 13.48 s
+[2m[36m(Runner pid=816314)[0m 7 | Reward: -129.69523809523812, Length: 240, Run Time: 16.50 s
+[2m[36m(Runner pid=816312)[0m 7 | Reward: -127.60666666666667, Length: 240, Run Time: 16.67 s
+[2m[36m(Runner pid=816315)[0m 7 | Reward: -131.64095238095237, Length: 240, Run Time: 16.96 s
+[2m[36m(Runner pid=816317)[0m 7 | Reward: -132.60761904761904, Length: 240, Run Time: 17.26 s
+[2m[36m(Runner pid=816316)[0m 7 | Reward: -131.77047619047616, Length: 240, Run Time: 17.36 s
+[Training] completed update 7/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 8 | Reward: -131.2809523809524, Length: 240, Run Time: 14.74 s
+[2m[36m(Runner pid=816316)[0m 8 | Reward: -125.68476190476194, Length: 240, Run Time: 17.33 s
+[2m[36m(Runner pid=816317)[0m 8 | Reward: -133.1152380952381, Length: 240, Run Time: 17.74 s
+[2m[36m(Runner pid=816314)[0m 8 | Reward: -131.0723809523809, Length: 240, Run Time: 17.89 s
+[2m[36m(Runner pid=816315)[0m 8 | Reward: -134.80571428571423, Length: 240, Run Time: 18.10 s
+[2m[36m(Runner pid=816312)[0m 8 | Reward: -136.33047619047622, Length: 240, Run Time: 19.18 s
+[Training] completed update 8/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 9 | Reward: -135.0133333333333, Length: 240, Run Time: 13.81 s
+[2m[36m(Runner pid=816314)[0m 9 | Reward: -126.50095238095234, Length: 240, Run Time: 16.68 s
+[2m[36m(Runner pid=816317)[0m 9 | Reward: -124.70952380952389, Length: 240, Run Time: 17.01 s
+[2m[36m(Runner pid=816315)[0m 9 | Reward: -129.70095238095237, Length: 240, Run Time: 17.43 s
+[2m[36m(Runner pid=816316)[0m 9 | Reward: -138.89428571428581, Length: 240, Run Time: 18.71 s
+[2m[36m(Runner pid=816312)[0m 9 | Reward: -139.56666666666675, Length: 240, Run Time: 19.03 s
+[Training] completed update 9/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 10 | Reward: -126.97523809523811, Length: 240, Run Time: 16.29 s
+[2m[36m(Runner pid=816312)[0m 10 | Reward: -125.32571428571431, Length: 240, Run Time: 17.56 s
+[2m[36m(Runner pid=816315)[0m 10 | Reward: -126.23428571428566, Length: 240, Run Time: 18.21 s
+[2m[36m(Runner pid=816317)[0m 10 | Reward: -132.92571428571432, Length: 240, Run Time: 18.93 s
+[2m[36m(Runner pid=816314)[0m 10 | Reward: -137.68857142857144, Length: 240, Run Time: 19.35 s
+[2m[36m(Runner pid=816316)[0m 10 | Reward: -136.14285714285717, Length: 240, Run Time: 20.26 s
+[Training] completed update 10/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 11 | Reward: -128.25523809523807, Length: 240, Run Time: 15.05 s
+[2m[36m(Runner pid=816315)[0m 11 | Reward: -125.94571428571433, Length: 240, Run Time: 15.37 s
+[2m[36m(Runner pid=816314)[0m 11 | Reward: -124.60952380952386, Length: 240, Run Time: 15.75 s
+[2m[36m(Runner pid=816316)[0m 11 | Reward: -127.93999999999998, Length: 240, Run Time: 15.98 s
+[2m[36m(Runner pid=816317)[0m 11 | Reward: -120.31999999999996, Length: 240, Run Time: 16.07 s
+[2m[36m(Runner pid=816312)[0m 11 | Reward: -126.45714285714284, Length: 240, Run Time: 16.13 s
+[Training] completed update 11/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 12 | Reward: -127.43904761904757, Length: 240, Run Time: 16.17 s
+[2m[36m(Runner pid=816314)[0m 12 | Reward: -125.56190476190477, Length: 240, Run Time: 17.70 s
+[2m[36m(Runner pid=816316)[0m 12 | Reward: -134.01523809523803, Length: 240, Run Time: 18.38 s
+[2m[36m(Runner pid=816312)[0m 12 | Reward: -127.1933333333333, Length: 240, Run Time: 18.63 s
+[2m[36m(Runner pid=816317)[0m 12 | Reward: -135.34952380952373, Length: 240, Run Time: 18.85 s
+[2m[36m(Runner pid=816315)[0m 12 | Reward: -137.0942857142857, Length: 240, Run Time: 19.42 s
+[Training] completed update 12/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 13 | Reward: -134.83047619047613, Length: 240, Run Time: 16.02 s
+[2m[36m(Runner pid=816316)[0m 13 | Reward: -116.87714285714283, Length: 240, Run Time: 15.95 s
+[2m[36m(Runner pid=816317)[0m 13 | Reward: -127.39904761904768, Length: 240, Run Time: 16.66 s
+[2m[36m(Runner pid=816315)[0m 13 | Reward: -123.4971428571429, Length: 240, Run Time: 16.77 s
+[2m[36m(Runner pid=816314)[0m 13 | Reward: -128.73523809523812, Length: 240, Run Time: 17.08 s
+[2m[36m(Runner pid=816312)[0m 13 | Reward: -131.64000000000001, Length: 240, Run Time: 17.75 s
+[Training] completed update 13/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 14 | Reward: -129.60000000000002, Length: 240, Run Time: 14.68 s
+[2m[36m(Runner pid=816312)[0m 14 | Reward: -127.7352380952381, Length: 240, Run Time: 16.58 s
+[2m[36m(Runner pid=816315)[0m 14 | Reward: -125.58666666666676, Length: 240, Run Time: 16.86 s
+[2m[36m(Runner pid=816316)[0m 14 | Reward: -123.91238095238087, Length: 240, Run Time: 17.17 s
+[2m[36m(Runner pid=816314)[0m 14 | Reward: -133.30190476190478, Length: 240, Run Time: 17.64 s
+[2m[36m(Runner pid=816317)[0m 14 | Reward: -133.467619047619, Length: 240, Run Time: 18.01 s
+[Training] completed update 14/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816315)[0m 15 | Reward: -112.49142857142857, Length: 240, Run Time: 16.78 s
+[2m[36m(Runner pid=816313)[0m 15 | Reward: -132.33809523809524, Length: 240, Run Time: 17.23 s
+[2m[36m(Runner pid=816312)[0m 15 | Reward: -123.14666666666665, Length: 240, Run Time: 18.53 s
+[2m[36m(Runner pid=816314)[0m 15 | Reward: -136.15142857142862, Length: 240, Run Time: 18.90 s
+[2m[36m(Runner pid=816316)[0m 15 | Reward: -134.28095238095247, Length: 240, Run Time: 19.41 s
+[2m[36m(Runner pid=816317)[0m 15 | Reward: -137.57904761904754, Length: 240, Run Time: 19.58 s
+[Training] completed update 15/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816316)[0m 16 | Reward: -123.54666666666668, Length: 240, Run Time: 15.36 s
+[2m[36m(Runner pid=816313)[0m 16 | Reward: -131.1047619047619, Length: 240, Run Time: 15.70 s
+[2m[36m(Runner pid=816317)[0m 16 | Reward: -130.45714285714277, Length: 240, Run Time: 15.96 s
+[2m[36m(Runner pid=816314)[0m 16 | Reward: -132.37142857142857, Length: 240, Run Time: 16.38 s
+[2m[36m(Runner pid=816312)[0m 16 | Reward: -132.03523809523807, Length: 240, Run Time: 16.55 s
+[2m[36m(Runner pid=816315)[0m 16 | Reward: -129.73047619047614, Length: 240, Run Time: 16.73 s
+[Training] completed update 16/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 17 | Reward: -132.91714285714286, Length: 240, Run Time: 17.20 s
+[2m[36m(Runner pid=816317)[0m 17 | Reward: -112.94380952380955, Length: 240, Run Time: 17.18 s
+[2m[36m(Runner pid=816315)[0m 17 | Reward: -123.07428571428571, Length: 240, Run Time: 17.43 s
+[2m[36m(Runner pid=816314)[0m 17 | Reward: -132.0942857142857, Length: 240, Run Time: 17.81 s
+[2m[36m(Runner pid=816316)[0m 17 | Reward: -133.18, Length: 240, Run Time: 18.42 s
+[2m[36m(Runner pid=816312)[0m 17 | Reward: -131.5609523809523, Length: 240, Run Time: 19.31 s
+[Training] completed update 17/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 18 | Reward: -128.21047619047624, Length: 240, Run Time: 17.04 s
+[2m[36m(Runner pid=816316)[0m 18 | Reward: -124.71714285714289, Length: 240, Run Time: 17.34 s
+[2m[36m(Runner pid=816317)[0m 18 | Reward: -121.90476190476188, Length: 240, Run Time: 17.68 s
+[2m[36m(Runner pid=816315)[0m 18 | Reward: -126.14000000000009, Length: 240, Run Time: 17.83 s
+[2m[36m(Runner pid=816314)[0m 18 | Reward: -128.0590476190476, Length: 240, Run Time: 18.09 s
+[2m[36m(Runner pid=816312)[0m 18 | Reward: -120.5314285714285, Length: 240, Run Time: 19.58 s
+[Training] completed update 18/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 19 | Reward: -119.62571428571434, Length: 240, Run Time: 14.15 s
+[2m[36m(Runner pid=816317)[0m 19 | Reward: -116.52476190476187, Length: 240, Run Time: 15.39 s
+[2m[36m(Runner pid=816315)[0m 19 | Reward: -116.28285714285714, Length: 240, Run Time: 15.76 s
+[2m[36m(Runner pid=816316)[0m 19 | Reward: -118.68666666666665, Length: 240, Run Time: 16.00 s
+[2m[36m(Runner pid=816314)[0m 19 | Reward: -123.37809523809523, Length: 240, Run Time: 16.59 s
+[2m[36m(Runner pid=816312)[0m 19 | Reward: -121.23238095238096, Length: 240, Run Time: 18.12 s
+[Training] completed update 19/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 20 | Reward: -120.30476190476193, Length: 240, Run Time: 16.75 s
+[2m[36m(Runner pid=816315)[0m 20 | Reward: -122.06571428571432, Length: 240, Run Time: 18.39 s
+[2m[36m(Runner pid=816317)[0m 20 | Reward: -126.46476190476189, Length: 240, Run Time: 18.54 s
+[2m[36m(Runner pid=816314)[0m 20 | Reward: -128.40190476190466, Length: 240, Run Time: 18.93 s
+[2m[36m(Runner pid=816316)[0m 20 | Reward: -127.80285714285715, Length: 240, Run Time: 19.20 s
+[2m[36m(Runner pid=816312)[0m 20 | Reward: -115.27047619047616, Length: 240, Run Time: 19.65 s
+[Training] completed update 20/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 21 | Reward: -115.90190476190475, Length: 240, Run Time: 13.90 s
+[2m[36m(Runner pid=816316)[0m 21 | Reward: -122.10380952380947, Length: 240, Run Time: 16.56 s
+[2m[36m(Runner pid=816317)[0m 21 | Reward: -126.64000000000004, Length: 240, Run Time: 16.59 s
+[2m[36m(Runner pid=816314)[0m 21 | Reward: -124.7819047619047, Length: 240, Run Time: 17.29 s
+[2m[36m(Runner pid=816315)[0m 21 | Reward: -128.54190476190487, Length: 240, Run Time: 17.35 s
+[2m[36m(Runner pid=816312)[0m 21 | Reward: -115.61714285714282, Length: 240, Run Time: 18.16 s
+[Training] completed update 21/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816315)[0m 22 | Reward: -110.19904761904766, Length: 240, Run Time: 15.02 s
+[2m[36m(Runner pid=816317)[0m 22 | Reward: -118.06000000000003, Length: 240, Run Time: 15.21 s
+[2m[36m(Runner pid=816313)[0m 22 | Reward: -127.31523809523807, Length: 240, Run Time: 15.50 s
+[2m[36m(Runner pid=816316)[0m 22 | Reward: -118.19809523809518, Length: 240, Run Time: 15.85 s
+[2m[36m(Runner pid=816312)[0m 22 | Reward: -109.27523809523812, Length: 240, Run Time: 16.05 s
+[2m[36m(Runner pid=816314)[0m 22 | Reward: -121.53333333333333, Length: 240, Run Time: 16.55 s
+[Training] completed update 22/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 23 | Reward: -108.54666666666671, Length: 240, Run Time: 14.42 s
+[2m[36m(Runner pid=816314)[0m 23 | Reward: -106.95809523809524, Length: 240, Run Time: 16.38 s
+[2m[36m(Runner pid=816315)[0m 23 | Reward: -117.28857142857137, Length: 240, Run Time: 17.66 s
+[2m[36m(Runner pid=816316)[0m 23 | Reward: -122.10571428571426, Length: 240, Run Time: 18.16 s
+[2m[36m(Runner pid=816317)[0m 23 | Reward: -125.69523809523811, Length: 240, Run Time: 18.43 s
+[2m[36m(Runner pid=816312)[0m 23 | Reward: -121.91238095238094, Length: 240, Run Time: 19.48 s
+[Training] completed update 23/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 24 | Reward: -107.6304761904762, Length: 240, Run Time: 13.43 s
+[2m[36m(Runner pid=816317)[0m 24 | Reward: -107.73809523809524, Length: 240, Run Time: 14.03 s
+[2m[36m(Runner pid=816314)[0m 24 | Reward: -106.42571428571422, Length: 240, Run Time: 14.32 s
+[2m[36m(Runner pid=816315)[0m 24 | Reward: -106.05523809523811, Length: 240, Run Time: 15.04 s
+[2m[36m(Runner pid=816312)[0m 24 | Reward: -114.96476190476183, Length: 240, Run Time: 15.92 s
+[2m[36m(Runner pid=816316)[0m 24 | Reward: -126.25714285714287, Length: 240, Run Time: 16.58 s
+[Training] completed update 24/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 25 | Reward: -102.06000000000004, Length: 240, Run Time: 15.27 s
+[2m[36m(Runner pid=816314)[0m 25 | Reward: -108.8371428571429, Length: 240, Run Time: 17.14 s
+[2m[36m(Runner pid=816312)[0m 25 | Reward: -111.83142857142863, Length: 240, Run Time: 18.08 s
+[2m[36m(Runner pid=816317)[0m 25 | Reward: -113.99809523809527, Length: 240, Run Time: 18.07 s
+[2m[36m(Runner pid=816315)[0m 25 | Reward: -119.10095238095242, Length: 240, Run Time: 18.40 s
+[2m[36m(Runner pid=816316)[0m 25 | Reward: -123.91333333333333, Length: 240, Run Time: 18.84 s
+[Training] completed update 25/400
+[Checkpoint] committed update=25 -> /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/models/checkpoints/checkpoint_00000025.pkl
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 26 | Reward: -104.59238095238096, Length: 240, Run Time: 13.18 s
+[2m[36m(Runner pid=816316)[0m 26 | Reward: -103.71238095238094, Length: 240, Run Time: 14.36 s
+[2m[36m(Runner pid=816312)[0m 26 | Reward: -107.59809523809517, Length: 240, Run Time: 14.64 s
+[2m[36m(Runner pid=816314)[0m 26 | Reward: -114.30000000000001, Length: 240, Run Time: 15.29 s
+[2m[36m(Runner pid=816315)[0m 26 | Reward: -117.37904761904765, Length: 240, Run Time: 15.73 s
+[2m[36m(Runner pid=816317)[0m 26 | Reward: -120.82952380952378, Length: 240, Run Time: 16.60 s
+[Training] completed update 26/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816317)[0m 27 | Reward: -94.66476190476186, Length: 240, Run Time: 14.49 s
+[2m[36m(Runner pid=816314)[0m 27 | Reward: -104.85523809523811, Length: 240, Run Time: 15.40 s
+[2m[36m(Runner pid=816316)[0m 27 | Reward: -103.61809523809525, Length: 240, Run Time: 16.00 s
+[2m[36m(Runner pid=816315)[0m 27 | Reward: -114.54857142857145, Length: 240, Run Time: 16.29 s
+[2m[36m(Runner pid=816313)[0m 27 | Reward: -117.38666666666674, Length: 240, Run Time: 16.51 s
+[2m[36m(Runner pid=816312)[0m 27 | Reward: -113.27523809523807, Length: 240, Run Time: 17.71 s
+[Training] completed update 27/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 28 | Reward: -103.9533333333333, Length: 240, Run Time: 13.45 s
+[2m[36m(Runner pid=816315)[0m 28 | Reward: -99.62761904761906, Length: 240, Run Time: 14.20 s
+[2m[36m(Runner pid=816314)[0m 28 | Reward: -100.58476190476189, Length: 240, Run Time: 14.37 s
+[2m[36m(Runner pid=816317)[0m 28 | Reward: -110.19809523809526, Length: 240, Run Time: 14.59 s
+[2m[36m(Runner pid=816312)[0m 28 | Reward: -105.18476190476187, Length: 240, Run Time: 14.64 s
+[2m[36m(Runner pid=816316)[0m 28 | Reward: -114.1685714285714, Length: 240, Run Time: 15.76 s
+[Training] completed update 28/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 29 | Reward: -107.89047619047612, Length: 240, Run Time: 15.06 s
+[2m[36m(Runner pid=816312)[0m 29 | Reward: -107.85333333333334, Length: 240, Run Time: 16.43 s
+[2m[36m(Runner pid=816316)[0m 29 | Reward: -112.30095238095241, Length: 240, Run Time: 16.66 s
+[2m[36m(Runner pid=816315)[0m 29 | Reward: -110.0114285714286, Length: 240, Run Time: 16.98 s
+[2m[36m(Runner pid=816317)[0m 29 | Reward: -123.45047619047614, Length: 240, Run Time: 18.19 s
+[2m[36m(Runner pid=816314)[0m 29 | Reward: -123.95999999999995, Length: 240, Run Time: 18.54 s
+[Training] completed update 29/400
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 30 | Reward: -108.24190476190478, Length: 240, Run Time: 13.72 s
+[2m[36m(Runner pid=816316)[0m 30 | Reward: -102.57809523809523, Length: 240, Run Time: 14.21 s
+[2m[36m(Runner pid=816312)[0m 30 | Reward: -104.2266666666667, Length: 240, Run Time: 14.85 s
+[2m[36m(Runner pid=816314)[0m 30 | Reward: -110.2714285714285, Length: 240, Run Time: 15.38 s
+[2m[36m(Runner pid=816315)[0m 30 | Reward: -105.9361904761905, Length: 240, Run Time: 15.38 s
+[2m[36m(Runner pid=816317)[0m 30 | Reward: -109.89999999999996, Length: 240, Run Time: 15.53 s
+[Training] completed update 30/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 31 | Reward: -96.47333333333334, Length: 240, Run Time: 13.67 s
+[2m[36m(Runner pid=816314)[0m 31 | Reward: -97.58000000000003, Length: 240, Run Time: 14.50 s
+[2m[36m(Runner pid=816316)[0m 31 | Reward: -99.9695238095238, Length: 240, Run Time: 15.21 s
+[2m[36m(Runner pid=816317)[0m 31 | Reward: -106.60666666666671, Length: 240, Run Time: 15.60 s
+[2m[36m(Runner pid=816312)[0m 31 | Reward: -111.98666666666668, Length: 240, Run Time: 16.20 s
+[2m[36m(Runner pid=816315)[0m 31 | Reward: -116.60857142857141, Length: 240, Run Time: 16.58 s
+[Training] completed update 31/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 32 | Reward: -107.52476190476196, Length: 240, Run Time: 13.54 s
+[2m[36m(Runner pid=816314)[0m 32 | Reward: -104.94666666666667, Length: 240, Run Time: 14.37 s
+[2m[36m(Runner pid=816315)[0m 32 | Reward: -114.0095238095238, Length: 240, Run Time: 15.15 s
+[2m[36m(Runner pid=816316)[0m 32 | Reward: -112.47333333333334, Length: 240, Run Time: 15.41 s
+[2m[36m(Runner pid=816312)[0m 32 | Reward: -113.50571428571425, Length: 240, Run Time: 15.75 s
+[2m[36m(Runner pid=816317)[0m 32 | Reward: -121.07238095238101, Length: 240, Run Time: 15.96 s
+[Training] completed update 32/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 33 | Reward: -102.80190476190475, Length: 240, Run Time: 14.14 s
+[2m[36m(Runner pid=816315)[0m 33 | Reward: -96.25904761904759, Length: 240, Run Time: 14.50 s
+[2m[36m(Runner pid=816317)[0m 33 | Reward: -95.16666666666664, Length: 240, Run Time: 14.60 s
+[2m[36m(Runner pid=816314)[0m 33 | Reward: -108.45999999999995, Length: 240, Run Time: 15.48 s
+[2m[36m(Runner pid=816312)[0m 33 | Reward: -105.55999999999997, Length: 240, Run Time: 15.78 s
+[2m[36m(Runner pid=816316)[0m 33 | Reward: -119.71809523809519, Length: 240, Run Time: 16.45 s
+[Training] completed update 33/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 34 | Reward: -97.47428571428571, Length: 240, Run Time: 12.84 s
+[2m[36m(Runner pid=816315)[0m 34 | Reward: -93.19619047619051, Length: 240, Run Time: 12.97 s
+[2m[36m(Runner pid=816316)[0m 34 | Reward: -97.59809523809523, Length: 240, Run Time: 13.75 s
+[2m[36m(Runner pid=816314)[0m 34 | Reward: -103.99809523809522, Length: 240, Run Time: 14.43 s
+[2m[36m(Runner pid=816312)[0m 34 | Reward: -99.12761904761905, Length: 240, Run Time: 14.52 s
+[2m[36m(Runner pid=816317)[0m 34 | Reward: -104.85619047619048, Length: 240, Run Time: 15.17 s
+[Training] completed update 34/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816314)[0m 35 | Reward: -98.62761904761904, Length: 240, Run Time: 13.89 s
+[2m[36m(Runner pid=816313)[0m 35 | Reward: -110.91904761904769, Length: 240, Run Time: 14.18 s
+[2m[36m(Runner pid=816312)[0m 35 | Reward: -103.35142857142853, Length: 240, Run Time: 15.09 s
+[2m[36m(Runner pid=816317)[0m 35 | Reward: -111.37047619047613, Length: 240, Run Time: 15.68 s
+[2m[36m(Runner pid=816315)[0m 35 | Reward: -113.17904761904761, Length: 240, Run Time: 15.83 s
+[2m[36m(Runner pid=816316)[0m 35 | Reward: -112.5580952380952, Length: 240, Run Time: 16.14 s
+[Training] completed update 35/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816316)[0m 36 | Reward: -98.44952380952377, Length: 240, Run Time: 15.80 s
+[2m[36m(Runner pid=816315)[0m 36 | Reward: -105.71809523809532, Length: 240, Run Time: 16.22 s
+[2m[36m(Runner pid=816317)[0m 36 | Reward: -108.04761904761905, Length: 240, Run Time: 17.01 s
+[2m[36m(Runner pid=816313)[0m 36 | Reward: -117.5190476190476, Length: 240, Run Time: 17.17 s
+[2m[36m(Runner pid=816312)[0m 36 | Reward: -114.34095238095246, Length: 240, Run Time: 17.70 s
+[2m[36m(Runner pid=816314)[0m 36 | Reward: -115.0876190476191, Length: 240, Run Time: 18.12 s
+[Training] completed update 36/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 37 | Reward: -103.07428571428572, Length: 240, Run Time: 13.50 s
+[2m[36m(Runner pid=816314)[0m 37 | Reward: -104.05809523809525, Length: 240, Run Time: 14.59 s
+[2m[36m(Runner pid=816316)[0m 37 | Reward: -109.67619047619046, Length: 240, Run Time: 15.02 s
+[2m[36m(Runner pid=816312)[0m 37 | Reward: -110.31428571428573, Length: 240, Run Time: 15.49 s
+[2m[36m(Runner pid=816317)[0m 37 | Reward: -115.7219047619047, Length: 240, Run Time: 15.45 s
+[2m[36m(Runner pid=816315)[0m 37 | Reward: -109.9952380952381, Length: 240, Run Time: 15.49 s
+[Training] completed update 37/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 38 | Reward: -100.06380952380951, Length: 240, Run Time: 14.78 s
+[2m[36m(Runner pid=816317)[0m 38 | Reward: -95.23142857142854, Length: 240, Run Time: 15.53 s
+[2m[36m(Runner pid=816314)[0m 38 | Reward: -98.90095238095245, Length: 240, Run Time: 15.79 s
+[2m[36m(Runner pid=816315)[0m 38 | Reward: -102.7285714285714, Length: 240, Run Time: 16.00 s
+[2m[36m(Runner pid=816316)[0m 38 | Reward: -110.2961904761904, Length: 240, Run Time: 16.68 s
+[2m[36m(Runner pid=816312)[0m 38 | Reward: -116.61428571428571, Length: 240, Run Time: 17.36 s
+[Training] completed update 38/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 39 | Reward: -99.15904761904761, Length: 240, Run Time: 13.01 s
+[2m[36m(Runner pid=816314)[0m 39 | Reward: -98.6504761904762, Length: 240, Run Time: 13.84 s
+[2m[36m(Runner pid=816315)[0m 39 | Reward: -95.58952380952381, Length: 240, Run Time: 13.97 s
+[2m[36m(Runner pid=816317)[0m 39 | Reward: -103.18857142857156, Length: 240, Run Time: 14.22 s
+[2m[36m(Runner pid=816312)[0m 39 | Reward: -104.65047619047617, Length: 240, Run Time: 14.57 s
+[2m[36m(Runner pid=816316)[0m 39 | Reward: -113.93142857142863, Length: 240, Run Time: 15.62 s
+[Training] completed update 39/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 40 | Reward: -104.72571428571425, Length: 240, Run Time: 15.07 s
+[2m[36m(Runner pid=816314)[0m 40 | Reward: -90.10190476190473, Length: 240, Run Time: 15.07 s
+[2m[36m(Runner pid=816316)[0m 40 | Reward: -96.78571428571429, Length: 240, Run Time: 15.67 s
+[2m[36m(Runner pid=816317)[0m 40 | Reward: -100.46190476190478, Length: 240, Run Time: 15.85 s
+[2m[36m(Runner pid=816312)[0m 40 | Reward: -104.58857142857138, Length: 240, Run Time: 16.47 s
+[2m[36m(Runner pid=816315)[0m 40 | Reward: -103.95714285714286, Length: 240, Run Time: 16.44 s
+[Training] completed update 40/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816317)[0m 41 | Reward: -96.83428571428568, Length: 240, Run Time: 14.07 s
+[2m[36m(Runner pid=816315)[0m 41 | Reward: -102.44285714285714, Length: 240, Run Time: 14.18 s
+[2m[36m(Runner pid=816316)[0m 41 | Reward: -102.07999999999998, Length: 240, Run Time: 14.46 s
+[2m[36m(Runner pid=816313)[0m 41 | Reward: -114.42666666666659, Length: 240, Run Time: 14.54 s
+[2m[36m(Runner pid=816312)[0m 41 | Reward: -112.65428571428572, Length: 240, Run Time: 15.06 s
+[2m[36m(Runner pid=816314)[0m 41 | Reward: -120.79047619047618, Length: 240, Run Time: 16.12 s
+[Training] completed update 41/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 42 | Reward: -103.45809523809524, Length: 240, Run Time: 15.33 s
+[2m[36m(Runner pid=816316)[0m 42 | Reward: -96.94761904761907, Length: 240, Run Time: 15.68 s
+[2m[36m(Runner pid=816315)[0m 42 | Reward: -97.29809523809524, Length: 240, Run Time: 16.04 s
+[2m[36m(Runner pid=816312)[0m 42 | Reward: -103.22095238095235, Length: 240, Run Time: 16.36 s
+[2m[36m(Runner pid=816314)[0m 42 | Reward: -108.59142857142854, Length: 240, Run Time: 17.18 s
+[2m[36m(Runner pid=816317)[0m 42 | Reward: -115.78666666666666, Length: 240, Run Time: 17.71 s
+[Training] completed update 42/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 43 | Reward: -98.27333333333333, Length: 240, Run Time: 12.74 s
+[2m[36m(Runner pid=816312)[0m 43 | Reward: -97.14857142857137, Length: 240, Run Time: 13.46 s
+[2m[36m(Runner pid=816314)[0m 43 | Reward: -103.4933333333333, Length: 240, Run Time: 14.14 s
+[2m[36m(Runner pid=816316)[0m 43 | Reward: -103.72952380952376, Length: 240, Run Time: 14.32 s
+[2m[36m(Runner pid=816317)[0m 43 | Reward: -109.78285714285714, Length: 240, Run Time: 14.76 s
+[2m[36m(Runner pid=816315)[0m 43 | Reward: -121.73619047619047, Length: 240, Run Time: 16.01 s
+[Training] completed update 43/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816315)[0m 44 | Reward: -84.32857142857141, Length: 240, Run Time: 13.99 s
+[2m[36m(Runner pid=816313)[0m 44 | Reward: -105.27333333333333, Length: 240, Run Time: 15.40 s
+[2m[36m(Runner pid=816314)[0m 44 | Reward: -96.71619047619046, Length: 240, Run Time: 15.66 s
+[2m[36m(Runner pid=816312)[0m 44 | Reward: -98.97999999999998, Length: 240, Run Time: 15.97 s
+[2m[36m(Runner pid=816317)[0m 44 | Reward: -109.58190476190475, Length: 240, Run Time: 16.80 s
+[2m[36m(Runner pid=816316)[0m 44 | Reward: -114.6923809523809, Length: 240, Run Time: 16.96 s
+[Training] completed update 44/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 45 | Reward: -102.84285714285718, Length: 240, Run Time: 13.02 s
+[2m[36m(Runner pid=816316)[0m 45 | Reward: -96.76476190476184, Length: 240, Run Time: 13.53 s
+[2m[36m(Runner pid=816314)[0m 45 | Reward: -96.35904761904763, Length: 240, Run Time: 13.66 s
+[2m[36m(Runner pid=816317)[0m 45 | Reward: -100.58761904761904, Length: 240, Run Time: 14.26 s
+[2m[36m(Runner pid=816312)[0m 45 | Reward: -109.87904761904764, Length: 240, Run Time: 14.78 s
+[2m[36m(Runner pid=816315)[0m 45 | Reward: -106.98857142857142, Length: 240, Run Time: 14.93 s
+[Training] completed update 45/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 46 | Reward: -87.36666666666673, Length: 240, Run Time: 13.51 s
+[2m[36m(Runner pid=816314)[0m 46 | Reward: -95.792380952381, Length: 240, Run Time: 15.01 s
+[2m[36m(Runner pid=816315)[0m 46 | Reward: -93.03714285714287, Length: 240, Run Time: 15.28 s
+[2m[36m(Runner pid=816317)[0m 46 | Reward: -95.30095238095234, Length: 240, Run Time: 15.59 s
+[2m[36m(Runner pid=816316)[0m 46 | Reward: -96.99333333333324, Length: 240, Run Time: 15.63 s
+[2m[36m(Runner pid=816312)[0m 46 | Reward: -97.7495238095238, Length: 240, Run Time: 16.03 s
+[Training] completed update 46/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816316)[0m 47 | Reward: -97.66476190476195, Length: 240, Run Time: 13.55 s
+[2m[36m(Runner pid=816313)[0m 47 | Reward: -112.61523809523813, Length: 240, Run Time: 13.77 s
+[2m[36m(Runner pid=816317)[0m 47 | Reward: -100.13809523809519, Length: 240, Run Time: 14.21 s
+[2m[36m(Runner pid=816315)[0m 47 | Reward: -108.58380952380952, Length: 240, Run Time: 14.70 s
+[2m[36m(Runner pid=816314)[0m 47 | Reward: -107.76476190476194, Length: 240, Run Time: 14.96 s
+[2m[36m(Runner pid=816312)[0m 47 | Reward: -113.70857142857143, Length: 240, Run Time: 15.47 s
+[Training] completed update 47/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816312)[0m 48 | Reward: -83.00190476190475, Length: 240, Run Time: 14.08 s
+[2m[36m(Runner pid=816313)[0m 48 | Reward: -102.64571428571425, Length: 240, Run Time: 15.17 s
+[2m[36m(Runner pid=816317)[0m 48 | Reward: -92.35047619047616, Length: 240, Run Time: 15.58 s
+[2m[36m(Runner pid=816314)[0m 48 | Reward: -98.74285714285718, Length: 240, Run Time: 15.73 s
+[2m[36m(Runner pid=816316)[0m 48 | Reward: -104.72190476190475, Length: 240, Run Time: 16.82 s
+[2m[36m(Runner pid=816315)[0m 48 | Reward: -106.67333333333336, Length: 240, Run Time: 17.21 s
+[Training] completed update 48/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 49 | Reward: -89.70666666666675, Length: 240, Run Time: 12.13 s
+[2m[36m(Runner pid=816317)[0m 49 | Reward: -88.3304761904762, Length: 240, Run Time: 12.57 s
+[2m[36m(Runner pid=816315)[0m 49 | Reward: -93.67999999999996, Length: 240, Run Time: 13.74 s
+[2m[36m(Runner pid=816316)[0m 49 | Reward: -100.02952380952384, Length: 240, Run Time: 14.00 s
+[2m[36m(Runner pid=816314)[0m 49 | Reward: -100.37238095238092, Length: 240, Run Time: 14.36 s
+[2m[36m(Runner pid=816312)[0m 49 | Reward: -103.57047619047627, Length: 240, Run Time: 14.62 s
+[Training] completed update 49/400
+[2m[36m(Runner pid=816313)[0m Worker 1 || Reset Environment
+[2m[36m(Runner pid=816313)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_1/grid_network_5_5/grid_network_5_5_1.sumocfg.
+[2m[36m(Runner pid=816312)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=816312)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=816316)[0m Worker 4 || Reset Environment
+[2m[36m(Runner pid=816316)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_4/grid_network_5_5/grid_network_5_5_4.sumocfg.
+[2m[36m(Runner pid=816317)[0m Worker 5 || Reset Environment
+[2m[36m(Runner pid=816317)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_5/grid_network_5_5/grid_network_5_5_5.sumocfg.
+[2m[36m(Runner pid=816314)[0m Worker 2 || Reset Environment
+[2m[36m(Runner pid=816314)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_2/grid_network_5_5/grid_network_5_5_2.sumocfg.
+[2m[36m(Runner pid=816315)[0m Worker 3 || Reset Environment
+[2m[36m(Runner pid=816315)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/simulation/worker_3/grid_network_5_5/grid_network_5_5_3.sumocfg.
+[2m[36m(Runner pid=816313)[0m 50 | Reward: -88.8876190476191, Length: 240, Run Time: 13.92 s
+[2m[36m(Runner pid=816317)[0m 50 | Reward: -85.33238095238093, Length: 240, Run Time: 14.44 s
+[2m[36m(Runner pid=816316)[0m 50 | Reward: -88.1780952380952, Length: 240, Run Time: 14.84 s
+[2m[36m(Runner pid=816312)[0m 50 | Reward: -92.22476190476186, Length: 240, Run Time: 14.92 s
+[2m[36m(Runner pid=816314)[0m 50 | Reward: -99.26952380952382, Length: 240, Run Time: 15.49 s
+[2m[36m(Runner pid=816315)[0m 50 | Reward: -111.32380952380954, Length: 240, Run Time: 16.61 s
+[Training] completed update 50/400
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/joint_seed_0/train/validation/update_00000050/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/validation_runner.py", line 67, in <module>
+    validate(args.output, args.algorithm, args.checkpoint)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/validation_runner.py", line 48, in validate
+    return validate_network(root, algorithm, checkpoint)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/validation_runner.py", line 30, in validate_network
+    evaluator.evaluate(index, seed)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/evaluator_rl.py", line 113, in evaluate
+    next_obs_n, r_n, done, info = self.env.step(action_dict)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/env/matsc.py", line 343, in step
+    self.step_a_sumo_step()
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/env/matsc.py", line 414, in step_a_sumo_step
+    self.measure_traffic_step(aql)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/env/matsc.py", line 671, in measure_traffic_step
+    avg_speed = np.mean([self.simulator.vehicle.getSpeed(car) for car in veh_list])
+  File "<__array_function__ internals>", line 200, in mean
+  File "/root/autodl-tmp/Unicorn-main/.venv/lib/python3.10/site-packages/numpy/core/fromnumeric.py", line 3464, in mean
+    return _methods._mean(a, axis=axis, dtype=dtype,
+  File "/root/autodl-tmp/Unicorn-main/.venv/lib/python3.10/site-packages/numpy/core/_methods.py", line 165, in _mean
+    arr = asanyarray(a)
+KeyboardInterrupt
+[Training] interrupted; resume from the latest committed checkpoint with --resume-run
+Traceback (most recent call last):
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/experiment_entry.py", line 215, in <module>
+    main()
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/experiment_entry.py", line 207, in main
+    train(case, read(args.reference / 'data/metrics.json'), args.stop_after)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/experiment_entry.py", line 188, in train
+    training.train('Unicorn', driver.Unicorn, driver.Runner, combine, update,
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/training.py", line 350, in train
+    report = run_validation(run, f'update_{completed:08d}', algorithm, sampling_path)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/experiment_entry.py", line 143, in validate
+    report = original_validate(*args, **kwargs)
+  File "/root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/training.py", line 115, in run_validation
+    subprocess.run(args, cwd=PROJECT_ROOT, env=env, check=True)
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 505, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1146, in communicate
+    self.wait()
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1209, in wait
+    return self._wait(timeout=timeout)
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1959, in _wait
+    (pid, sts) = self._try_wait(0)
+  File "/root/.local/share/uv/python/cpython-3.10-linux-x86_64-gnu/lib/python3.10/subprocess.py", line 1917, in _try_wait
+    (pid, sts) = os.waitpid(self.pid, wait_flags)
+KeyboardInterrupt

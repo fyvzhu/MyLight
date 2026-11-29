@@ -1,0 +1,96 @@
+{
+  "max_episodes": 400,
+  "output_ild": false,
+  "ppo_variant": "unicorn",
+  "disppo": {
+    "num_quantiles": 17,
+    "gae_lambda": 0.95,
+    "huber_kappa": 1.0,
+    "initial_quantile_spacing": 0.1,
+    "value_clip": null
+  },
+  "clipping": "fixed_clipping",
+  "advanced_vae": false,
+  "advanced_vae_config": {
+    "actor_kl_beta": 0.05337935120662157,
+    "critic_kl_beta": 0.05419863990588785,
+    "free_nats": 0.1,
+    "latent_dim": 32,
+    "td_discount": 0.9,
+    "ema_decay": 0.99,
+    "loss_coefficient": 0.001,
+    "variance_coefficient": 1.0,
+    "covariance_coefficient": 0.01,
+    "initialization_seed": 9017,
+    "log_interval": 50
+  },
+  "aes": false,
+  "aes_config": {
+    "q": 0.9,
+    "ema_decay": 0.95,
+    "kappa": 0.0016828572303074895,
+    "minimum": 0.0004,
+    "maximum": 0.008
+  },
+  "training": {
+    "mode": "single",
+    "seed": 31,
+    "networks": [
+      {
+        "name": "grid_network_5_5",
+        "workers": 6
+      }
+    ]
+  },
+  "validation": {
+    "interval": 50,
+    "seeds": [
+      21001,
+      21002,
+      21003,
+      21004,
+      21005
+    ],
+    "policy_seed": 2026,
+    "max_steps": 3600,
+    "metric": "ATT"
+  },
+  "convergence": {
+    "smoothing_window": 3,
+    "final_window": 5,
+    "relative_tolerance": 0.05,
+    "minimum_stable_updates": 500
+  },
+  "early_stopping": {
+    "enabled": false,
+    "min_updates": 1000,
+    "patience": 3,
+    "min_relative_improvement": 0.01
+  },
+  "checkpoints": {
+    "interval": 25,
+    "keep": 2
+  },
+  "sumo": {
+    "backend": "libsumo"
+  },
+  "evaluation": {
+    "algorithm": "Unicorn",
+    "checkpoint": null,
+    "network": "grid_network_5_5",
+    "seeds": [
+      61001,
+      61002,
+      61003,
+      61004,
+      61005,
+      61006,
+      61007,
+      61008,
+      61009,
+      61010
+    ],
+    "policy_seed": 21,
+    "max_steps": 3600
+  }
+}

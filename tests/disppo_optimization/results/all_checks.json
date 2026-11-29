@@ -1,0 +1,47 @@
+{
+  "status": "passed",
+  "checks": {
+    "calibration": {
+      "path": "/root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/hybrid_calibration/results.json",
+      "sha256": "9a5750acd0c182469ec044f9c04ddc7921b5b6ae75ec889d5c49f14e9ccd082f",
+      "wall_seconds": 44.90194659680128
+    },
+    "training": {
+      "path": "/root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/training_checks_run3/results.json",
+      "sha256": "b8fd27527bb04187cc777cf3f31f37209ccc305bb5be76e6d150f707ac0f8bb1",
+      "wall_seconds": 1178.1465059816837
+    },
+    "reporting": {
+      "path": "/root/autodl-tmp/Unicorn-main/tests/disppo_optimization/results/report_checks/results.json",
+      "sha256": "99558a08401126af3c25813baaf9ac4fbc6d93de376ea5b72dffed1de457885b",
+      "wall_seconds": 38.2499228194356
+    }
+  },
+  "production_inputs_unchanged": true,
+  "manual_100_round_study_started": false,
+  "final_test_seeds": [
+    73001,
+    73002,
+    73003,
+    73004,
+    73005,
+    73006,
+    73007,
+    73008,
+    73009,
+    73010
+  ],
+  "current_scripts": {
+    "analyze.py": "2411035c3b8547d796a852144e198fa0afc8c52e1a6961cb1ca67a1e41944895",
+    "check.py": "1f2f859b975a9db3f37ffcacc2849a9f8801b89d6842cfd63ce899de5c4d741d",
+    "check_reports.py": "79e2a2ea304d034090930c22144f712f022615990b822ade5daf8a1f68daae34",
+    "check_training.py": "e5390a843b85b7d3d208c31657efb37fd6b5ef1745d47fb5b1345bd0c6be9cde",
+    "critic_diagnostics.py": "23bb27ce43d424d3102c1156252292e38f20631ef1e2c0e4145305ac37ebfd03",
+    "entry.py": "eceb2e87623b9e56e258106b5992654712632e2b405e583439b1b71ad852a0d3",
+    "harness.py": "c26f66618dfa3fbb1f07ff7c698f8dcd90de41a4823f31a9562717920986b859",
+    "hybrid_diagnostics.py": "24934fe9e80dc91ec779c86b2567a26a1104b129f91be64fc461fdd7a10da9ad",
+    "run.py": "7db21f0554fad51aee317f0a89d3bd7296e30294994728dc2d2659209297e124",
+    "study_common.py": "fda7fd78c606a3c1ccd5e248279c0e3a9a808fc88fb01f3d9641922f5fddbc59",
+    "variants.py": "f8fbab46b586dfc2a7ec5eb6939c90ee3d9a567976a7836440778c4d5a541d73"
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "split": "validation",
+  "calibrated_weights": {
+    "low": 1.26987052,
+    "high": 5.07948209
+  },
+  "aggregate": {
+    "final": {
+      "hybrid_high": {
+        "ATT": {
+          "mean": null,
+          "training_seed_std": null,
+          "valid_training_runs": 0,
+          "total_training_runs": 1
+        },
+        "AWT": {
+          "mean": 203.63888888888889,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        },
+        "AQL": {
+          "mean": 5.957000000000001,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        },
+        "Queue Length": {
+          "mean": 0.8581555555555556,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        },
+        "Speed": {
+          "mean": 3.1748964162207205,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        },
+        "Intersection Delay": {
+          "mean": 19.603646956681335,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        },
+        "Trip Completion Rate": {
+          "mean": 0.12,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        },
+        "Trip Delay": {
+          "mean": 253.06083333333333,
+          "training_seed_std": null,
+          "valid_training_runs": 1,
+          "total_training_runs": 1
+        }
+      }
+    },
+    "best_att": {},
+    "best_queue": {}
+  },
+  "runs": [
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "final",
+      "update": 1,
+      "ATT": null,
+      "AWT": 203.63888888888889,
+      "AQL": 5.957000000000001,
+      "Queue Length": 0.8581555555555556,
+      "Speed": 3.1748964162207205,
+      "Intersection Delay": 19.603646956681335,
+      "Trip Completion Rate": 0.12,
+      "Trip Delay": 253.06083333333333
+    }
+  ],
+  "training_history": [
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "update": 1,
+      "reward": -5.868571428571428,
+      "ppo_seconds": 3.4,
+      "scalar_mse": 4.722183545430501,
+      "quantile_loss": 0.28893230358759564,
+      "eta": 5.07948209,
+      "weighted_quantile_loss": 1.4676264612956347
+    }
+  ],
+  "gradient_norms_summary_windows": {
+    "hybrid_high_seed_73": {
+      "Losses/Actor Grad Norm": [
+        {
+          "update": 1,
+          "value": 0.22893746197223663
+        }
+      ],
+      "Losses/Critic Grad Norm": [
+        {
+          "update": 1,
+          "value": 142.2012481689453
+        }
+      ]
+    }
+  },
+  "paired_percent_changes": [],
+  "per_traffic_seed": [
+    {
+      "method": "hybrid_high",
+      "training_seed": 73,
+      "endpoint": "final",
+      "episode": 0,
+      "seed": 22001,
+      "completed_vehicles": 0,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": null,
+      "AWT": 203.63888888888889,
+      "AQL": 5.957000000000001,
+      "Queue Length": 0.8581555555555556,
+      "Speed": 3.1748964162207205,
+      "Intersection Delay": 19.603646956681335,
+      "Trip Completion Rate": 0.12,
+      "Trip Time": 342.6388888888889,
+      "Trip Delay": 253.06083333333333
+    }
+  ],
+  "missing": [
+    {
+      "method": "baseline",
+      "seed": 73,
+      "endpoint": "final"
+    },
+    {
+      "method": "baseline",
+      "seed": 73,
+      "endpoint": "best_att"
+    },
+    {
+      "method": "baseline",
+      "seed": 73,
+      "endpoint": "best_queue"
+    },
+    {
+      "method": "disppo",
+      "seed": 73,
+      "endpoint": "final"
+    },
+    {
+      "method": "disppo",
+      "seed": 73,
+      "endpoint": "best_att"
+    },
+    {
+      "method": "disppo",
+      "seed": 73,
+      "endpoint": "best_queue"
+    },
+    {
+      "method": "hybrid_low",
+      "seed": 73,
+      "endpoint": "final"
+    },
+    {
+      "method": "hybrid_low",
+      "seed": 73,
+      "endpoint": "best_att"
+    },
+    {
+      "method": "hybrid_low",
+      "seed": 73,
+      "endpoint": "best_queue"
+    },
+    {
+      "method": "hybrid_high",
+      "seed": 73,
+      "endpoint": "best_att"
+    },
+    {
+      "method": "hybrid_high",
+      "seed": 73,
+      "endpoint": "best_queue"
+    }
+  ]
+}

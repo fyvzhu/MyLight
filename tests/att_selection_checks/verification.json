@@ -1,0 +1,33 @@
+{
+  "rule": "trex_inspired_validation_att_v1",
+  "unit_checks": 26,
+  "runtime": {
+    "six_worker_real_training_selection_and_resume_exact": true,
+    "tensorboard_att_queue_flow_and_validity": true,
+    "selected_frozen_model_evaluates": true,
+    "old_training_contract_rejected_without_migration": true,
+    "joint_macro_att_disppo_kl2clip_aes_advanced_vae": true,
+    "controlled_att_beats_queue_and_ties_keep_earlier_weights": true,
+    "heterolight_shared_att_and_early_stopping": true,
+    "controlled_empty_trips_never_win_or_false_early_stop": true,
+    "source_maps_unchanged": true,
+    "formal_source_runs_without_tests": true,
+    "new_dependencies": [],
+    "models_retained": false,
+    "wall_seconds": 205.27961701899767,
+    "scope": "Correctness smoke tests only; controlled scores are not traffic performance evidence."
+  },
+  "source_hashes": {
+    "training.py": "dd62cd125d90619192e9c5cf871d81622180594d75686469417a3156408199c2",
+    "parameters.py": "60c16c9f0a972e511fe3ff69fd81dcb3f3e2835716b15ed87aa89ee2553b3e3f",
+    "validation_runner.py": "06f136ede4abe2fdfc41337d741619e93a4328bd6d4f85b29af5ce7168cc3388",
+    "early_stopping.py": "ade5469e87e77d1b8a9312212f8e4755483e942810fff4e8f94b48eedf2f3fc6",
+    "training_scenarios.py": "9263090d5ae317df326a27457ceca04ceaf83d02c1f29ad757b1fce13a09cce0",
+    "config.yaml": "eeb05368255d440c320aa4898a1d31fbcb8413caacc5d9db8f285cc643c6abd0"
+  },
+  "new_dependencies": [],
+  "old_selection_fallback": false,
+  "formal_outputs_modified": false,
+  "ppo_and_sampling_implementations_unchanged": true,
+  "aes_config_regression_passed": true
+}

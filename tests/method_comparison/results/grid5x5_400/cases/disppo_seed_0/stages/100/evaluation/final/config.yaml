@@ -1,0 +1,57 @@
+stage: evaluate
+algorithm: Unicorn
+run_dir: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/disppo_seed_0/stages/100/evaluation/final
+sumo:
+  BACKEND: libsumo
+  ALL_DATASETS:
+  - cologne_network_8
+  - ingolstadt_network_21
+  - arterial_network_4_4
+  - grid_network_4_4
+  - shaoxing_network_7
+  - shenzhen_network_29
+  NET_NAME: grid_network_5_5
+  CO_TRAIN: false
+  GUI: false
+  RANDOM_SEED: true
+  OBS_SHARING: false
+  REWARD_DETECTOR: true
+  REGIONAL_REWARD: true
+  MAX_DISTANCE: null
+  SEED: 1
+  MAX_SUMO_STEP: 3600
+  GREEN_DURATION: 15
+  YELLOW_DURATION: 5
+  TELEPORT_TIME: 300
+  END_TIME: 300
+  PERIOD: 2
+  MIN_DIS: 200
+  FRINGE_FACTOR: 3
+  PEAK_FLOW1: 1100
+  PEAK_FLOW2: 925
+  INIT_DENSITY: 0
+  FLOW: 325
+  SG_FLOW: 1100
+  NET_PATH: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/maps/grid_network_5_5
+  CONFIG_PATH: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/source/maps/grid_network_5_5/grid_network_5_5_config.json
+output_ild: false
+evaluation:
+  ALGORITHM: Unicorn
+  CHECKPOINT: null
+  NETWORK: grid_network_5_5
+  SEEDS:
+  - 61001
+  - 61002
+  - 61003
+  - 61004
+  - 61005
+  - 61006
+  - 61007
+  - 61008
+  - 61009
+  - 61010
+  POLICY_SEED: 21
+  MAX_STEPS: 3600
+checkpoint:
+  path: /root/autodl-tmp/Unicorn-main/tests/method_comparison/results/grid5x5_400/cases/disppo_seed_0/stages/100/endpoints/final.pkl
+  sha256: 1fd2d4f8f1937f003e628bcd9f9ca0cb894fb62fc35a699d7c7874d92b3cc017

@@ -1,0 +1,59 @@
+{
+  "status": "passed",
+  "checks": {
+    "fractional_tail_boundary": true,
+    "future_return_alignment": true,
+    "randomness_variance_and_ties": true,
+    "risk_policy_gradient_not_just_changed_baseline": {
+      "exact_gradient": -0.12,
+      "score_function_gradient": -0.11999999999999995,
+      "finite_difference_gradient": -0.11999999999789955,
+      "baseline_only_gradient": 2.6645352591003756e-17,
+      "beta_zero_exact_neutral_path": true,
+      "scope": "Enumerated bandit reference only, NOT a validated recurrent PPO integration."
+    },
+    "latent_stream_independence_exception_and_replay": true,
+    "quantile_crossing_and_late_state_continuation_guard": true,
+    "baseline_SUMO": {
+      "split": {
+        "passive_probe_actions_rewards_probabilities_exact": true,
+        "repeat_replay_exact": true,
+        "extended_horizon_prefix_exact": true,
+        "observation_seconds": 300,
+        "actor_updates": 0,
+        "critic_updates": 0
+      },
+      "legacy_joint": {
+        "passive_probe_actions_rewards_probabilities_exact": true,
+        "repeat_replay_exact": true,
+        "extended_horizon_prefix_exact": true,
+        "observation_seconds": 300,
+        "actor_updates": 0,
+        "critic_updates": 0
+      }
+    },
+    "disppo_SUMO": {
+      "split": {
+        "passive_probe_actions_rewards_probabilities_exact": true,
+        "repeat_replay_exact": true,
+        "extended_horizon_prefix_exact": true,
+        "observation_seconds": 300,
+        "actor_updates": 0,
+        "critic_updates": 0
+      },
+      "legacy_joint": {
+        "passive_probe_actions_rewards_probabilities_exact": true,
+        "repeat_replay_exact": true,
+        "extended_horizon_prefix_exact": true,
+        "observation_seconds": 300,
+        "actor_updates": 0,
+        "critic_updates": 0
+      }
+    },
+    "resume_rejects_changed_protocol": true
+  },
+  "optimizer_updates": 0,
+  "production_runtime_and_config_unchanged": true,
+  "wall_seconds": 25.65256953239441,
+  "limits": "Short diagnostic selfcheck; not traffic-effectiveness evidence or a risk Actor training test."
+}
