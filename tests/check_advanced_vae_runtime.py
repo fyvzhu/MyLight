@@ -41,7 +41,7 @@ def configure(source,enabled,rounds,combo=False,seconds=600,joint=False):
         'networks':[{'name':'grid_network_4_4','workers':1},{'name':'arterial_network_4_4','workers':1}] if joint else [{'name':'grid_network_5_5','workers':6}]}
     cfg['early_stopping']['enabled']=False
     cfg['checkpoints'].update(interval=1,keep=2)
-    cfg['validation'].update(interval=1,seeds=[21001],max_steps=600)
+    cfg['validation'].update(interval=1,num_seeds=1,seeds=[21001],max_steps=600)
     cfg['evaluation'].update(seeds=[56001],max_steps=600,checkpoint=None,network='grid_network_5_5')
     (source/'config.yaml').write_text(yaml.safe_dump(cfg))
     text=(source/'parameters.py').read_text()

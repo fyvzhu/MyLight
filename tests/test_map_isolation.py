@@ -77,7 +77,7 @@ class MapIsolationTests(unittest.TestCase):
             config=yaml.safe_load((source/'config.yaml').read_text())
             config['training']['networks'][0]['workers']=2
             config['max_episodes']=2
-            config['validation'].update(seeds=[21001],max_steps=600)
+            config['validation'].update(num_seeds=1,seeds=[21001],max_steps=600)
             (source/'config.yaml').write_text(yaml.safe_dump(config))
             before=inventory(source)
             for algorithm,script in [('Unicorn','driver_unicorn.py'),('HeteroLight','driver_heterolight.py')]:

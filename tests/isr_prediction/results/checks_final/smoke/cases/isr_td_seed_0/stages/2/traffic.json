@@ -1,0 +1,60 @@
+{
+  "identity": {
+    "checkpoint_sha256": "545b7bb358875bb8c7b24daa1b62f8a3f7e4940a06f5d8b3d59d170060fa41ec",
+    "stage": 2,
+    "training_seed": 0
+  },
+  "episodes": [
+    {
+      "episode": 0,
+      "seed": 64001,
+      "completed_vehicles": 56,
+      "simulation_seconds": 600.0,
+      "traffic_samples": 600,
+      "queue_samples": 40,
+      "ATT": 264.85714285714283,
+      "AWT": 141.28571428571428,
+      "AQL": 6.001,
+      "Queue Length": 0.8495111111111112,
+      "Speed": 3.2762565017654146,
+      "Intersection Delay": 20.24671697733722,
+      "Trip Completion Rate": 0.09333333333333334,
+      "Trip Time": 264.85714285714283,
+      "Trip Delay": 183.37285714285713,
+      "policy_seed": 21
+    }
+  ],
+  "aggregate": {
+    "ATT": {
+      "mean": 264.85714285714283,
+      "std": 0.0,
+      "valid_episodes": 1
+    },
+    "AWT": {
+      "mean": 141.28571428571428,
+      "std": 0.0,
+      "valid_episodes": 1
+    },
+    "AQL": {
+      "mean": 6.001,
+      "std": 0.0,
+      "valid_episodes": 1
+    },
+    "Queue Length": {
+      "mean": 0.8495111111111112,
+      "std": 0.0,
+      "valid_episodes": 1
+    },
+    "Trip Completion Rate": {
+      "mean": 0.09333333333333334,
+      "std": 0.0,
+      "valid_episodes": 1
+    },
+    "completed_vehicles": {
+      "mean": 56.0,
+      "std": 0.0,
+      "valid_episodes": 1
+    }
+  },
+  "protocol": "reset policy RNG per episode; development, not final test"
+}

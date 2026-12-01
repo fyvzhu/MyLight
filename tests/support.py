@@ -35,7 +35,7 @@ def copy_source(target, baseline=False):
                   'summarize_evaluation.py', 'training.py', 'model_io.py', 'validation_runner.py', 'early_stopping.py',
                   'ppo_clipping.py','disppo.py','aes.py','training_scenarios.py','advanced_vae.py','convergence.py'}
         for name in names:
-            if not name or name.startswith('tests/') or not (ROOT / name).is_file():
+            if not name or name.startswith(('tests/', 'train_outputs/', 'evaluate_outputs/')) or not (ROOT / name).is_file():
                 continue
             dest = target / name
             dest.parent.mkdir(parents=True, exist_ok=True)

@@ -12,7 +12,7 @@ output_ild: false
 # DisPPO preserves the scalar phase-value sum as its distribution mean and adds
 # ordered, zero-mean junction offsets. No mean-pooled value replacement.
 # Frozen when resuming a run. Evaluation reads the architecture from checkpoint.
-ppo_variant: unicorn
+ppo_variant: disppo
 disppo:
   # Odd count >= 3; default is the previously tested 17-quantile head.
   num_quantiles: 17
@@ -80,11 +80,19 @@ training:
   #   - {name: shenzhen_network_29, workers: 1}
 
 validation:
+  # best_model 唯一筛选机制：固定验证集上平均 ATT 最低的模型。
+  # 这里配置的是训练期间的选模验证；最终评测使用下方 evaluation。
   # Validate every training network after this many completed PPO updates.
   # Also validates at the final update; each validation commits a resumable checkpoint.
-  interval: 100
-  seeds: [21001, 21002, 21003, 21004, 21005]
+  interval: 50
+  # 验证交通种子数量，必须等于 seeds 中实际填写的数量；可自行改为 1、5、10 等。
+  # 例如使用 10 个种子：num_seeds: 10，并在 seeds 中明确填写 10 个不同值。
+  num_seeds: 10
+  # 每个值必须是 [0, 100000) 内的整数，不能重复或与 evaluation.seeds 重叠。
+  seeds: [2000, 2100, 2200, 2300, 2400, 2500, 2600, 2700, 2800, 2900]
+  # 每次完整验证开始时初始化一次策略随机数，随后按 seeds 顺序连续评测。
   policy_seed: 2026
+  # 每个验证交通种子的仿真时长（秒）。
   max_steps: 3600
   # T-REX-inspired selection: minimize mean travel time on fixed validation seeds.
   # This evaluates ONE frozen checkpoint, not a window of changing training policies.
@@ -124,7 +132,7 @@ evaluation:
   algorithm: Unicorn
   # Use train_outputs/<algorithm>/<run>/models/best_model.pkl for both tests.
   # Relative paths start at this project root. Use null for rule-based methods.
-  checkpoint: train_outputs/Unicorn/Unicorn_20261128_003637_899968/models/best_model.pkl
+  checkpoint: train_outputs/Unicorn/Unicorn_20261130_163615_772551/models/best_model.pkl
   network: grid_network_5_5
   seeds: [1000, 1100, 1200, 1300, 1400, 1500, 1600, 1700, 1800, 1900]
   policy_seed: 21

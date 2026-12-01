@@ -65,7 +65,7 @@ def configure(source,enabled,rounds,seconds=3600):
     cfg['aes']=enabled;cfg['ppo_variant']='disppo';cfg['clipping']='kl2clip';cfg['max_episodes']=rounds
     cfg['training']['seed']=47;cfg['early_stopping']['enabled']=False
     cfg['checkpoints'].update(interval=1,keep=2)
-    cfg['validation'].update(interval=1,seeds=[21001],max_steps=600)
+    cfg['validation'].update(interval=1,num_seeds=1,seeds=[21001],max_steps=600)
     cfg['evaluation'].update(seeds=[51001],max_steps=600)
     (source/'config.yaml').write_text(yaml.safe_dump(cfg))
     if seconds!=3600:

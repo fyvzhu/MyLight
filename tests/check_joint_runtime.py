@@ -59,7 +59,7 @@ def configure(source,selected,rounds=2,seconds=120,variant='disppo',aes=False,cl
     cfg['training']=({'network':selected[0]['name'],'seed':59} if legacy else
         {'mode':'single' if len(selected)==1 else 'joint','seed':59,'networks':selected})
     cfg['early_stopping']['enabled']=False;cfg['checkpoints'].update(interval=1,keep=2)
-    cfg['validation'].update(interval=1,seeds=[21001],max_steps=600)
+    cfg['validation'].update(interval=1,num_seeds=1,seeds=[21001],max_steps=600)
     cfg['evaluation'].update(network='grid_network_5_5',seeds=[51001],max_steps=600)
     (source/'config.yaml').write_text(yaml.safe_dump(cfg))
     path=source/'parameters.py';path.write_text(path.read_text().replace('MAX_SUMO_STEP       = 3600',f'MAX_SUMO_STEP       = {seconds}'))

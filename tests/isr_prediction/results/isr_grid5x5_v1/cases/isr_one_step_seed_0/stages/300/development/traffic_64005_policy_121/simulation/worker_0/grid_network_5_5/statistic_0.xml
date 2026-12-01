@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-12-01 03:27:23 by Eclipse SUMO libsumo Version 1.16.0
+<configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/libsumoConfiguration.xsd">
+
+    <input>
+        <net-file value="/root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/cases/isr_one_step_seed_0/stages/300/development/traffic_64005_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5.net.xml"/>
+        <route-files value="/root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/cases/isr_one_step_seed_0/stages/300/development/traffic_64005_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.rou.xml"/>
+        <additional-files value="/root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/cases/isr_one_step_seed_0/stages/300/development/traffic_64005_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5.add.xml"/>
+    </input>
+
+    <output>
+        <tripinfo-output value="/root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/cases/isr_one_step_seed_0/stages/300/development/traffic_64005_policy_121/simulation/worker_0/grid_network_5_5/trip_0.xml"/>
+        <tripinfo-output.write-unfinished value="False"/>
+        <statistic-output value="/root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/cases/isr_one_step_seed_0/stages/300/development/traffic_64005_policy_121/simulation/worker_0/grid_network_5_5/statistic_0.xml"/>
+    </output>
+
+    <time>
+        <begin value="0"/>
+        <end value="3600"/>
+    </time>
+
+    <processing>
+        <time-to-teleport value="300"/>
+    </processing>
+
+    <report>
+        <no-warnings value="True"/>
+        <duration-log.statistics value="False"/>
+        <no-step-log value="True"/>
+    </report>
+
+    <random_number>
+        <seed value="64005"/>
+    </random_number>
+
+    <gui_only>
+        <quit-on-end value="true"/>
+        <start value="true"/>
+    </gui_only>
+
+</configuration>
+-->
+
+<statistics xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/statistic_file.xsd">
+    <vehicles loaded="3726" inserted="3726" running="53" waiting="0"/>
+    <teleports total="16" jam="2" yield="14" wrongLane="0"/>
+    <safety collisions="0" emergencyStops="0"/>
+    <persons loaded="0" running="0" jammed="0"/>
+    <personTeleports total="0" abortWait="0" wrongDest="0"/>
+    <vehicleTripStatistics count="3673" routeLength="1459.09" speed="4.54" duration="432.36" waitingTime="212.98" timeLoss="331.67" departDelay="179.88" departDelayWaiting="-1.00" totalTravelTime="1588056.00" totalDepartDelay="660690.64"/>
+    <pedestrianStatistics number="0" routeLength="0.00" duration="0.00" timeLoss="0.00"/>
+    <rideStatistics number="0"/>
+    <transportStatistics number="0"/>
+</statistics>

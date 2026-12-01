@@ -29,6 +29,8 @@ model_*.pkl
 checkpoint_*.pt
 checkpoint_*.pth
 checkpoint_*.pkl
+# Milestone snapshots also contain complete model/optimizer recovery states.
+**/models/milestones/update_*.pkl
 recovery.pt
 sampling_weights.pth
 best_model.pkl

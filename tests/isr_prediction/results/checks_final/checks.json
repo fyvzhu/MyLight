@@ -1,0 +1,50 @@
+{
+  "cpu": {
+    "device": "cpu",
+    "sequence_alignment_and_invalid_masks": true,
+    "kl_loss_and_gradient_equivalence": true,
+    "auxiliary_initialization_preserves_rng": true,
+    "executed_phase_mu_matches_native": true,
+    "actor_isr_only_gradients": true,
+    "native_baseline_weights_adam_rng_exact": true,
+    "full_update_resume_exact": true,
+    "native_epochs": 6,
+    "steps": 7,
+    "junctions": 3,
+    "calibrated_coefficient": 0.005846921186857441,
+    "target_initial_gradient_ratio": 0.05
+  },
+  "gpu": {
+    "device": "cuda",
+    "sequence_alignment_and_invalid_masks": true,
+    "kl_loss_and_gradient_equivalence": true,
+    "auxiliary_initialization_preserves_rng": true,
+    "executed_phase_mu_matches_native": true,
+    "actor_isr_only_gradients": true,
+    "native_baseline_weights_adam_rng_exact": true,
+    "full_update_resume_exact": true,
+    "native_epochs": 6,
+    "steps": 239,
+    "junctions": 25,
+    "calibrated_coefficient": 0.20357815158705586,
+    "target_initial_gradient_ratio": 0.05
+  },
+  "runtime": {
+    "three_arms_real_sumo_ray": true,
+    "two_updates_and_real_resume": true,
+    "paired_initial_weights_and_first_rollout": true,
+    "rotating_checkpoint": true,
+    "real_validation_and_policy_evaluation": true,
+    "common_episode_heldout_probe": true,
+    "completed_restart_no_extra_training": true,
+    "performance_evidence": false
+  },
+  "production_inputs_unchanged": true,
+  "new_dependencies": [],
+  "wall_seconds": 161.10772339254618,
+  "performance_claim": false,
+  "duplicate_study_launch_rejected": true,
+  "positive_candidate_selection": true,
+  "throughput_loss_rejected": true,
+  "worst_seed_regression_rejected": true
+}

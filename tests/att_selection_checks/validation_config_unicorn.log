@@ -1,0 +1,64 @@
+Training output: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333
+PPO clipping: fixed_clipping
+[Validation setup] metric=ATT num_seeds=2 seeds=[23001, 23002] policy_seed=321 interval=2 max_steps=600
+PPO variant: unicorn
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Sampling runtime] {'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1', 'OMP_WAIT_POLICY': 'PASSIVE'}
+2026-11-30 16:16:16,211	INFO worker.py:1553 -- Started a local Ray instance.
+[2m[36m(Runner pid=557196)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[2m[36m(Runner pid=557196)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[2m[36m(Runner pid=557196)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[2m[36m(Runner pid=557196)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Checkpoint] committed update=0 -> /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/models/checkpoints/checkpoint_00000000.pkl
+[2m[36m(Runner pid=557196)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=557196)[0m Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=557196)[0m 1 | Reward: -0.0638095238095238, Length: 4, Run Time: 0.19 s
+[Training] completed update 1/3
+[Checkpoint] committed update=1 -> /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/models/checkpoints/checkpoint_00000001.pkl
+[2m[36m(Runner pid=557196)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=557196)[0m Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=557196)[0m 2 | Reward: -0.059047619047619036, Length: 4, Run Time: 0.10 s
+[Training] completed update 2/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Validation progress] 1/2 network=grid_network_5_5 traffic_seed=23001
+Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=23001 ATT=339.014s AWT=194.290s AQL=5.864veh/intersection completed=69
+[Paper metrics] seed=23001 Queue Length=0.860, Speed=3.218, Intersection Delay=25.087, Trip Completion Rate=0.115, Trip Time=339.014, Trip Delay=250.810
+0 || Episode Length: 40 || Episode Reward: -6.193333333333333 || Action Change: 0.7830000000000001
+[Validation progress] 2/2 network=grid_network_5_5 traffic_seed=23002
+Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=23002 ATT=303.382s AWT=170.218s AQL=6.167veh/intersection completed=55
+[Paper metrics] seed=23002 Queue Length=0.916, Speed=2.933, Intersection Delay=30.700, Trip Completion Rate=0.092, Trip Time=303.382, Trip Delay=221.254
+1 || Episode Length: 40 || Episode Reward: -5.961904761904761 || Action Change: 0.7800000000000002
+Evaluation metrics: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/update_00000002/data/metrics.json
+[Validation] update=2 valid=True ATT=321.19815546772065 best_update=2 reason=None
+[Checkpoint] committed update=2 -> /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/models/checkpoints/checkpoint_00000002.pkl
+[2m[36m(Runner pid=557196)[0m Worker 0 || Reset Environment
+[2m[36m(Runner pid=557196)[0m Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[2m[36m(Runner pid=557196)[0m 3 | Reward: -0.05333333333333333, Length: 4, Run Time: 0.09 s
+[Training] completed update 3/3
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Validation progress] 1/2 network=grid_network_5_5 traffic_seed=23001
+Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/update_00000003/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=23001 ATT=341.132s AWT=196.088s AQL=5.863veh/intersection completed=68
+[Paper metrics] seed=23001 Queue Length=0.860, Speed=3.220, Intersection Delay=25.106, Trip Completion Rate=0.113, Trip Time=341.132, Trip Delay=252.468
+0 || Episode Length: 40 || Episode Reward: -6.175238095238095 || Action Change: 0.7810000000000002
+[Validation progress] 2/2 network=grid_network_5_5 traffic_seed=23002
+Generate Grid 5x5 sumocfg file: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/update_00000003/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=23002 ATT=274.839s AWT=149.786s AQL=6.125veh/intersection completed=56
+[Paper metrics] seed=23002 Queue Length=0.906, Speed=2.959, Intersection Delay=30.032, Trip Completion Rate=0.093, Trip Time=274.839, Trip Delay=197.977
+1 || Episode Length: 40 || Episode Reward: -5.74952380952381 || Action Change: 0.7770000000000002
+Evaluation metrics: /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/update_00000003/data/metrics.json
+[Validation] update=3 valid=True ATT=307.98581932773106 best_update=3 reason=None
+[Checkpoint] committed update=3 -> /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/models/checkpoints/checkpoint_00000003.pkl
+[Convergence] insufficient_data; estimated update=None; see /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/convergence/summary.json
+[Training] finished (max_episodes); best update=3; see /tmp/validation-config-7y63b5vw/source/train_outputs/Unicorn/Unicorn_20261130_161614_367333/validation/selection.json

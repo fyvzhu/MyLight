@@ -27,12 +27,15 @@ def validate_network(root, algorithm, checkpoint, network=None):
         evaluator = Evaluator(env, model, run)
         evaluator.load_model(checkpoint, validation=True)
         for index, seed in enumerate(VALIDATION_PARAMS.SEEDS):
+            print(f'[Validation progress] {index+1}/{VALIDATION_PARAMS.NUM_SEEDS} '
+                  f'network={env.net_file_name} traffic_seed={seed}', flush=True)
             evaluator.evaluate(index, seed)
         evaluator.output_eval_data()
         path = run.data / 'metrics.json'
         report = json.loads(path.read_text())
         report['stage'] = 'validation'
         report['seeds'] = VALIDATION_PARAMS.SEEDS
+        report['num_seeds'] = VALIDATION_PARAMS.NUM_SEEDS
         report['policy_seed'] = VALIDATION_PARAMS.POLICY_SEED
         report['max_steps'] = VALIDATION_PARAMS.MAX_STEPS
         report['checkpoint_sha256'] = hashlib.sha256(Path(checkpoint).read_bytes()).hexdigest()
@@ -50,7 +53,8 @@ def validate(root, algorithm, checkpoint):
     reports = {item['name']: validate_network(root/item['name'], algorithm, checkpoint, item['name'])
                for item in SCENARIO_PARAMS.NETWORKS}
     report = merge_validation(reports)
-    report.update(seeds=VALIDATION_PARAMS.SEEDS, policy_seed=VALIDATION_PARAMS.POLICY_SEED,
+    report.update(seeds=VALIDATION_PARAMS.SEEDS, num_seeds=VALIDATION_PARAMS.NUM_SEEDS,
+                  policy_seed=VALIDATION_PARAMS.POLICY_SEED,
                   max_steps=VALIDATION_PARAMS.MAX_STEPS)
     report['checkpoint_sha256'] = hashlib.sha256(Path(checkpoint).read_bytes()).hexdigest()
     (root/'data').mkdir(exist_ok=True)

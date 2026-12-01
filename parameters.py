@@ -76,15 +76,17 @@ _config['training'] = _training
 _workers = _worker_networks(_training)
 _joint = _training['mode'] == 'joint'
 _layout = _joint_layout(_training, _Path(__file__).parent) if _joint else None
-if not isinstance(_validation, dict) or set(_validation) != {'interval', 'seeds', 'policy_seed', 'max_steps', 'metric'}:
-    raise ValueError('validation must contain only interval, seeds, policy_seed, max_steps and metric')
-for _key in ('interval', 'max_steps'):
+if not isinstance(_validation, dict) or set(_validation) != {'interval', 'num_seeds', 'seeds', 'policy_seed', 'max_steps', 'metric'}:
+    raise ValueError('validation must contain only interval, num_seeds, seeds, policy_seed, max_steps and metric')
+for _key in ('interval', 'num_seeds', 'max_steps'):
     if type(_validation[_key]) is not int or _validation[_key] < 1:
         raise ValueError(f'validation.{_key} must be a positive integer')
 if (not isinstance(_validation['seeds'], list) or not _validation['seeds']
         or any(type(s) is not int or not 0 <= s < 100000 for s in _validation['seeds'])
         or len(set(_validation['seeds'])) != len(_validation['seeds'])):
     raise ValueError('validation.seeds must be distinct integers in [0, 100000)')
+if _validation['num_seeds'] != len(_validation['seeds']):
+    raise ValueError('validation.num_seeds must equal the number of entries in validation.seeds')
 if type(_validation['policy_seed']) is not int or not 0 <= _validation['policy_seed'] < 2**32:
     raise ValueError('validation.policy_seed must be an integer in [0, 2**32)')
 if _validation['metric'] != 'ATT':
@@ -149,6 +151,7 @@ class EARLY_STOPPING_PARAMS:
 
 class VALIDATION_PARAMS:
     INTERVAL = _validation['interval']
+    NUM_SEEDS = _validation['num_seeds']
     SEEDS = _validation['seeds']
     POLICY_SEED = _validation['policy_seed']
     MAX_STEPS = _validation['max_steps']

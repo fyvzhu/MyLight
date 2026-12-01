@@ -1,0 +1,17 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Development] traffic=64021 policy=20261 collection=True
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/common_data/seed_0_stage_300/collection_64021/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64021 ATT=376.942s AWT=184.250s AQL=9.702veh/intersection completed=3713
+[Paper metrics] seed=64021 Queue Length=1.270, Speed=4.937, Intersection Delay=18.729, Trip Completion Rate=1.031, Trip Time=376.942, Trip Delay=276.608
+0 || Episode Length: 240 || Episode Reward: -40.95809523809522 || Action Change: 0.6400000000000011
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/common_data/seed_0_stage_300/collection_64021/data/metrics.json
+[Development] traffic=64022 policy=20262 collection=True
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/common_data/seed_0_stage_300/collection_64022/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64022 ATT=368.759s AWT=174.510s AQL=9.440veh/intersection completed=3726
+[Paper metrics] seed=64022 Queue Length=1.207, Speed=4.955, Intersection Delay=14.660, Trip Completion Rate=1.035, Trip Time=368.759, Trip Delay=268.527
+0 || Episode Length: 240 || Episode Reward: -40.116190476190454 || Action Change: 0.6123333333333342
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/common_data/seed_0_stage_300/collection_64022/data/metrics.json
+[Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/isr_grid5x5_v1/cases/baseline_seed_0/stages/300/representation.json

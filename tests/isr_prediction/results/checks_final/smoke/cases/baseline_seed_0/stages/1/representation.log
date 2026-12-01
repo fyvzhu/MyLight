@@ -1,0 +1,17 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Development] traffic=64021 policy=20261 collection=True
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_1/collection_64021/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64021 ATT=309.053s AWT=181.816s AQL=6.155veh/intersection completed=38
+[Paper metrics] seed=64021 Queue Length=0.915, Speed=2.830, Intersection Delay=33.886, Trip Completion Rate=0.063, Trip Time=309.053, Trip Delay=229.534
+0 || Episode Length: 40 || Episode Reward: -5.524761904761903 || Action Change: 0.7750000000000001
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_1/collection_64021/data/metrics.json
+[Development] traffic=64022 policy=20262 collection=True
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_1/collection_64022/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64022 ATT=329.236s AWT=189.528s AQL=6.050veh/intersection completed=72
+[Paper metrics] seed=64022 Queue Length=0.873, Speed=2.914, Intersection Delay=25.285, Trip Completion Rate=0.120, Trip Time=329.236, Trip Delay=241.433
+0 || Episode Length: 40 || Episode Reward: -5.432380952380951 || Action Change: 0.762
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_1/collection_64022/data/metrics.json
+[Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/stages/1/representation.json

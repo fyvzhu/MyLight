@@ -1,0 +1,62 @@
+{
+  "identity": {
+    "checkpoint_sha256": "7783e326961077a22ad85a2cc572da0c055c123c7f787f9159131fbadb62a83a",
+    "stage": 1,
+    "training_seed": 0
+  },
+  "baseline_data_sha256": "65ebe93c8d79135a9162ba94dd09163b37501afd97910ef34f4f39ea37b29067",
+  "targets": [
+    "15s incoming stopped proxy",
+    "60s incoming stopped proxy",
+    "15s incoming occupancy proxy",
+    "60s incoming occupancy proxy"
+  ],
+  "split": "whole episode: first traffic seed train, second traffic seed test",
+  "probes": {
+    "isr_mu": {
+      "rmse": [
+        0.06395692294465363,
+        0.07548372718253801,
+        0.06354062684304963,
+        0.07440152312515232
+      ],
+      "r_squared": [
+        0.40828554226966973,
+        0.22859348215804576,
+        0.4419335139759065,
+        0.2661257171416014
+      ]
+    },
+    "phase_topology_only": {
+      "rmse": [
+        0.07912521572229532,
+        0.08394166816894236,
+        0.08047282453416403,
+        0.08354445552092978
+      ],
+      "r_squared": [
+        0.09433648417268614,
+        0.04603635840706888,
+        0.10487962572545217,
+        0.07467715988475865
+      ]
+    },
+    "raw_observation_phase_topology": {
+      "rmse": [
+        0.044413671110105093,
+        0.07035940116061855,
+        0.03866594799519302,
+        0.06699372539718994
+      ],
+      "r_squared": [
+        0.7146549105506348,
+        0.32977457261315013,
+        0.793347683744231,
+        0.4049872474719034
+      ]
+    }
+  },
+  "isr_variance": 0.0012089220027528523,
+  "within_junction_phase_variance": 0.0006303877021168562,
+  "effective_rank": 11.676388935072646
+}

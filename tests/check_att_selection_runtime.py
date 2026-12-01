@@ -76,7 +76,7 @@ def configure(source, workers=6, rounds=2, joint=False, combo=False, early=False
     cfg['clipping'] = 'kl2clip' if combo else 'fixed_clipping'
     cfg['advanced_vae'] = combo
     cfg['aes'] = combo
-    cfg['validation'].update(interval=1,seeds=[21001,21002],max_steps=600)
+    cfg['validation'].update(interval=1,num_seeds=2,seeds=[21001,21002],max_steps=600)
     cfg['evaluation'].update(seeds=[51001],max_steps=600)
     cfg['checkpoints'].update(interval=1,keep=3)
     cfg['early_stopping'].update(enabled=early,min_updates=0,patience=1,

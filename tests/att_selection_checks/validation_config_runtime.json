@@ -1,0 +1,68 @@
+{
+  "status": "passed",
+  "cases": [
+    {
+      "method": "unicorn",
+      "updates": 3,
+      "validation_updates": [
+        2,
+        3
+      ],
+      "num_seeds": 2,
+      "seeds": [
+        23001,
+        23002
+      ],
+      "policy_seed": 321,
+      "max_steps": 600,
+      "best_update": 3,
+      "best_score": 307.98581932773106,
+      "status": "passed"
+    },
+    {
+      "method": "disppo",
+      "updates": 1,
+      "validation_updates": [
+        1
+      ],
+      "num_seeds": 10,
+      "seeds": [
+        23101,
+        23102,
+        23103,
+        23104,
+        23105,
+        23106,
+        23107,
+        23108,
+        23109,
+        23110
+      ],
+      "policy_seed": 654,
+      "max_steps": 615,
+      "best_update": 1,
+      "best_score": 345.25139590143215,
+      "status": "passed"
+    },
+    {
+      "method": "heterolight",
+      "updates": 1,
+      "validation_updates": [
+        1
+      ],
+      "num_seeds": 1,
+      "seeds": [
+        23201
+      ],
+      "policy_seed": 987,
+      "max_steps": 600,
+      "best_update": 1,
+      "best_score": 352.35,
+      "status": "passed"
+    }
+  ],
+  "new_dependencies": [],
+  "scope": "Short real CPU/Ray/SUMO/PPO correctness checks; not performance evaluation.",
+  "source_maps_unchanged": true,
+  "models_retained": false
+}

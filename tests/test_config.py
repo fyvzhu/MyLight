@@ -63,6 +63,30 @@ class ConfigTests(unittest.TestCase):
                 self.assertNotEqual(result.returncode,0)
                 self.assertIn('validation',result.stderr)
 
+    def test_validation_accepts_explicit_seed_counts(self):
+        defaults = yaml.safe_load((ROOT/'config.yaml').read_text())['validation']
+        for count in (1, 3, 10):
+            validation = dict(defaults, num_seeds=count, seeds=list(range(23001, 23001+count)),
+                              interval=7, policy_seed=321, max_steps=615)
+            with self.subTest(count=count):
+                result = self.read_settings({'max_episodes': 1, 'sumo': {'backend': 'libsumo'},
+                                             'validation': validation})
+                self.assertEqual(result.returncode, 0, result.stderr)
+
+    def test_invalid_validation_seed_counts_have_no_fallback(self):
+        defaults = yaml.safe_load((ROOT/'config.yaml').read_text())['validation']
+        invalid = [dict(defaults, num_seeds=v) for v in (0, -1, True, 1.5, '5', None, 10)]
+        invalid.append({k: v for k, v in defaults.items() if k != 'num_seeds'})
+        invalid.extend([dict(defaults, num_seeds=2, seeds=[23001, 23001]),
+                        dict(defaults, num_seeds=1, seeds=[100000]),
+                        dict(defaults, num_seeds=1, seeds=[1000])])
+        for validation in invalid:
+            with self.subTest(validation=validation):
+                result = self.read_settings({'max_episodes': 1, 'sumo': {'backend': 'libsumo'},
+                                             'validation': validation})
+                self.assertNotEqual(result.returncode, 0)
+                self.assertTrue('validation' in result.stderr.lower(), result.stderr)
+
     def test_real_training_stops_at_yaml_limit(self):
         # max_episodes counts completed PPO updates, with no off-by-one.
         original_config = (ROOT / 'config.yaml').read_text()
@@ -74,7 +98,7 @@ class ConfigTests(unittest.TestCase):
                 settings = yaml.safe_load(original_config)
                 settings['max_episodes'] = limit
                 settings['training']['networks'][0]['workers'] = 1
-                settings['validation'].update(seeds=[21001],max_steps=600)
+                settings['validation'].update(num_seeds=1,seeds=[21001],max_steps=600)
                 (source / 'config.yaml').write_text(yaml.safe_dump(settings))
                 parameter_file = source / 'parameters.py'
                 text = parameter_file.read_text()

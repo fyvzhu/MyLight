@@ -1,0 +1,90 @@
+stage: evaluate
+algorithm: Unicorn
+run_dir: /root/autodl-tmp/Unicorn-main/evaluate_outputs/Unicorn/Unicorn_20261201_120056_961066
+sumo:
+  BACKEND: libsumo
+  ALL_DATASETS:
+  - cologne_network_8
+  - ingolstadt_network_21
+  - arterial_network_4_4
+  - grid_network_4_4
+  - shaoxing_network_7
+  - shenzhen_network_29
+  NET_NAME: grid_network_5_5
+  CO_TRAIN: false
+  GUI: false
+  RANDOM_SEED: true
+  OBS_SHARING: false
+  REWARD_DETECTOR: true
+  REGIONAL_REWARD: true
+  MAX_DISTANCE: null
+  SEED: 1
+  MAX_SUMO_STEP: 3600
+  GREEN_DURATION: 15
+  YELLOW_DURATION: 5
+  TELEPORT_TIME: 300
+  END_TIME: 300
+  PERIOD: 2
+  MIN_DIS: 200
+  FRINGE_FACTOR: 3
+  PEAK_FLOW1: 1100
+  PEAK_FLOW2: 925
+  INIT_DENSITY: 0
+  FLOW: 325
+  SG_FLOW: 1100
+  NET_PATH: /root/autodl-tmp/Unicorn-main/maps/grid_network_5_5
+  CONFIG_PATH: /root/autodl-tmp/Unicorn-main/maps/grid_network_5_5/grid_network_5_5_config.json
+output_ild: false
+evaluation:
+  ALGORITHM: Unicorn
+  CHECKPOINT: train_outputs/Unicorn/Unicorn_20261130_163237_748507/models/best_model.pkl
+  NETWORK: grid_network_5_5
+  SEEDS:
+  - 1000
+  - 1100
+  - 1200
+  - 1300
+  - 1400
+  - 1500
+  - 1600
+  - 1700
+  - 1800
+  - 1900
+  POLICY_SEED: 21
+  MAX_STEPS: 3600
+checkpoint:
+  path: /root/autodl-tmp/Unicorn-main/train_outputs/Unicorn/Unicorn_20261130_163237_748507/models/best_model.pkl
+  sha256: a1f2bb06de103e37c30ae09fb27322478466f9b4726b38b4a227f602152b5ffc
+model_source:
+  training_network: grid_network_5_5
+  completed_updates: 1050
+  schema:
+    algorithm: Unicorn
+    observation: V1
+    input_dim:
+    - 12
+    - 8
+    int_vec_dim: 55
+    max_phases: 5
+  selection:
+    rule: trex_inspired_validation_att_v1
+    metric: ATT
+    score: 358.3388644355758
+    validation_seeds:
+    - 2000
+    - 2100
+    - 2200
+    - 2300
+    - 2400
+    - 2500
+    - 2600
+    - 2700
+    - 2800
+    - 2900
+    num_seeds: 10
+    policy_seed: 2026
+    max_steps: 3600
+    aggregation: equal weight per network mean over validation seeds
+  ppo:
+    variant: unicorn
+    disppo: null

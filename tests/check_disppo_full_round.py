@@ -22,7 +22,7 @@ def main():
         cfg=yaml.safe_load((source/'config.yaml').read_text())
         cfg['ppo_variant']='disppo'
         cfg['max_episodes']=1
-        cfg['validation'].update(seeds=[21001],max_steps=600)
+        cfg['validation'].update(num_seeds=1,seeds=[21001],max_steps=600)
         cfg['evaluation']['seeds']=[1000]
         (source/'config.yaml').write_text(yaml.safe_dump(cfg))
         before=map_hashes(source)

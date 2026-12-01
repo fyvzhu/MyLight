@@ -26,7 +26,7 @@ def configure(source, rounds=3, interval=1, workers=2):
     if 'networks' in cfg['training']:
         cfg['training']['networks'][0]['workers'] = workers
     cfg['checkpoints']['interval'] = 1
-    cfg['validation'].update(interval=interval, seeds=[21001,21002], max_steps=600)
+    cfg['validation'].update(interval=interval, num_seeds=2, seeds=[21001,21002], max_steps=600)
     cfg['evaluation'].update(seeds=[1000,1100], max_steps=600)
     (source/'config.yaml').write_text(yaml.safe_dump(cfg))
     path = source/'parameters.py'
@@ -143,6 +143,118 @@ class SelectionUnitTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError,'schema'):load_weights(path,model,env,'Unicorn','cpu')
 
 
+class ValidationConfigRuntimeTests(unittest.TestCase):
+    def test_yaml_settings_reach_real_training_validation_and_best_model(self):
+        # Exercise the production entrypoints, actual Ray sampling, SUMO and PPO.
+        # Only training duration/device are shortened in a disposable source copy.
+        out = ROOT/'tests/att_selection_checks'
+        out.mkdir(exist_ok=True)
+        results = []
+        cases = [
+            ('unicorn', 'Unicorn', 'driver_unicorn.py', 'unicorn', 3, 2, [23001, 23002], 321, 600),
+            ('disppo', 'Unicorn', 'driver_unicorn.py', 'disppo', 1, 2, list(range(23101, 23111)), 654, 615),
+            ('heterolight', 'HeteroLight', 'driver_heterolight.py', 'unicorn', 1, 1, [23201], 987, 600),
+        ]
+        with tempfile.TemporaryDirectory(prefix='validation-config-') as directory:
+            source = copy_source(Path(directory)/'source')
+            original = yaml.safe_load((source/'config.yaml').read_text())
+            path = source/'parameters.py'
+            text = path.read_text()
+            for before, after in {
+                'MAX_SUMO_STEP       = 3600': 'MAX_SUMO_STEP       = 60',
+                'USE_GPU             = True': 'USE_GPU             = False',
+                'NUM_GPU             = 1': 'NUM_GPU             = 0',
+                "'OMP_NUM_THREADS': '14'": "'OMP_NUM_THREADS': '1'",
+                "'MKL_NUM_THREADS': '14'": "'MKL_NUM_THREADS': '1'",
+            }.items():
+                self.assertEqual(text.count(before), 1, before)
+                text = text.replace(before, after)
+            path.write_text(text)
+            (source/'validation_config_probe.py').write_text('''
+import ray, runpy, sys, tempfile
+init = ray.init
+with tempfile.TemporaryDirectory(prefix='validation-ray-') as runtime:
+    ray.init = lambda **kw: init(**{**kw, 'address': 'local', 'include_dashboard': False,
+        'object_store_memory': 512 * 1024**2, '_temp_dir': runtime})
+    sys.argv = sys.argv[1:]
+    runpy.run_path(sys.argv[0], run_name='__main__')
+''')
+            before_maps = map_hashes(source)
+            for label, algorithm, driver, variant, rounds, interval, seeds, policy, seconds in cases:
+                with self.subTest(label=label):
+                    import copy
+                    cfg = copy.deepcopy(original)
+                    cfg.update(max_episodes=rounds, ppo_variant=variant,
+                               clipping='fixed_clipping', advanced_vae=False, aes=False)
+                    cfg['training']['networks'] = [{'name': 'grid_network_5_5', 'workers': 1}]
+                    cfg['training']['mode'] = 'single'
+                    cfg['validation'].update(interval=interval, num_seeds=len(seeds), seeds=seeds,
+                                             policy_seed=policy, max_steps=seconds)
+                    cfg['evaluation'].update(seeds=[91001], checkpoint=None)
+                    cfg['checkpoints'].update(interval=1, keep=2)
+                    cfg['early_stopping']['enabled'] = False
+                    (source/'config.yaml').write_text(yaml.safe_dump(cfg))
+                    print(f'[Validation config test] {label}: {rounds} updates, '
+                          f'{len(seeds)} validation seeds, policy={policy}, seconds={seconds}', flush=True)
+                    output = command(source, ['validation_config_probe.py', driver], timeout=300,
+                                     extra_env={'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1',
+                                                'OPENBLAS_NUM_THREADS': '1'})
+                    (out/f'validation_config_{label}.log').write_text(output)
+                    self.assertEqual(output.count('[Training] completed update'), rounds)
+                    self.assertIn(f'num_seeds={len(seeds)} seeds={seeds} policy_seed={policy} '
+                                  f'interval={interval} max_steps={seconds}', output)
+                    run = sorted((source/'train_outputs'/algorithm).iterdir())[-1]
+                    saved_cfg = yaml.safe_load((run/'config.yaml').read_text())
+                    self.assertEqual(saved_cfg['settings']['validation'], cfg['validation'])
+                    self.assertEqual(saved_cfg['validation']['NUM_SEEDS'], len(seeds))
+                    selection = json.loads((run/'validation/selection.json').read_text())
+                    updates = [u for u in range(1, rounds+1) if u % interval == 0 or u == rounds]
+                    self.assertEqual([r['completed_updates'] for r in selection['history']], updates)
+                    self.assertEqual(output.count('[Validation progress]'), len(seeds)*len(updates))
+                    for update in updates:
+                        report = json.loads((run/f'validation/update_{update:08d}/data/metrics.json').read_text())
+                        self.assertEqual(report['num_seeds'], len(seeds))
+                        self.assertEqual(report['seeds'], seeds)
+                        self.assertEqual(report['policy_seed'], policy)
+                        self.assertEqual(report['max_steps'], seconds)
+                        self.assertEqual([r['seed'] for r in report['episodes']], seeds)
+                        self.assertEqual([r['simulation_seconds'] for r in report['episodes']],
+                                         [seconds]*len(seeds))
+                        expected = sum(r['ATT'] for r in report['episodes']) / len(seeds)
+                        record = next(r for r in selection['history'] if r['completed_updates'] == update)
+                        self.assertTrue(record['valid'], record['reason'])
+                        self.assertEqual(record['score'], expected)
+                    best = torch.load(run/'models/best_model.pkl', map_location='cpu')
+                    expected = min((r['score'], r['completed_updates']) for r in selection['history'])
+                    self.assertEqual((selection['best_score'], best['completed_updates']), expected)
+                    self.assertEqual(best['validation_seeds'], seeds)
+                    self.assertEqual(best['selection']['num_seeds'], len(seeds))
+                    self.assertEqual(best['selection']['policy_seed'], policy)
+                    self.assertEqual(best['selection']['max_steps'], seconds)
+                    if algorithm == 'Unicorn':
+                        self.assertEqual(best['ppo']['variant'], variant)
+                    checkpoint = sorted((run/'models/checkpoints').glob('*.pkl'))[-1]
+                    state = torch.load(checkpoint, map_location='cpu')
+                    self.assertEqual(state['training_state']['contract']['validation']['NUM_SEEDS'], len(seeds))
+                    # Changing the validation plan cannot silently resume an old run.
+                    cfg['validation']['policy_seed'] += 1
+                    (source/'config.yaml').write_text(yaml.safe_dump(cfg))
+                    with self.assertRaisesRegex(AssertionError, 'frozen checkpoint configuration'):
+                        command(source, ['validation_config_probe.py', driver, '--resume-run', str(run)],
+                                timeout=45, extra_env={'OMP_NUM_THREADS': '1', 'MKL_NUM_THREADS': '1',
+                                                       'OPENBLAS_NUM_THREADS': '1'})
+                    results.append({'method': label, 'updates': rounds, 'validation_updates': updates,
+                                    'num_seeds': len(seeds), 'seeds': seeds, 'policy_seed': policy,
+                                    'max_steps': seconds, 'best_update': best['completed_updates'],
+                                    'best_score': best['selection']['score'], 'status': 'passed'})
+                    print(f'[Validation config test] {label}: passed', flush=True)
+            self.assertEqual(before_maps, map_hashes(source))
+        (out/'validation_config_runtime.json').write_text(json.dumps({
+            'status': 'passed', 'cases': results, 'new_dependencies': [],
+            'scope': 'Short real CPU/Ray/SUMO/PPO correctness checks; not performance evaluation.',
+            'source_maps_unchanged': True, 'models_retained': False}, indent=2)+'\n')
+
+
 class RealTrainingTests(unittest.TestCase):
     def test_both_drivers_validate_select_and_evaluate(self):
         with tempfile.TemporaryDirectory(prefix='uselect-') as tmp:
@@ -213,6 +325,7 @@ import driver_heterolight
 p=Path('config.yaml'); cfg=yaml.safe_load(p.read_text())
 cfg['training']['networks'][0]['name']='grid_network_4_4'
 cfg['validation']['seeds']=[22001]
+cfg['validation']['num_seeds']=1
 cfg['validation']['max_steps']=60
 p.write_text(yaml.safe_dump(cfg))
 driver_heterolight.main()

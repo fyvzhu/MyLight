@@ -195,6 +195,10 @@ def train(algorithm, Model, Runner, combine, update, log_metrics, resume_run=Non
         run.save_config()
     print('Training output:', run.root, flush=True)
     print('PPO clipping:', NETWORK_PARAMS.CLIPPING, flush=True)
+    print(f'[Validation setup] metric={VALIDATION_PARAMS.METRIC} '
+          f'num_seeds={VALIDATION_PARAMS.NUM_SEEDS} seeds={VALIDATION_PARAMS.SEEDS} '
+          f'policy_seed={VALIDATION_PARAMS.POLICY_SEED} interval={VALIDATION_PARAMS.INTERVAL} '
+          f'max_steps={VALIDATION_PARAMS.MAX_STEPS}', flush=True)
     if INPUT_PARAMS.CO_TRAIN:
         print('Joint training:', scenario_metadata(), flush=True)
     if algorithm == 'Unicorn':
@@ -356,6 +360,9 @@ def train(algorithm, Model, Runner, combine, update, log_metrics, resume_run=Non
                     candidate['selection'] = {'rule': SELECTION_RULE,
                                               'metric': VALIDATION_PARAMS.METRIC, 'score': score,
                                               'validation_seeds': VALIDATION_PARAMS.SEEDS,
+                                               'num_seeds': VALIDATION_PARAMS.NUM_SEEDS,
+                                               'policy_seed': VALIDATION_PARAMS.POLICY_SEED,
+                                               'max_steps': VALIDATION_PARAMS.MAX_STEPS,
                                               'aggregation': 'equal weight per network mean over validation seeds'}
                     selection['best_weights'] = candidate
                 stop_now = observe_validation(selection['early_stopping'], completed, score,

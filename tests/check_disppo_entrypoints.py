@@ -36,7 +36,7 @@ def main():
         cfg['max_episodes']=2
         cfg['ppo_variant']='disppo'
         cfg['checkpoints'].update(interval=1,keep=2)
-        cfg['validation'].update(interval=2,seeds=[21001],max_steps=600)
+        cfg['validation'].update(interval=2,num_seeds=1,seeds=[21001],max_steps=600)
         cfg['evaluation'].update(seeds=[1000],max_steps=600)
         cfg['early_stopping']['enabled']=False
 

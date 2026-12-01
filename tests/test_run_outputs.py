@@ -93,7 +93,7 @@ class RunOutputTests(unittest.TestCase):
             parameter.write_text(text)
             cfg=yaml.safe_load((source/'config.yaml').read_text());cfg['max_episodes']=2
             cfg['training']['networks'][0]['workers']=2
-            cfg['validation'].update(seeds=[21001],max_steps=600)
+            cfg['validation'].update(num_seeds=1,seeds=[21001],max_steps=600)
             (source/'config.yaml').write_text(yaml.safe_dump(cfg))
             checkpoints={}
             for algorithm,script in [('Unicorn','driver_unicorn.py'),('HeteroLight','driver_heterolight.py'),('Unicorn','driver_unicorn.py')]:

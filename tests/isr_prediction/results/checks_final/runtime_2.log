@@ -1,0 +1,158 @@
+Study: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke
+Methods: ['baseline', 'isr_one_step', 'isr_td']; until=2; automatic recovery enabled
+Sequential execution preserves available resources for other terminals. Root config is frozen.
+[baseline/seed0] Training output: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/train
+[baseline/seed0] PPO clipping: fixed_clipping
+[baseline/seed0] [Validation setup] metric=ATT num_seeds=1 seeds=[62001] policy_seed=2026 interval=1 max_steps=600
+[baseline/seed0] PPO variant: unicorn
+[baseline/seed0] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline/seed0] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline/seed0] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline/seed0] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline/seed0] [Resume] completed updates=1; continuing in the same directory
+[baseline/seed0] [Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[baseline/seed0] 2026-11-30 22:11:10,892	INFO worker.py:1553 -- Started a local Ray instance.
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m Worker 0 || Reset Environment
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline/seed0] [PPO] update=2/2 Actor+Critic epochs=6
+[baseline/seed0] [2m[36m(Runner pid=748377)[0m 2 | Reward: -0.26666666666666666, Length: 8, Run Time: 0.16 s
+[baseline/seed0] [ISR] update=2/2 coefficient=None PPO_seconds=0.7
+[baseline/seed0] [Training] completed update 2/2500
+[baseline/seed0] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline/seed0] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline/seed0] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline/seed0] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline/seed0] [Validation progress] 1/1 network=grid_network_5_5 traffic_seed=62001
+[baseline/seed0] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline/seed0] [Metrics] seed=62001 ATT=316.722s AWT=180.278s AQL=6.048veh/intersection completed=72
+[baseline/seed0] [Paper metrics] seed=62001 Queue Length=0.875, Speed=3.121, Intersection Delay=20.911, Trip Completion Rate=0.120, Trip Time=316.722, Trip Delay=232.370
+[baseline/seed0] 0 || Episode Length: 40 || Episode Reward: -6.1466666666666665 || Action Change: 0.7890000000000004
+[baseline/seed0] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/train/validation/update_00000002/data/metrics.json
+[baseline/seed0] [Validation] update=2 valid=True ATT=316.72222222222223 best_update=1 reason=None
+[baseline/seed0] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/train/models/checkpoints/checkpoint_00000002.pkl
+[baseline/seed0] [Stage complete] baseline update=2; continue with a larger --until
+[baseline/traffic] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline/traffic] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline/traffic] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline/traffic] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline/traffic] [Development] traffic=64001 policy=21 collection=False
+[baseline/traffic] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/stages/2/development/traffic_64001_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline/traffic] [Metrics] seed=64001 ATT=264.857s AWT=141.304s AQL=5.971veh/intersection completed=56
+[baseline/traffic] [Paper metrics] seed=64001 Queue Length=0.848, Speed=3.289, Intersection Delay=20.317, Trip Completion Rate=0.093, Trip Time=264.857, Trip Delay=183.333
+[baseline/traffic] 0 || Episode Length: 40 || Episode Reward: -5.907619047619048 || Action Change: 0.7950000000000004
+[baseline/traffic] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/stages/2/development/traffic_64001_policy_21/data/metrics.json
+[baseline/traffic] [Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/stages/2/traffic.json
+[baseline/representation] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[baseline/representation] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[baseline/representation] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[baseline/representation] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[baseline/representation] [Development] traffic=64021 policy=20261 collection=True
+[baseline/representation] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_2/collection_64021/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline/representation] [Metrics] seed=64021 ATT=309.053s AWT=181.816s AQL=6.155veh/intersection completed=38
+[baseline/representation] [Paper metrics] seed=64021 Queue Length=0.915, Speed=2.830, Intersection Delay=33.886, Trip Completion Rate=0.063, Trip Time=309.053, Trip Delay=229.534
+[baseline/representation] 0 || Episode Length: 40 || Episode Reward: -5.524761904761903 || Action Change: 0.7750000000000001
+[baseline/representation] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_2/collection_64021/data/metrics.json
+[baseline/representation] [Development] traffic=64022 policy=20262 collection=True
+[baseline/representation] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_2/collection_64022/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[baseline/representation] [Metrics] seed=64022 ATT=329.236s AWT=189.528s AQL=6.050veh/intersection completed=72
+[baseline/representation] [Paper metrics] seed=64022 Queue Length=0.873, Speed=2.914, Intersection Delay=25.285, Trip Completion Rate=0.120, Trip Time=329.236, Trip Delay=241.433
+[baseline/representation] 0 || Episode Length: 40 || Episode Reward: -5.432380952380951 || Action Change: 0.762
+[baseline/representation] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/common_data/seed_0_stage_2/collection_64022/data/metrics.json
+[baseline/representation] [Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/baseline_seed_0/stages/2/representation.json
+[isr_one_step/seed0] Training output: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/train
+[isr_one_step/seed0] PPO clipping: fixed_clipping
+[isr_one_step/seed0] [Validation setup] metric=ATT num_seeds=1 seeds=[62001] policy_seed=2026 interval=1 max_steps=600
+[isr_one_step/seed0] PPO variant: unicorn
+[isr_one_step/seed0] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_one_step/seed0] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_one_step/seed0] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_one_step/seed0] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_one_step/seed0] [Resume] completed updates=1; continuing in the same directory
+[isr_one_step/seed0] [Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[isr_one_step/seed0] 2026-11-30 22:11:36,462	INFO worker.py:1553 -- Started a local Ray instance.
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m Worker 0 || Reset Environment
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[isr_one_step/seed0] [PPO] update=2/2 Actor+Critic epochs=6
+[isr_one_step/seed0] [2m[36m(Runner pid=749341)[0m 2 | Reward: -0.26666666666666666, Length: 8, Run Time: 0.15 s
+[isr_one_step/seed0] [ISR] update=2/2 coefficient=0.002613305329860635 PPO_seconds=0.7
+[isr_one_step/seed0] [Training] completed update 2/2500
+[isr_one_step/seed0] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_one_step/seed0] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_one_step/seed0] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_one_step/seed0] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_one_step/seed0] [Validation progress] 1/1 network=grid_network_5_5 traffic_seed=62001
+[isr_one_step/seed0] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[isr_one_step/seed0] [Metrics] seed=62001 ATT=316.722s AWT=180.278s AQL=6.048veh/intersection completed=72
+[isr_one_step/seed0] [Paper metrics] seed=62001 Queue Length=0.875, Speed=3.121, Intersection Delay=20.911, Trip Completion Rate=0.120, Trip Time=316.722, Trip Delay=232.370
+[isr_one_step/seed0] 0 || Episode Length: 40 || Episode Reward: -6.1466666666666665 || Action Change: 0.7900000000000003
+[isr_one_step/seed0] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/train/validation/update_00000002/data/metrics.json
+[isr_one_step/seed0] [Validation] update=2 valid=True ATT=316.72222222222223 best_update=1 reason=None
+[isr_one_step/seed0] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/train/models/checkpoints/checkpoint_00000002.pkl
+[isr_one_step/seed0] [Stage complete] isr_one_step update=2; continue with a larger --until
+[isr_one_step/traffic] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_one_step/traffic] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_one_step/traffic] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_one_step/traffic] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_one_step/traffic] [Development] traffic=64001 policy=21 collection=False
+[isr_one_step/traffic] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/stages/2/development/traffic_64001_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[isr_one_step/traffic] [Metrics] seed=64001 ATT=264.857s AWT=141.286s AQL=6.001veh/intersection completed=56
+[isr_one_step/traffic] [Paper metrics] seed=64001 Queue Length=0.850, Speed=3.276, Intersection Delay=20.247, Trip Completion Rate=0.093, Trip Time=264.857, Trip Delay=183.373
+[isr_one_step/traffic] 0 || Episode Length: 40 || Episode Reward: -5.8638095238095245 || Action Change: 0.7960000000000004
+[isr_one_step/traffic] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/stages/2/development/traffic_64001_policy_21/data/metrics.json
+[isr_one_step/traffic] [Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/stages/2/traffic.json
+[isr_one_step/representation] [Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_one_step_seed_0/stages/2/representation.json
+[isr_td/seed0] Training output: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/train
+[isr_td/seed0] PPO clipping: fixed_clipping
+[isr_td/seed0] [Validation setup] metric=ATT num_seeds=1 seeds=[62001] policy_seed=2026 interval=1 max_steps=600
+[isr_td/seed0] PPO variant: unicorn
+[isr_td/seed0] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_td/seed0] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_td/seed0] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_td/seed0] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_td/seed0] [Resume] completed updates=1; continuing in the same directory
+[isr_td/seed0] [Sampling runtime] {'OMP_NUM_THREADS': '14', 'MKL_NUM_THREADS': '14', 'OMP_WAIT_POLICY': 'PASSIVE'}
+[isr_td/seed0] 2026-11-30 22:11:57,637	INFO worker.py:1553 -- Started a local Ray instance.
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m Worker 0 || Reset Environment
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/train/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[isr_td/seed0] [PPO] update=2/2 Actor+Critic epochs=6
+[isr_td/seed0] [2m[36m(Runner pid=750279)[0m 2 | Reward: -0.26666666666666666, Length: 8, Run Time: 0.15 s
+[isr_td/seed0] [ISR] update=2/2 coefficient=0.00520641012320745 PPO_seconds=0.8
+[isr_td/seed0] [Training] completed update 2/2500
+[isr_td/seed0] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_td/seed0] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_td/seed0] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_td/seed0] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_td/seed0] [Validation progress] 1/1 network=grid_network_5_5 traffic_seed=62001
+[isr_td/seed0] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/train/validation/update_00000002/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[isr_td/seed0] [Metrics] seed=62001 ATT=316.722s AWT=180.278s AQL=6.048veh/intersection completed=72
+[isr_td/seed0] [Paper metrics] seed=62001 Queue Length=0.875, Speed=3.121, Intersection Delay=20.911, Trip Completion Rate=0.120, Trip Time=316.722, Trip Delay=232.370
+[isr_td/seed0] 0 || Episode Length: 40 || Episode Reward: -6.1466666666666665 || Action Change: 0.7900000000000003
+[isr_td/seed0] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/train/validation/update_00000002/data/metrics.json
+[isr_td/seed0] [Validation] update=2 valid=True ATT=316.72222222222223 best_update=1 reason=None
+[isr_td/seed0] [Checkpoint] committed update=2 -> /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/train/models/checkpoints/checkpoint_00000002.pkl
+[isr_td/seed0] [Stage complete] isr_td update=2; continue with a larger --until
+[isr_td/traffic] Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+[isr_td/traffic] Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+[isr_td/traffic] Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+[isr_td/traffic] See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[isr_td/traffic] [Development] traffic=64001 policy=21 collection=False
+[isr_td/traffic] Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/stages/2/development/traffic_64001_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[isr_td/traffic] [Metrics] seed=64001 ATT=264.857s AWT=141.286s AQL=6.001veh/intersection completed=56
+[isr_td/traffic] [Paper metrics] seed=64001 Queue Length=0.850, Speed=3.276, Intersection Delay=20.247, Trip Completion Rate=0.093, Trip Time=264.857, Trip Delay=183.373
+[isr_td/traffic] 0 || Episode Length: 40 || Episode Reward: -5.8638095238095245 || Action Change: 0.7960000000000004
+[isr_td/traffic] Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/stages/2/development/traffic_64001_policy_21/data/metrics.json
+[isr_td/traffic] [Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/stages/2/traffic.json
+[isr_td/representation] [Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/cases/isr_td_seed_0/stages/2/representation.json
+[Report] /root/autodl-tmp/Unicorn-main/tests/isr_prediction/results/checks_final/smoke/reports/stage_2/report.md; recommendation=no_supported_improved_candidate

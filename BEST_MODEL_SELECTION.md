@@ -31,17 +31,34 @@ Suggested methods description:
 ```yaml
 validation:
   interval: 100
+  num_seeds: 5
   seeds: [21001, 21002, 21003, 21004, 21005]
   policy_seed: 2026
   max_steps: 3600
   metric: ATT
 ```
 
+All these settings are read from the root `config.yaml` when training starts.
 `metric` accepts only `ATT`; it is not a switch between selection mechanisms.
-The seeds remain the existing five independent validation seeds, not ten
-changing training episodes. Validation also runs at the final training update.
+`num_seeds` is a required positive integer and must equal the length of `seeds`.
+To use ten validation traffic seeds, set `num_seeds: 10` and explicitly list ten
+distinct integers in `seeds`. There is no automatic generation, truncation,
+padding, or fallback to five seeds. Values must be in `[0, 100000)` and disjoint
+from `evaluation.seeds`. The default remains five seeds.
+
+`interval` is the number of completed PPO updates between validations; validation
+also runs at the final update. `max_steps` sets each validation simulation's
+duration in seconds. `policy_seed` initializes the policy RNG once at the start
+of each network's validation, before model creation; episodes then consume that
+stream consecutively in the configured seed order. It does not reset per episode.
+Validation runs on CPU in a separate process and does not update the model.
+
+The console prints the configured validation plan and each seed's progress.
+Each validation report records `num_seeds`, `seeds`, `policy_seed`, and `max_steps`;
+the selected model records these settings alongside its ATT score.
 Changing seed count or horizon changes the validation budget and should be fixed
-before comparing methods.
+before comparing methods. Validation settings are frozen in the recovery
+contract; start a new run to change them. No old-contract migration is provided.
 
 For each seed, ATT is the arithmetic mean of completed vehicles' trip durations
 in seconds, from actual network departure to arrival. Seed scores receive equal

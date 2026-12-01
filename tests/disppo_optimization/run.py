@@ -63,7 +63,8 @@ def prepare(study, seeds, updates=400, seconds=3600, interval=50, smoke=False, c
                 ppo_variant='unicorn', clipping='fixed_clipping')
     base['training'] = {'mode': 'single', 'seed': 0,
                         'networks': [{'name': 'grid_network_5_5', 'workers': workers}]}
-    base['validation'] = {'interval': interval, 'seeds': [22001] if smoke else list(range(22001, 22006)),
+    base['validation'] = {'interval': interval, 'num_seeds': 1 if smoke else 5,
+                          'seeds': [22001] if smoke else list(range(22001, 22006)),
                           'policy_seed': 2026, 'max_steps': seconds, 'metric': 'ATT'}
     base['evaluation'] = {'algorithm': 'Unicorn', 'checkpoint': None, 'network': 'grid_network_5_5',
                           'seeds': [72001] if smoke else list(range(73001, 73011)),
