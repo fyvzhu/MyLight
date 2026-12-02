@@ -1,0 +1,30 @@
+{
+  "primary_horizon_seconds": 15,
+  "extension_horizon_seconds": 30,
+  "training_seeds": [65001, 65002, 65003, 65004, 65005, 65006, 65007, 65008],
+  "confirmation_seeds": [65009, 65010, 65011, 65012],
+  "training_cv_validation_pairs": [[65001, 65002], [65003, 65004], [65005, 65006], [65007, 65008]],
+  "primary_target": "regional_queue_vehicle_seconds / horizon, centered within each state",
+  "semantic_targets": ["focal_queue_end", "focal_discharge"],
+  "primary_candidate_family": "pressure_residual; inputs fixed before confirmation analysis",
+  "secondary_selectors": "minimum predicted focal terminal queue for raw, movement_receiving, free_nats_isr",
+  "fixed_no_fit_controls": {
+    "switch_pressure": "pressure_score * (15 - yellow_seconds * switch)",
+    "receiving_switch_pressure": "sum_movement phase_weight * (incoming_queue * outgoing_free_fraction - outgoing_queue) * (15 - yellow_seconds * switch)",
+    "tie_break": "prefer previous phase, then lowest phase index"
+  },
+  "development_screen_only": true,
+  "advance_to_online_screen_requirements": {
+    "primary_mean_regret_reduction_vs_pressure": 0.05,
+    "primary_mean_regret_reduction_vs_phase_geometry_residual": 0.05,
+    "primary_mean_regret_reduction_vs_each_fixed_traffic_control": 0.05,
+    "confirmation_seeds_better_than_pressure_by_over_one_vehicle_second": 3,
+    "maximum_relative_pending_increase": 0.005,
+    "maximum_relative_outstanding_increase": 0.005,
+    "maximum_relative_global_queue_increase": 0.005,
+    "maximum_relative_completed_decrease": 0.005,
+    "maximum_relative_discharge_decrease": 0.005,
+    "teleports_must_not_increase": true
+  },
+  "interpretation": "These are prespecified development screening tolerances, not statistical significance or a guarantee of whole-episode ATT gain. Traffic seed groups are the replication unit. Do not tune on confirmation outcomes."
+}

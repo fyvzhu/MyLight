@@ -1,0 +1,40 @@
+{
+  "cpu": {
+    "device": "cpu",
+    "native_baseline_weights_adam_rng_exact": true,
+    "count_preserving_kl_value_and_gradient": true,
+    "free_nats_cuts_only_below_floor": true,
+    "grounded_td_target_and_gradient_boundaries": true,
+    "all_arms_exact_resume": true,
+    "every_epoch_auxiliary_cap": 0.05,
+    "horizon_indexing": true,
+    "degenerate_events_not_success": true,
+    "intervention_rng_masks_and_hook_cleanup": true,
+    "steps": 7,
+    "junctions": 3
+  },
+  "gpu": {
+    "device": "cuda",
+    "native_baseline_weights_adam_rng_exact": true,
+    "count_preserving_kl_value_and_gradient": true,
+    "free_nats_cuts_only_below_floor": true,
+    "grounded_td_target_and_gradient_boundaries": true,
+    "all_arms_exact_resume": true,
+    "every_epoch_auxiliary_cap": 0.05,
+    "horizon_indexing": true,
+    "degenerate_events_not_success": true,
+    "intervention_rng_masks_and_hook_cleanup": true,
+    "steps": 239,
+    "junctions": 25
+  },
+  "runtime": {
+    "real_four_arm_sumo_ray": true,
+    "paired_first_rollout": true,
+    "real_validation_and_probes": true,
+    "resume_and_idempotence": true,
+    "smoke_never_performance_evidence": true
+  },
+  "production_inputs_unchanged": true,
+  "new_dependencies": [],
+  "wall_seconds": 206.85962753742933
+}

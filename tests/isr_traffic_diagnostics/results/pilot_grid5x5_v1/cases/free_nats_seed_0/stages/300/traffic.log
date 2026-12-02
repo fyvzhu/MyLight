@@ -1,0 +1,95 @@
+Gym has been unmaintained since 2022 and does not support NumPy 2.0 amongst other critical functionality.
+Please upgrade to Gymnasium, the maintained drop-in replacement of Gym, or contact the authors of your software and request that they upgrade.
+Users of this version of Gym should be able to simply replace 'import gym' with 'import gymnasium as gym' in the vast majority of cases.
+See the migration guide at https://gymnasium.farama.org/introduction/migration_guide/ for additional information.
+[Development] traffic=64001 policy=21 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64001_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64001 ATT=406.754s AWT=206.770s AQL=10.584veh/intersection completed=3617
+[Paper metrics] seed=64001 Queue Length=1.388, Speed=4.597, Intersection Delay=22.595, Trip Completion Rate=1.005, Trip Time=406.754, Trip Delay=305.512
+0 || Episode Length: 240 || Episode Reward: -42.51238095238093 || Action Change: 0.6583333333333333
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64001_policy_21/data/metrics.json
+[Development] traffic=64001 policy=121 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64001_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64001 ATT=427.333s AWT=221.275s AQL=11.521veh/intersection completed=3648
+[Paper metrics] seed=64001 Queue Length=1.500, Speed=4.360, Intersection Delay=21.278, Trip Completion Rate=1.013, Trip Time=427.333, Trip Delay=325.214
+0 || Episode Length: 240 || Episode Reward: -46.40666666666666 || Action Change: 0.6638333333333329
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64001_policy_121/data/metrics.json
+[Development] traffic=64001 policy=221 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64001_policy_221/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64001 ATT=401.149s AWT=201.953s AQL=10.732veh/intersection completed=3700
+[Paper metrics] seed=64001 Queue Length=1.386, Speed=4.866, Intersection Delay=18.457, Trip Completion Rate=1.028, Trip Time=401.149, Trip Delay=302.026
+0 || Episode Length: 240 || Episode Reward: -44.174285714285716 || Action Change: 0.6696666666666665
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64001_policy_221/data/metrics.json
+[Development] traffic=64002 policy=21 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64002_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64002 ATT=467.429s AWT=253.440s AQL=12.729veh/intersection completed=3532
+[Paper metrics] seed=64002 Queue Length=1.667, Speed=4.079, Intersection Delay=25.447, Trip Completion Rate=0.981, Trip Time=467.429, Trip Delay=362.811
+0 || Episode Length: 240 || Episode Reward: -49.315238095238094 || Action Change: 0.6811666666666666
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64002_policy_21/data/metrics.json
+[Development] traffic=64002 policy=121 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64002_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64002 ATT=384.525s AWT=192.057s AQL=10.151veh/intersection completed=3725
+[Paper metrics] seed=64002 Queue Length=1.330, Speed=4.959, Intersection Delay=25.426, Trip Completion Rate=1.035, Trip Time=384.525, Trip Delay=286.132
+0 || Episode Length: 240 || Episode Reward: -41.96761904761905 || Action Change: 0.6331666666666663
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64002_policy_121/data/metrics.json
+[Development] traffic=64002 policy=221 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64002_policy_221/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64002 ATT=385.421s AWT=191.994s AQL=10.201veh/intersection completed=3723
+[Paper metrics] seed=64002 Queue Length=1.329, Speed=5.099, Intersection Delay=19.547, Trip Completion Rate=1.034, Trip Time=385.421, Trip Delay=287.258
+0 || Episode Length: 240 || Episode Reward: -42.45523809523808 || Action Change: 0.6491666666666673
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64002_policy_221/data/metrics.json
+[Development] traffic=64003 policy=21 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64003_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64003 ATT=401.143s AWT=201.475s AQL=10.580veh/intersection completed=3668
+[Paper metrics] seed=64003 Queue Length=1.369, Speed=4.741, Intersection Delay=20.533, Trip Completion Rate=1.019, Trip Time=401.143, Trip Delay=300.052
+0 || Episode Length: 240 || Episode Reward: -45.467619047619095 || Action Change: 0.6755000000000003
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64003_policy_21/data/metrics.json
+[Development] traffic=64003 policy=121 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64003_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64003 ATT=373.015s AWT=180.462s AQL=9.687veh/intersection completed=3726
+[Paper metrics] seed=64003 Queue Length=1.248, Speed=5.060, Intersection Delay=19.106, Trip Completion Rate=1.035, Trip Time=373.015, Trip Delay=274.671
+0 || Episode Length: 240 || Episode Reward: -40.05428571428569 || Action Change: 0.6598333333333334
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64003_policy_121/data/metrics.json
+[Development] traffic=64003 policy=221 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64003_policy_221/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64003 ATT=416.771s AWT=224.089s AQL=11.337veh/intersection completed=3649
+[Paper metrics] seed=64003 Queue Length=1.517, Speed=4.647, Intersection Delay=28.950, Trip Completion Rate=1.014, Trip Time=416.771, Trip Delay=318.164
+0 || Episode Length: 240 || Episode Reward: -44.79333333333332 || Action Change: 0.6778333333333323
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64003_policy_221/data/metrics.json
+[Development] traffic=64004 policy=21 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64004_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64004 ATT=409.597s AWT=207.011s AQL=11.100veh/intersection completed=3699
+[Paper metrics] seed=64004 Queue Length=1.419, Speed=4.547, Intersection Delay=18.342, Trip Completion Rate=1.028, Trip Time=409.597, Trip Delay=309.493
+0 || Episode Length: 240 || Episode Reward: -44.991428571428564 || Action Change: 0.669500000000001
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64004_policy_21/data/metrics.json
+[Development] traffic=64004 policy=121 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64004_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64004 ATT=472.211s AWT=251.400s AQL=12.766veh/intersection completed=3473
+[Paper metrics] seed=64004 Queue Length=1.640, Speed=3.919, Intersection Delay=20.797, Trip Completion Rate=0.965, Trip Time=472.211, Trip Delay=367.502
+0 || Episode Length: 240 || Episode Reward: -49.19999999999995 || Action Change: 0.6721666666666674
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64004_policy_121/data/metrics.json
+[Development] traffic=64004 policy=221 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64004_policy_221/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64004 ATT=437.708s AWT=230.673s AQL=11.699veh/intersection completed=3565
+[Paper metrics] seed=64004 Queue Length=1.532, Speed=4.281, Intersection Delay=25.670, Trip Completion Rate=0.990, Trip Time=437.708, Trip Delay=334.665
+0 || Episode Length: 240 || Episode Reward: -46.80380952380956 || Action Change: 0.6743333333333338
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64004_policy_221/data/metrics.json
+[Development] traffic=64005 policy=21 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64005_policy_21/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64005 ATT=401.130s AWT=202.935s AQL=10.398veh/intersection completed=3614
+[Paper metrics] seed=64005 Queue Length=1.360, Speed=4.977, Intersection Delay=17.498, Trip Completion Rate=1.004, Trip Time=401.130, Trip Delay=299.634
+0 || Episode Length: 240 || Episode Reward: -43.2304761904762 || Action Change: 0.6374999999999998
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64005_policy_21/data/metrics.json
+[Development] traffic=64005 policy=121 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64005_policy_121/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64005 ATT=460.542s AWT=250.878s AQL=12.932veh/intersection completed=3689
+[Paper metrics] seed=64005 Queue Length=1.717, Speed=4.434, Intersection Delay=27.214, Trip Completion Rate=1.025, Trip Time=460.542, Trip Delay=357.645
+0 || Episode Length: 240 || Episode Reward: -53.45333333333332 || Action Change: 0.6915
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64005_policy_121/data/metrics.json
+[Development] traffic=64005 policy=221 collection=False
+Generate Grid 5x5 sumocfg file: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64005_policy_221/simulation/worker_0/grid_network_5_5/grid_network_5_5_0.sumocfg.
+[Metrics] seed=64005 ATT=392.690s AWT=199.086s AQL=10.220veh/intersection completed=3637
+[Paper metrics] seed=64005 Queue Length=1.343, Speed=4.932, Intersection Delay=20.153, Trip Completion Rate=1.010, Trip Time=392.690, Trip Delay=292.753
+0 || Episode Length: 240 || Episode Reward: -42.3761904761905 || Action Change: 0.6485000000000005
+Evaluation metrics: /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/development/traffic_64005_policy_221/data/metrics.json
+[Probe complete] /root/autodl-tmp/Unicorn-main/tests/isr_traffic_diagnostics/results/pilot_grid5x5_v1/cases/free_nats_seed_0/stages/300/traffic.json
