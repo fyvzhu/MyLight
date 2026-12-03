@@ -1,8 +1,0 @@
-Traceback (most recent call last):
-  File "/root/autodl-tmp/Unicorn-main/tests/disppo_optimization/check_training.py", line 199, in <module>
-    main()
-  File "/root/autodl-tmp/Unicorn-main/tests/disppo_optimization/check_training.py", line 118, in main
-    protocol=prepare(study,[73],updates=2,seconds=600,interval=1,smoke=True,
-  File "/root/autodl-tmp/Unicorn-main/tests/disppo_optimization/run.py", line 41, in prepare
-    raise ValueError('Production inputs changed since calibration; re-run hybrid_diagnostics.py')
-ValueError: Production inputs changed since calibration; re-run hybrid_diagnostics.py
