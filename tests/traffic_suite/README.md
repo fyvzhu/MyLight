@@ -166,3 +166,11 @@ OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
 1500轮训练预算的对比报告、40条最终逐种子指标、1200条验证指标及模型身份记录，
 见 [reports/unicorn_abc_1500/README.md](reports/unicorn_abc_1500/README.md)。
 该小包约3MB，不含模型、轨迹或原始仿真CSV；可复核已有成绩，不能恢复训练。
+
+## 已发布模型与新训练目录
+
+Unicorn/A/B/C四个1500轮预算内验证筛选的best_att模型已发布，
+见[模型加载与评测说明](reports/unicorn_abc_1500/MODELS.md)。
+Git下载者请把`results/screen_v1`作为只读的已发表结果快照，
+全新训练将上文命令的study改为`results/screen_v2`或其他新路径，避免与已发布阶段混用。
+本机原screen_v1的完整状态仍保留；下载的best_att文件只能推理/初始化，不能冒充完整中断恢复。

@@ -31,8 +31,10 @@ ATT 选模检查（正式代码不依赖这些文件）：
 
 下载与依赖说明见 [DISTRIBUTION.md](DISTRIBUTION.md)。包含框架实现、辅助模块、
 测试、训练/恢复/评测命令；新方案不需要重新训练已有Unicorn才能创建实验。
-训练模型、轨迹及大型验证输出不随本次代码发布；缺少历史结果时不能复现历史成绩或恢复其训练。
+除已单独发布的Unicorn/A/B/C四个best_att模型外，其他训练模型、轨迹及大型仿真输出不随代码发布；不包含完整恢复训练状态。
 
 Unicorn与A–C的1500轮轻量对比结果已单独发布：
 [对比分析报告](traffic_suite/reports/unicorn_abc_1500/comparison.md)、
 [最终逐种子CSV](traffic_suite/reports/unicorn_abc_1500/per_seed.csv)。
+
+四组已评测最佳模型已提供：[模型加载与评测说明](traffic_suite/reports/unicorn_abc_1500/MODELS.md)。

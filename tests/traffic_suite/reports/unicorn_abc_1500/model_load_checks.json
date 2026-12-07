@@ -1,0 +1,25 @@
+{
+  "scope": "150s single-seed CPU compatibility; no training, no claimed performance reproduction",
+  "PPO_updates": 0,
+  "device": "cpu",
+  "traffic_seed": 2000,
+  "seconds_per_model": 150,
+  "models": {
+    "unicorn": {
+      "passed": true,
+      "sha256": "061110586c93455a23a6e0db1c42448801a2b729af8fc91c40501ab5888a9552"
+    },
+    "a": {
+      "passed": true,
+      "sha256": "2f15bfc89afec75b0cbbea8ca2db01666fec6576eb9f7eab4c5b61ace561aeac"
+    },
+    "b": {
+      "passed": true,
+      "sha256": "26a0450fff5710e663bdb79db0290471c7b86ffeec37382f7586b1cf4c58e422"
+    },
+    "c": {
+      "passed": true,
+      "sha256": "0b8a2df925576c7d520f6d16c464aadb8ab5df8783c259221f798d9366f778b5"
+    }
+  }
+}

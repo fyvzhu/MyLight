@@ -10,11 +10,13 @@
 
 - `protocol.json`：固定配置、源码校验和与协议。
 - `native/`、`framework/`：40个原生文件与13个框架文件。
-- `cases/unicorn/`、`cases/b/`的`manifest.json`、`settings.json`和`source/`：
+- `cases/unicorn/`、`cases/a/`、`cases/b/`、`cases/c/`的`manifest.json`、`settings.json`和`source/`：
   冻结代码及静态路网输入，用于登记/校验来源和保留原B实现。
 
-它们合计约2.9MB（文件逻辑大小），不是训练输出；虽然路径叫results，也必须保留。
-没有打包这些case的模型、优化器、轨迹、验证或训练日志。
+这些源码/静态输入合计约4.8MB（文件逻辑大小），不是训练输出；虽然路径叫results，也必须保留。
+另已提供四组1500轮预算内选出的`stages/1500/best_att.pkl`（合计约37.5MiB），对应已发布对比报告。
+不提供完整优化器/续训状态、逐步轨迹或大型仿真日志。加载与评测说明见
+[模型说明](traffic_suite/reports/unicorn_abc_1500/MODELS.md)。
 缺少同预算历史结果时，报告明确留空；不会自动重训基线。
 
 `tests/*/results`的其他新输出、Python/pytest缓存、超大模型不纳入本次提交。
@@ -32,7 +34,7 @@ GPU训练需要CUDA版PyTorch；纯CPU试运行可用各框架的`--device cpu`�
 
 ## 没有历史权重时
 
-- A–F/原B可用traffic_suite入口从0开始。
+- A–F/原B可用traffic_suite入口从0开始，但下载者应使用新study（如screen_v2），保留已发布screen_v1评测快照。
 - 新重构B用b_service_lab入口，保留原B，不自动启动基线训练。
 - marl_transfer与llm_marl_lab登记已打包的Unicorn源码/协议，可创建新算法实验；
   只有比较历史成绩时才需要另行提供匹配的基线输出。

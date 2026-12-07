@@ -1,0 +1,30 @@
+{
+  "method": "c",
+  "seed": 0,
+  "context_dim": 6,
+  "teacher": {
+    "horizon": 60,
+    "alternatives": 2,
+    "margin": 0.01,
+    "max_simseconds": 180,
+    "max_total_simseconds": 6000,
+    "every": 10,
+    "queries": 2,
+    "query_steps": [
+      40,
+      120
+    ]
+  },
+  "balance": {
+    "num_groups": 2,
+    "scale_floor": 1.0,
+    "max_scale_ratio": 2.0
+  },
+  "curriculum": {
+    "nominal_fraction": 0.6,
+    "seed": 0
+  },
+  "detail_every": 25,
+  "imitation_weight": 0.05,
+  "imitation_decay_updates": 300
+}
