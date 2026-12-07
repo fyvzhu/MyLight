@@ -160,3 +160,9 @@ OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 \
 150秒短验证可能没有完成车辆，因而ATT和best_model为空，这是原生选模对无效验证的正确处理。
 真实教师重放另有285→315秒和1800→1860秒核验；短测都不构成交通效果结论。
 全部结果默认被本目录`.gitignore`排除，代码和说明保留。
+
+## 已发布的Unicorn与A–C轻量结果
+
+1500轮训练预算的对比报告、40条最终逐种子指标、1200条验证指标及模型身份记录，
+见 [reports/unicorn_abc_1500/README.md](reports/unicorn_abc_1500/README.md)。
+该小包约3MB，不含模型、轨迹或原始仿真CSV；可复核已有成绩，不能恢复训练。

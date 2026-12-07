@@ -1,0 +1,300 @@
+{
+  "algorithm": "Unicorn",
+  "network": "grid_network_5_5",
+  "definitions": {
+    "reference": {
+      "repository": "DaRL-LibSignal/LibSignal",
+      "commit": "127af9f93902",
+      "metrics": [
+        "ATT",
+        "AQL"
+      ]
+    },
+    "ATT": {
+      "unit": "s",
+      "formula": "mean(duration_sec) of completed trips; 0 when none",
+      "scope": "Actual network departure to arrival; excludes unfinished trips and insertion delay."
+    },
+    "AWT": {
+      "unit": "s",
+      "formula": "mean(wait_sec) of completed trips",
+      "scope": "SUMO TripInfo waitingTime: cumulative stopped time over each completed trip."
+    },
+    "AQL": {
+      "unit": "veh/intersection",
+      "formula": "mean(nonempty AQL samples in traffic CSV)",
+      "scope": "LibSignal incoming-lane waiting counts averaged over intersections. Positive waiting state is retained after moving, as in the reference. Missing historical AQL is null, not reconstructed from avg_queue."
+    },
+    "Queue Length": {
+      "unit": "veh/lane",
+      "formula": "mean(avg_queue) over simulation steps",
+      "scope": "Original Unicorn incoming-lane halting-count average; not LibSignal AQL."
+    },
+    "Speed": {
+      "unit": "m/s",
+      "formula": "mean(avg_speed_mps) over simulation steps",
+      "scope": "Original network vehicle-speed average at each step; empty-network samples remain zero."
+    },
+    "Intersection Delay": {
+      "unit": "s",
+      "formula": "mean(avg_wait_sec) over simulation steps",
+      "scope": "Original network average of current continuous waiting time, reset by vehicle movement."
+    },
+    "Trip Completion Rate": {
+      "unit": "veh/s",
+      "formula": "sum(number_arrived_car) / simulation_seconds",
+      "scope": "Arrival flow, not the percentage of requested trips completed."
+    },
+    "Trip Time": {
+      "unit": "s",
+      "formula": "mean(duration_sec) of completed trips; reuses ATT",
+      "scope": "Completed vehicles only; null when none."
+    },
+    "Trip Delay": {
+      "unit": "s",
+      "formula": "mean(time_loss_sec) of completed trips",
+      "scope": "SUMO timeLoss relative to ideal speed, including low-speed driving losses; not cumulative waitingTime."
+    },
+    "detection_distance_m": 200,
+    "queue_sampling_seconds": 15,
+    "queue_series": "The traffic CSV AQL column contains decision-boundary samples; other rows are empty.",
+    "aggregate": "Equal weight per valid seed/episode; std is population standard deviation (ddof=0).",
+    "paper_alignment": "The six fields use the original Unicorn CSV measurements. Trip Delay is operationalized as SUMO timeLoss. The public paper/code do not specify the complete table-aggregation script; cross-seed std is not asserted to reproduce Table II parentheses."
+  },
+  "episodes": [
+    {
+      "episode": 0,
+      "seed": 2000,
+      "completed_vehicles": 3673,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 420.5605771848625,
+      "AWT": 223.19085216444324,
+      "AQL": 11.445166666666667,
+      "Queue Length": 1.523022222222222,
+      "Speed": 4.487493573196614,
+      "Intersection Delay": 23.550739955237102,
+      "Trip Completion Rate": 1.0202777777777778,
+      "Trip Time": 420.5605771848625,
+      "Trip Delay": 320.817590525456
+    },
+    {
+      "episode": 1,
+      "seed": 2100,
+      "completed_vehicles": 3615,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 451.15103734439833,
+      "AWT": 241.6774550484094,
+      "AQL": 12.415999999999999,
+      "Queue Length": 1.6208611111111113,
+      "Speed": 4.443320997062962,
+      "Intersection Delay": 18.72368191321503,
+      "Trip Completion Rate": 1.0041666666666667,
+      "Trip Time": 451.15103734439833,
+      "Trip Delay": 348.22467496542185
+    },
+    {
+      "episode": 2,
+      "seed": 2200,
+      "completed_vehicles": 3712,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 393.46901939655174,
+      "AWT": 201.81276939655172,
+      "AQL": 10.570166666666667,
+      "Queue Length": 1.3897314814814814,
+      "Speed": 4.993938851980578,
+      "Intersection Delay": 17.85083907629422,
+      "Trip Completion Rate": 1.031111111111111,
+      "Trip Time": 393.46901939655174,
+      "Trip Delay": 295.7363577586207
+    },
+    {
+      "episode": 3,
+      "seed": 2300,
+      "completed_vehicles": 3633,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 480.64519680704655,
+      "AWT": 266.53729699972473,
+      "AQL": 13.675166666666666,
+      "Queue Length": 1.7962648148148148,
+      "Speed": 4.281098799941542,
+      "Intersection Delay": 26.323100416962035,
+      "Trip Completion Rate": 1.0091666666666668,
+      "Trip Time": 480.64519680704655,
+      "Trip Delay": 378.23349022846133
+    },
+    {
+      "episode": 4,
+      "seed": 2400,
+      "completed_vehicles": 3663,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 422.17472017472016,
+      "AWT": 214.25470925470927,
+      "AQL": 11.281166666666667,
+      "Queue Length": 1.4588037037037036,
+      "Speed": 4.433089299215551,
+      "Intersection Delay": 18.65806321372135,
+      "Trip Completion Rate": 1.0175,
+      "Trip Time": 422.17472017472016,
+      "Trip Delay": 318.4504641004641
+    },
+    {
+      "episode": 5,
+      "seed": 2500,
+      "completed_vehicles": 3690,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 403.5119241192412,
+      "AWT": 211.70758807588075,
+      "AQL": 10.8495,
+      "Queue Length": 1.4500444444444445,
+      "Speed": 5.088476948864326,
+      "Intersection Delay": 20.560698184886828,
+      "Trip Completion Rate": 1.025,
+      "Trip Time": 403.5119241192412,
+      "Trip Delay": 304.10110569105694
+    },
+    {
+      "episode": 6,
+      "seed": 2600,
+      "completed_vehicles": 3265,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 543.2318529862174,
+      "AWT": 319.9972434915773,
+      "AQL": 14.723999999999998,
+      "Queue Length": 1.986885185185185,
+      "Speed": 3.549290937037482,
+      "Intersection Delay": 31.257335901172652,
+      "Trip Completion Rate": 0.9069444444444444,
+      "Trip Time": 543.2318529862174,
+      "Trip Delay": 435.2106094946401
+    },
+    {
+      "episode": 7,
+      "seed": 2700,
+      "completed_vehicles": 3640,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 407.9271978021978,
+      "AWT": 210.2370879120879,
+      "AQL": 10.868833333333333,
+      "Queue Length": 1.4194166666666665,
+      "Speed": 4.707972347675784,
+      "Intersection Delay": 20.452181615153393,
+      "Trip Completion Rate": 1.011111111111111,
+      "Trip Time": 407.9271978021978,
+      "Trip Delay": 307.7210714285714
+    },
+    {
+      "episode": 8,
+      "seed": 2800,
+      "completed_vehicles": 3725,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 430.0620134228188,
+      "AWT": 224.98013422818792,
+      "AQL": 11.908666666666667,
+      "Queue Length": 1.554388888888889,
+      "Speed": 4.4723930821020135,
+      "Intersection Delay": 20.163577938939948,
+      "Trip Completion Rate": 1.0347222222222223,
+      "Trip Time": 430.0620134228188,
+      "Trip Delay": 328.79195167785235
+    },
+    {
+      "episode": 9,
+      "seed": 2900,
+      "completed_vehicles": 3726,
+      "simulation_seconds": 3600.0,
+      "traffic_samples": 3600,
+      "queue_samples": 240,
+      "ATT": 420.97852925389157,
+      "AWT": 217.47101449275362,
+      "AQL": 11.628666666666668,
+      "Queue Length": 1.5014999999999998,
+      "Speed": 4.630209575165754,
+      "Intersection Delay": 19.931206746327828,
+      "Trip Completion Rate": 1.035,
+      "Trip Time": 420.97852925389157,
+      "Trip Delay": 320.53227321524423
+    }
+  ],
+  "aggregate": {
+    "ATT": {
+      "mean": 437.37120684919466,
+      "std": 42.479966759658424,
+      "valid_episodes": 10
+    },
+    "AWT": {
+      "mean": 233.1866151064326,
+      "std": 33.860676172466945,
+      "valid_episodes": 10
+    },
+    "AQL": {
+      "mean": 11.936733333333333,
+      "std": 1.2640329070083571,
+      "valid_episodes": 10
+    },
+    "Queue Length": {
+      "mean": 1.5700918518518518,
+      "std": 0.17794512956702555,
+      "valid_episodes": 10
+    },
+    "Speed": {
+      "mean": 4.50872844122426,
+      "std": 0.4012604446625466,
+      "valid_episodes": 10
+    },
+    "Intersection Delay": {
+      "mean": 21.74714249619104,
+      "std": 3.9672523423529507,
+      "valid_episodes": 10
+    },
+    "Trip Completion Rate": {
+      "mean": 1.0095,
+      "std": 0.035668829979391886,
+      "valid_episodes": 10
+    },
+    "Trip Time": {
+      "mean": 437.37120684919466,
+      "std": 42.479966759658424,
+      "valid_episodes": 10
+    },
+    "Trip Delay": {
+      "mean": 335.78195890857893,
+      "std": 40.05430867968787,
+      "valid_episodes": 10
+    }
+  },
+  "stage": "validation",
+  "seeds": [
+    2000,
+    2100,
+    2200,
+    2300,
+    2400,
+    2500,
+    2600,
+    2700,
+    2800,
+    2900
+  ],
+  "num_seeds": 10,
+  "policy_seed": 2026,
+  "max_steps": 3600,
+  "checkpoint_sha256": "a157ed351c4fa3d67eb254f759d4bada9e19195350aa0dca4880009c97c10f76"
+}
