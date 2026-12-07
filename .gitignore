@@ -50,3 +50,6 @@ disppo.pkl
 
 # Oversized trajectory dataset; excluded from ordinary Git uploads.
 /tests/disppo_optimization/results/check_verified/trajectories.pt
+
+# Local test runner cache, not required to reproduce experiments.
+.pytest_cache/

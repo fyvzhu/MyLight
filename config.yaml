@@ -12,7 +12,7 @@ output_ild: false
 # DisPPO preserves the scalar phase-value sum as its distribution mean and adds
 # ordered, zero-mean junction offsets. No mean-pooled value replacement.
 # Frozen when resuming a run. Evaluation reads the architecture from checkpoint.
-ppo_variant: disppo
+ppo_variant: unicorn
 disppo:
   # Odd count >= 3; default is the previously tested 17-quantile head.
   num_quantiles: 17

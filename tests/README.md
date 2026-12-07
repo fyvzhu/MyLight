@@ -9,8 +9,7 @@ DisPPO 统一研究入口：`.venv/bin/python -B -u tests/disppo_suite/run.py`�
 
 - `python -B tests/test_advanced_vae_integration.py`：开关、修改前基线、全部裁剪/DisPPO及联合输入形状、配置和状态检查。
 - `python -B tests/check_advanced_vae_runtime.py`：无 tests 的源码副本中验证真实采样、恢复、评测、组合和多路网。
-- `advanced_vae_checks/unit.log`、`runtime.json`：本次验证证据；自检模型不保留。
-- `research_reports/jepa_200/`：保留四组200轮的指标、图像、诊断和压缩原始评测CSV。旧实验模型、源码快照和独立测试训练器已清理，见 advanced_vae_checks/cleanup.json。
+- DreamerV3+TD-JEPA、AES、KL2Clip 的指定旧输出已于2026-12-07清理；代码保留，清单见 `cleanup_records/2026-12-07-old-output-cleanup.json`。
 
 其余根目录回归测试保留。使用项目已有 .venv/bin/python，无需安装新包。
 
@@ -19,3 +18,17 @@ ATT 选模检查（正式代码不依赖这些文件）：
 - `python -B tests/check_att_selection_runtime.py`：隔离源码副本中进行少量真实更新，检查六 Worker、选模权重、恢复、评测、多路网及全部模块组合；包含明确标注的排名/空行程故障注入。
 - `att_selection_checks/unit.log`、`runtime.json`：新规则的检查记录。临时模型自动删除，不用于算法性能比较。
 - 旧 Queue Length / MaxPressure 选模配置和续训兼容检查已撤除。历史研究指标仍保留，但不作为新规则的测试结果。
+
+## 新测试方案入口（代码随仓库发布）
+
+| 方案 | 框架及说明 |
+|---|---|
+| Unicorn、A–F、原B | [traffic_suite/README.md](traffic_suite/README.md) |
+| 新增重构B，有效放行 | [b_service_lab/README.md](b_service_lab/README.md) |
+| DDFG、SPECTra、S2Q、DMCG、ACAC、TRAMA | [marl_transfer/README.md](marl_transfer/README.md) |
+| Sable、MAICC、MOSDT、CGRPA、DoF、MAGPIE | [llm_marl_lab/README.md](llm_marl_lab/README.md) |
+| Unicorn+MPA | [mpa_lab/README.md](mpa_lab/README.md) |
+
+下载与依赖说明见 [DISTRIBUTION.md](DISTRIBUTION.md)。包含框架实现、辅助模块、
+测试、训练/恢复/评测命令；新方案不需要重新训练已有Unicorn才能创建实验。
+训练模型、轨迹及大型验证输出不随本次代码发布；缺少历史结果时不能复现历史成绩或恢复其训练。

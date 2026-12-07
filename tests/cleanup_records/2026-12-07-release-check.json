@@ -1,0 +1,48 @@
+{
+  "export": "/tmp/mylight-release-9q6qn93n",
+  "frameworks": {
+    "traffic_suite": {
+      "returncode": 0,
+      "output": "A-F original B snapshot prepared\n"
+    },
+    "b_service_lab": {
+      "returncode": 0,
+      "output": "B service snapshot prepared\n"
+    },
+    "marl_transfer": {
+      "returncode": 0,
+      "output": "Six-method protocol prepared: ('ddfg', 'spectra', 's2q', 'dmcg', 'acac', 'trama')\n"
+    },
+    "llm_marl_lab": {
+      "returncode": 0,
+      "output": "Six-method protocol prepared: ('sable', 'maicc', 'mosdt', 'cgrpa', 'dof', 'magpie')\n"
+    }
+  },
+  "commands": [
+    {
+      "framework": "traffic_suite",
+      "command": "-B -m unittest discover -s tests/traffic_suite -p test_*.py",
+      "returncode": 0,
+      "tail": "/tmp/tmpcr_c55e9/reports/2/report.md\n..........[Started] unicorn pid=12345 target=1; log=/tmp/mylight-release-9q6qn93n/tests/traffic_suite/results/tmppeb7_q_j/cases/unicorn/console.log\n............s.........s........\n----------------------------------------------------------------------\nRan 41 tests in 0.222s\n\nOK (skipped=2)\n"
+    },
+    {
+      "framework": "b_service_lab",
+      "command": "-B -m unittest discover -s tests/b_service_lab -p test_*.py",
+      "returncode": 0,
+      "tail": "..............\n----------------------------------------------------------------------\nRan 14 tests in 0.041s\n\nOK\n"
+    },
+    {
+      "framework": "marl_transfer",
+      "command": "-B -m unittest discover -s tests/marl_transfer -p test_*.py",
+      "returncode": 0,
+      "tail": "/tmp/tmp1083bxc3/transfer/reports/stage_2/report.md\n/tmp/tmp1083bxc3/transfer/reports/stage_2/report.md\n/tmp/tmp1083bxc3/transfer/reports/stage_2/report.md\n...........s.....................[Validation progress] validation 1/2 seed=2100\n[Validation progress] validation 2/2 seed=2000\n....s......\n----------------------------------------------------------------------\nRan 44 tests in 1.734s\n\nOK (skipped=2)\n"
+    },
+    {
+      "framework": "llm_marl_lab",
+      "command": "-B -m unittest discover -s tests/llm_marl_lab -p test_*.py",
+      "returncode": 0,
+      "tail": "...........ss..........s..........s..........\n----------------------------------------------------------------------\nRan 45 tests in 3.984s\n\nOK (skipped=4)\n"
+    }
+  ],
+  "all_prepared": true
+}

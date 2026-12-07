@@ -1,0 +1,145 @@
+{
+  "timestamp": "2026-12-07T05:35:33Z",
+  "removed": [
+    {
+      "path": "tests/research_reports/jepa_200",
+      "files": 49,
+      "bytes": 9456481
+    },
+    {
+      "path": "tests/method_comparison/checks/legacy_disppo_aes",
+      "files": 10,
+      "bytes": 57502
+    },
+    {
+      "path": "tests/b_service_lab/results/root_regression_artifacts/production_aes_checks",
+      "files": 2,
+      "bytes": 1590
+    },
+    {
+      "path": "tests/advanced_vae_checks/unit.log",
+      "files": 1,
+      "bytes": 420
+    },
+    {
+      "path": "tests/advanced_vae_checks/on_continuous.log",
+      "files": 1,
+      "bytes": 14222
+    },
+    {
+      "path": "tests/advanced_vae_checks/on_pause.log",
+      "files": 1,
+      "bytes": 10257
+    },
+    {
+      "path": "tests/advanced_vae_checks/config_regression.log",
+      "files": 1,
+      "bytes": 314
+    },
+    {
+      "path": "tests/advanced_vae_checks/on_resume.log",
+      "files": 1,
+      "bytes": 8993
+    },
+    {
+      "path": "tests/advanced_vae_checks/evaluate_with_switch_off.log",
+      "files": 1,
+      "bytes": 1346
+    },
+    {
+      "path": "tests/advanced_vae_checks/off_current.log",
+      "files": 1,
+      "bytes": 10090
+    },
+    {
+      "path": "tests/advanced_vae_checks/off_original.log",
+      "files": 1,
+      "bytes": 10118
+    },
+    {
+      "path": "tests/advanced_vae_checks/on_disppo_kl2clip_aes.log",
+      "files": 1,
+      "bytes": 10515
+    },
+    {
+      "path": "tests/advanced_vae_checks/on_joint_two_networks.log",
+      "files": 1,
+      "bytes": 7362
+    },
+    {
+      "path": "tests/advanced_vae_checks/on_full_3600.log",
+      "files": 1,
+      "bytes": 10393
+    },
+    {
+      "path": "tests/advanced_vae_checks/runtime.json",
+      "files": 1,
+      "bytes": 524
+    },
+    {
+      "path": "tests/advanced_vae_checks/cleanup.json",
+      "files": 1,
+      "bytes": 281
+    },
+    {
+      "path": "tests/advanced_vae_checks/final_unit.log",
+      "files": 1,
+      "bytes": 362
+    },
+    {
+      "path": "tests/advanced_vae_checks/verification.json",
+      "files": 1,
+      "bytes": 1863
+    },
+    {
+      "path": "tests/method_comparison/results/grid5x5_400/cases/kl2clip_seed_0",
+      "files": 1,
+      "bytes": 1827
+    },
+    {
+      "path": "tests/method_comparison/results/grid5x5_400/cases/aes_seed_0",
+      "files": 1,
+      "bytes": 1833
+    },
+    {
+      "path": "tests/method_comparison/results/grid5x5_400/cases/kl2clip_seed_31",
+      "files": 1,
+      "bytes": 1828
+    },
+    {
+      "path": "tests/method_comparison/results/grid5x5_400/cases/aes_seed_31",
+      "files": 1,
+      "bytes": 1834
+    },
+    {
+      "path": "tests/method_comparison/results/grid5x5_400/cases/kl2clip_seed_47",
+      "files": 1,
+      "bytes": 1828
+    },
+    {
+      "path": "tests/method_comparison/results/grid5x5_400/cases/aes_seed_47",
+      "files": 1,
+      "bytes": 1834
+    },
+    {
+      "path": "tests/method_comparison/aes_full_output.log",
+      "files": 1,
+      "bytes": 55
+    },
+    {
+      "path": "tests/att_selection_checks/aes_config.log",
+      "files": 1,
+      "bytes": 183
+    }
+  ],
+  "total_bytes": 9613855,
+  "protected_outputs": [
+    "traffic_suite",
+    "b_service_lab except named AES regression artifacts",
+    "marl_transfer",
+    "llm_marl_lab",
+    "mpa_lab",
+    "disppo_lab",
+    "traffic_risk_followup"
+  ]
+}
