@@ -1,0 +1,33 @@
+host: 127.0.0.1
+port: 8800
+max_parallel_algorithms: 5
+job_timeout_seconds: 6600
+result_retention_hours: 24
+algorithms:
+  - id: fixed_time
+    name: 固定配时
+    evaluator: FixedTime
+    kind: rule
+    enabled: true
+  - id: max_pressure
+    name: 最大压力
+    evaluator: MaxPressure
+    kind: rule
+    enabled: true
+  - id: greedy
+    name: 贪婪
+    evaluator: Greedy
+    kind: rule
+    enabled: true
+  - id: unicorn
+    name: Unicorn
+    evaluator: Unicorn
+    kind: rl
+    enabled: true
+    checkpoint: ../项目联动/测试模型/Unicorn/best_model.pkl
+  - id: heterolight
+    name: HeteroLight
+    evaluator: HeteroLight
+    kind: rl
+    enabled: false
+    checkpoint: null
