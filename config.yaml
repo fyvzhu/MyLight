@@ -1,5 +1,5 @@
 # Number of complete sampling + PPO update rounds (each round uses all workers).
-max_episodes: 2500
+max_episodes: 1500
 
 # Save SUMO detector logs named ild.out during sampling, validation and evaluation.
 # false discards only their file output; detectors and live measurements remain active.
@@ -70,7 +70,7 @@ training:
   seed: 0
   networks:
     - name: grid_network_5_5
-      workers: 6
+      workers: 1
   # Official six-network joint setup: set mode: joint and replace networks with:
   #   - {name: cologne_network_8, workers: 1}
   #   - {name: ingolstadt_network_21, workers: 1}

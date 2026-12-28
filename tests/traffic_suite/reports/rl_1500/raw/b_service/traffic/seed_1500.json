@@ -1,0 +1,83 @@
+{
+  "traffic_seed": 1,
+  "departed": 3726,
+  "completed": 3720,
+  "pending": 0,
+  "inserted_unfinished": 6,
+  "outstanding": 6,
+  "all_unfinished_vehicle_seconds": 2369989,
+  "pending_vehicle_seconds": 921821,
+  "teleports": 19,
+  "decision_samples": 240,
+  "queue_density_mean": 0.04450291767716408,
+  "receiving_free_mean": 0.6697661280632019,
+  "entry_tail_rate": 0.08649999648332596,
+  "max_continuous_wait_seconds": 357.0,
+  "switch_rate": 0.5909623430962343,
+  "simulation_seconds": 3600.0,
+  "method": "b_service",
+  "actor_context_samples": 240,
+  "actor_context_abs_mean": 0.5067391395568848,
+  "teacher_queries": 0,
+  "teacher_simseconds": 0,
+  "teacher_query_ids": [],
+  "teacher_prefix_simseconds": 0,
+  "service": {
+    "channels": [
+      "served_queue",
+      "reliable_arrivals",
+      "effective_service",
+      "residual_served_demand",
+      "competing_demand",
+      "receiving_supply",
+      "effective_green",
+      "arrival_reliability",
+      "arrival_spread",
+      "predicted_drain",
+      "uncertain_arrivals",
+      "receiving_deficit"
+    ],
+    "matched_travel_times": 20857,
+    "active_unmatched_entries": 0,
+    "teleport_events_excluded": 23,
+    "arrival_reliability_mean": 0.2919457965010624,
+    "overdue_count_mean": 87.50833333333334,
+    "chosen_arrival50_MAE": 1.09953419218934,
+    "chosen_lane_discharge_MAE": 1.2189708975767155,
+    "chosen_discharge_bias": -0.5377823007258337,
+    "predicted_service_mean": 3.544217348098755,
+    "realized_discharge_mean": 4.082,
+    "future_labels_used_by_actor": false,
+    "scope": "Current/adjacent full lanes and observed vehicle positions, no routes or future actions; equal destination prior; one-period proxy",
+    "groups": {
+      "queued": {
+        "count": 2741,
+        "discharge_MAE": 1.3517450581324095,
+        "discharge_bias": 0.06734607442370821,
+        "predicted_service": 5.571176528930664,
+        "realized_discharge": 5.503830718715797
+      },
+      "receiving_limited": {
+        "count": 186,
+        "discharge_MAE": 2.866869047764809,
+        "discharge_bias": 2.0115385254224143,
+        "predicted_service": 5.183581829071045,
+        "realized_discharge": 3.172043010752688
+      },
+      "low_arrival_reliability": {
+        "count": 1144,
+        "discharge_MAE": 0.843162342397597,
+        "discharge_bias": -0.1651016025819451,
+        "predicted_service": 1.8418914079666138,
+        "realized_discharge": 2.006993006993007
+      },
+      "switched": {
+        "count": 3531,
+        "discharge_MAE": 0.9549514591535361,
+        "discharge_bias": -0.2214224847700659,
+        "predicted_service": 3.9768218994140625,
+        "realized_discharge": 4.198244123477768
+      }
+    }
+  }
+}

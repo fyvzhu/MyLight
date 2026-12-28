@@ -1,0 +1,83 @@
+{
+  "traffic_seed": 1,
+  "departed": 3637,
+  "completed": 3547,
+  "pending": 89,
+  "inserted_unfinished": 90,
+  "outstanding": 179,
+  "all_unfinished_vehicle_seconds": 2951714,
+  "pending_vehicle_seconds": 1272085,
+  "teleports": 40,
+  "decision_samples": 240,
+  "queue_density_mean": 0.0579313300549984,
+  "receiving_free_mean": 0.6238038539886475,
+  "entry_tail_rate": 0.1264999955892563,
+  "max_continuous_wait_seconds": 677.0,
+  "switch_rate": 0.6301255230125523,
+  "simulation_seconds": 3600.0,
+  "method": "b_service",
+  "actor_context_samples": 240,
+  "actor_context_abs_mean": 0.5480971336364746,
+  "teacher_queries": 0,
+  "teacher_simseconds": 0,
+  "teacher_query_ids": [],
+  "teacher_prefix_simseconds": 0,
+  "service": {
+    "channels": [
+      "served_queue",
+      "reliable_arrivals",
+      "effective_service",
+      "residual_served_demand",
+      "competing_demand",
+      "receiving_supply",
+      "effective_green",
+      "arrival_reliability",
+      "arrival_spread",
+      "predicted_drain",
+      "uncertain_arrivals",
+      "receiving_deficit"
+    ],
+    "matched_travel_times": 20650,
+    "active_unmatched_entries": 23,
+    "teleport_events_excluded": 54,
+    "arrival_reliability_mean": 0.2897257848929632,
+    "overdue_count_mean": 108.98333333333333,
+    "chosen_arrival50_MAE": 1.0941236357444877,
+    "chosen_lane_discharge_MAE": 1.3681317515558706,
+    "chosen_discharge_bias": -0.23195899255769606,
+    "predicted_service_mean": 3.7910408973693848,
+    "realized_discharge_mean": 4.023,
+    "future_labels_used_by_actor": false,
+    "scope": "Current/adjacent full lanes and observed vehicle positions, no routes or future actions; equal destination prior; one-period proxy",
+    "groups": {
+      "queued": {
+        "count": 2937,
+        "discharge_MAE": 1.6314131853569922,
+        "discharge_bias": 0.59187946309027,
+        "predicted_service": 5.734882354736328,
+        "realized_discharge": 5.143003064351379
+      },
+      "receiving_limited": {
+        "count": 263,
+        "discharge_MAE": 3.022310382059772,
+        "discharge_bias": 2.484335631018809,
+        "predicted_service": 5.252397060394287,
+        "realized_discharge": 2.7680608365019013
+      },
+      "low_arrival_reliability": {
+        "count": 1178,
+        "discharge_MAE": 1.1446989152417637,
+        "discharge_bias": 0.3577236545996358,
+        "predicted_service": 2.4884536266326904,
+        "realized_discharge": 2.130730050933786
+      },
+      "switched": {
+        "count": 3765,
+        "discharge_MAE": 1.1362819401908602,
+        "discharge_bias": 0.10105417228288875,
+        "predicted_service": 4.0936174392700195,
+        "realized_discharge": 3.9925630810092962
+      }
+    }
+  }
+}
