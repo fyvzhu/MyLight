@@ -13,7 +13,6 @@ from .service_env import ServiceEnvironment, validate_input
 from .tls_exporter import write_config
 from evaluation import seed_policy
 from model_io import checkpoint_schema, evaluation_model
-from parameters import EVALUATION_PARAMS
 from run_paths import RunPaths
 
 
@@ -25,21 +24,21 @@ class AlgorithmUnavailable(ValueError):
     pass
 
 
-def notify(key, seed, completed, total):
+def notify(key, seed):
     event = dict(kind="seed_completed", algorithm_id=key, seed=seed,
-                 completed=completed, total=total)
+                 completed=1, total=1)
     line = json.dumps(event)
     if "MYLIGHT_EVENT_FD" in os.environ:
         os.write(int(os.environ["MYLIGHT_EVENT_FD"]), (line + "\n").encode())
     else:
         print("EVENT " + line, flush=True)
-    logger.info("{} 已完成第 {} / {} 轮 seed={}", key, completed, total, seed)
+    logger.info("{} 已完成单次评测 seed={}", key, seed)
 
 
 def snapshot(env, output, key):
-    destination = output / "seed_1000"
-    destination.mkdir()
     spec = env.spec
+    destination = output / f"seed_{spec['replay_seed']}"
+    destination.mkdir()
     root = ET.parse(env.network)
     programs = {logic.get("programID") for logic in root.findall("tlLogic")}
     program = "mylight_replay"
@@ -74,7 +73,9 @@ def evaluate(job, key):
     schema = checkpoint_schema(path, algorithm) if item["kind"] == "rl" else None
     output = job / key
     output.mkdir()
-    seed_policy(EVALUATION_PARAMS.POLICY_SEED)
+    seed, = spec["seeds"]
+    seed_policy(seed)
+    logger.info("评测算法={} SUMO 与策略种子={}", key, seed)
     with tempfile.TemporaryDirectory(dir=output) as scratch:
         run = RunPaths(Path(scratch), "evaluate", algorithm)
         run.data.mkdir()
@@ -87,17 +88,12 @@ def evaluate(job, key):
             from evaluator_non_rl import Evaluator
             evaluator = Evaluator(env, run)
         try:
-            for index, seed in enumerate(spec["seeds"]):
-                try:
-                    evaluator.evaluate(index, seed)
-                except env.simulator.TraCIException as exc:
-                    # The native backends have distinct exception classes. SUMO
-                    # may discover bad routes at startup or on a later step.
-                    raise InvalidDemand(str(exc)) from exc
-                if seed == spec["replay_seed"]:
-                    snapshot(env, output, key)
-                notify(key, seed, index + 1, len(spec["seeds"]))
+            evaluator.evaluate(0, seed)
+            snapshot(env, output, key)
             evaluator.output_eval_data()
+        except env.simulator.TraCIException as exc:
+            # SUMO can discover invalid routes at startup or on a later step.
+            raise InvalidDemand(str(exc)) from exc
         finally:
             if env.simulator.isLoaded():
                 env.simulator.close()
@@ -107,6 +103,7 @@ def evaluate(job, key):
         if not env.trip_data:
             (output / "trip.csv").write_text(
                 ",episode,id,depart_sec,arrival_sec,duration_sec,wait_sec,wait_step,time_loss_sec\n")
+    notify(key, seed)
 
 
 def main():

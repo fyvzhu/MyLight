@@ -70,10 +70,11 @@ def parameters(text, labels):
         data = Parameters.model_validate_json(text)
     except ValidationError:
         raise HTTPException(422, "评测参数格式错误") from None
-    if (data.scene_mode != "external" or not data.export_tls or data.seeds != settings.SEEDS
-            or data.replay_seed != data.seeds[0] or not 0 <= data.begin < data.end
+    if data.seeds != settings.SEEDS or data.replay_seed != settings.SEEDS[0]:
+        raise HTTPException(422, f"每种算法只评测一次，仿真和回放种子均须为 {settings.SEEDS[0]}")
+    if (data.scene_mode != "external" or not data.export_tls or not 0 <= data.begin < data.end
             or not data.algorithms or len(set(data.algorithms)) != len(data.algorithms)):
-        raise HTTPException(422, "评测场景、时段、算法或种子无效")
+        raise HTTPException(422, "评测场景、时段或算法无效")
     if not set(data.algorithms) <= labels.keys():
         raise HTTPException(422, "algorithm_unavailable")
     return data.model_dump()

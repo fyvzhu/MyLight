@@ -1,6 +1,6 @@
 # MyLight 信号控制服务
 
-SUMO Agent 只需配置服务地址和密钥。它上传路网、车流和可选的站点文件，在本地校验结果、生成报告和重建回放配置。权重与十轮评测都留在服务器。接口约定见 [mylight-api.md](../../项目联动/mylight-api.md)。
+SUMO Agent 只需配置服务地址和密钥。它上传路网、车流和可选的站点文件，在本地校验结果、生成报告和重建回放配置。服务器对每个所选算法运行一次。接口约定见 [SUMO Agent 联调文档](https://github.com/fyvzhu/SUMO-Agent/blob/1dd623dd1243d16b32e6d85d121518915ead6b6c/docs/mylight-api.md)。
 
 ## 第一次联动
 
@@ -74,16 +74,16 @@ npm run dev
 
 将服务器 `maps/grid_network_5_5/` 的 `grid_network_5_5.net.xml` 和 `grid_network_5_5.rou.xml` 下载到本地。访问 <http://127.0.0.1:5173/>，同时上传这两个文件，发送以下内容。
 
-> 使用附件中的路网和车流，对比固定配时、最大压力、贪婪（greedy）与 Unicorn，固定配时为基准，主指标 ATT。仿真从 0 到 160 秒，使用默认的十个种子，保存到默认目录。
+> 使用附件中的路网和车流，对比固定配时、最大压力、贪婪（greedy）与 Unicorn，固定配时为基准，主指标 ATT。仿真从 0 到 3600 秒，每个算法使用种子 42，保存到默认目录。
 
-核对策略、时段与输入，确认上传。应看到四种算法各完成 10 轮，结果包含指标、图表和种子 1000 回放。需要更长的对比时把结束时间换成 3600 秒。短测试仅验证功能，不宜用来排名。首次加载模型可能稍慢。
+核对策略、时段与输入，确认上传。应看到四种算法各完成 1/1。Agent 根据本次场景的 ATT 排名，并提供每种算法的指标、图表和回放。首次加载模型可能稍慢。
 
 ## 实现与运行边界
 
-- [main.py](main.py) 提供算法发现、提交、状态、进度、取消、下载六个接口。[jobs.py](jobs.py) 用 SQLite 记录幂等标识和事件。Linux 上每个工作目录使用一个服务进程，默认同时运行两个算法，各自使用独立子进程和临时目录。优先安排模型检查，下载清单仍保持请求顺序。任一算法失败则整单失败，不提交部分比较结果。
+- [main.py](main.py) 提供算法发现、提交、状态、进度、取消、下载六个接口。[jobs.py](jobs.py) 用 SQLite 记录幂等标识和事件。Linux 上每个工作目录使用一个服务进程，默认最多同时运行五个算法，各自使用独立子进程和临时目录。优先安排模型检查，下载清单仍保持请求顺序。任一算法失败则整单失败，不提交部分比较结果。
 - [scene_adapter.py](scene_adapter.py) 读取上传路网，按受控连接顺序展开共用 linkIndex 的连接。已知路网逐字节、逐控制器核验配置和检测器。其他路网使用车道观测，无需登记名称。超过 64 灯的外部路网按相位与连接布局共享六位类型编码，控制器 ID、动作和时序各自独立。类型编码或路口特征超出模型表示范围时拒绝推理。
-- [service_env.py](service_env.py) 与 [worker.py](worker.py) 复用 MATSC_Env、Tls、评测器、模型加载器和原生指标。车流保持上传内容，不调用场景生成器。保持原控制策略的黄灯过渡，按请求时长截断最后一个决策周期。[tls_exporter.py](tls_exporter.py) 在种子 1000 逐秒记录全部信号灯，合并连续相同状态。协议要求导出 offset 为 0，非零起点由 Agent 重建配置时校正。
-- 默认种子 1000 到 1900，步长 100。结果包包含原始场景、manifest、各算法 metrics.json、traffic.csv、trip.csv、时序 .tls.add.xml 和 .sumocfg。本地以 Agent 校验后生成的配置回放。跨版本 SUMO 可能产生不同车辆行为。
+- [service_env.py](service_env.py) 与 [worker.py](worker.py) 复用 MATSC_Env、Tls、评测器、模型加载器和原生指标。车流保持上传内容，不调用场景生成器。保持原控制策略的黄灯过渡，按请求时长截断最后一个决策周期。[tls_exporter.py](tls_exporter.py) 在这一次仿真中逐秒记录全部信号灯，合并连续相同状态。协议要求导出 offset 为 0，非零起点由 Agent 重建配置时校正。
+- 在线接口要求 `seeds=[42]` 和 `replay_seed=42`，SUMO 和算法策略均使用该种子。每种算法的 `metrics.json` 含一条 episode，回放文件位于 `<算法ID>/seed_42/`。结果包包含原始场景、manifest、各算法 metrics.json、traffic.csv、trip.csv、时序 .tls.add.xml 和 .sumocfg。本地以 Agent 校验后生成的配置回放。跨版本 SUMO 可能产生不同车辆行为。
 - 终端及 `http_service/log/service.log` 记录任务编号和状态，`log/worker-进程号.log` 记录场景、算法、轮次与异常。日志按 10 MB 轮换，保留期 7 天。按任务号定位可用 `grep -F 'eval_实际编号' http_service/log/*.log`。默认工作目录为 `http_service/work`，可通过 MYLIGHT_WORK_DIR 指定独立目录。成功任务只保留 ZIP，24 小时后清理。超时 6600 秒，取消会停止整个算法进程组。服务重启后中断任务标记为 interrupted，需要重新提交。
 - HTTP 401 时核对密钥和后端重启情况。找不到算法时检查模型路径和日志。invalid_demand 时检查车流道路 ID、公交站和附件。scene_incompatible 时先单独选择规则算法，再核对模型维度。上传必须是自包含的 XML，禁止外部文件和输出指令。
 
@@ -94,14 +94,16 @@ npm run dev
 ```bash
 source ../software/sumo-env.sh
 .venv/bin/python -B -m unittest discover -s http_service/http_service_tests -p 'test_*.py' -v
-.venv/bin/python -B -m http_service.http_service_tests.integration --replay --end 160 --output http_service/work/checks/matrix.json
+.venv/bin/python -B -m http_service.http_service_tests.integration --cases grid_network_5_5 --algorithms fixed_time max_pressure greedy unicorn --replay --end 3600 --output http_service/work/checks/grid5-seed42.json
 ```
 
-默认矩阵按当前权重能力分开提交规则和不兼容模型，检查幂等重试、事件游标、ZIP 文件清单、输入摘要、每轮 CSV 与指标、跨种子汇总，并用 SUMO 核对种子 1000 的灯态、逐秒到达数与逐车耗时。更换兼容权重后可显式传 `--algorithms fixed_time max_pressure greedy unicorn`。用 `--cases` 指定下表的场景名，使用 `--begin` 和 `--end` 指定时段。
+默认矩阵按当前权重能力分开提交规则和不兼容模型，检查幂等重试、事件游标、ZIP 文件清单、输入摘要、单次评测的 CSV 与指标，并用 SUMO 核对种子 42 的灯态、逐秒到达数与逐车耗时。更换兼容权重后可显式传 `--algorithms fixed_time max_pressure greedy unicorn`。用 `--cases` 指定下表的场景名，使用 `--begin` 和 `--end` 指定时段。
 
-另有 [agent_smoke.py](http_service_tests/agent_smoke.py)，请在已安装 SUMO Agent 依赖的 Python 3.11+ 环境运行。它直接调用 Agent 的算法目录、选择、上传、轮询、下载、结果校验与汇总代码，需要相邻的 `项目联动/SUMO-Agent` 源码或已配置的 PYTHONPATH，以及服务地址和密钥。不会启动前端、数据库、语言模型或 GUI。
+另有 [agent_smoke.py](http_service_tests/agent_smoke.py)，请在已安装 SUMO Agent 依赖的 Python 3.11+ 环境运行。它直接调用 Agent 的算法目录、选择、上传、轮询、下载、结果校验与汇总代码，需要支持单种子协议的 SUMO Agent 源码以及服务地址和密钥。如果相邻目录是旧版，请将新版源码根目录加入 `PYTHONPATH`。不会启动前端、数据库、语言模型或 GUI。
 
-| 场景 | 本次实测窗口 | 灯数 | 最大 movement / 相位 | 三种规则 | Unicorn |
+下表为此前版本的场景兼容性测试记录。
+
+| 场景 | 历史测试窗口 | 灯数 | 最大 movement / 相位 | 三种规则 | Unicorn |
 | --- | --- | ---: | ---: | --- | --- |
 | grid_network_4_4 | 0–160 秒 | 16 | 36 / 8 | 通过 | 超出模型维度 |
 | grid_network_5_5 | 0–160 秒 | 25 | 12 / 5 | 通过 | 通过 |

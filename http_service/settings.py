@@ -14,7 +14,7 @@ SERVICE = Path(__file__).resolve().parent
 ROOT = SERVICE.parent
 WORK = Path(os.getenv("MYLIGHT_WORK_DIR", SERVICE / "work")).resolve()
 CONFIG = yaml.safe_load((SERVICE / "service_config.yaml").read_text(encoding="utf-8"))
-SEEDS = list(range(1000, 2000, 100))
+SEEDS = [42]
 
 
 def read_api_key():

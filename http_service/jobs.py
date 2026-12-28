@@ -59,9 +59,10 @@ def package(stop, directory, params, elapsed):
     names = ["scenario/network.net.xml", "scenario/traffic.rou.xml"]
     if (directory / "scenario/stops.add.xml").exists():
         names.append("scenario/stops.add.xml")
+    replay_dir = f"seed_{params['replay_seed']}"
     for key in params["algorithms"]:
         names.extend(f"{key}/{name}" for name in ("metrics.json", "traffic.csv", "trip.csv"))
-        names.extend(f"{key}/seed_1000/{key}.{ext}" for ext in ("tls.add.xml", "sumocfg"))
+        names.extend(f"{key}/{replay_dir}/{key}.{ext}" for ext in ("tls.add.xml", "sumocfg"))
     size = len(metadata)
     if size > MAX_JSON:
         raise ValueError("Manifest exceeds 4 MiB")
@@ -286,7 +287,7 @@ class Jobs:
                 writer.close()
                 try:
                     self.publish(job, kind="algorithm_started", algorithm_id=key, completed=0,
-                                 total=len(seeds), message=f"{label} 开始评测，共{len(seeds)}轮。")
+                                 total=len(seeds), message=f"{label} 开始单次评测，随机种子 {seeds[0]}。")
                     await self.progress(reader, job, key, label, seeds)
                     code = await asyncio.to_thread(process.wait)
                     if code:
@@ -310,7 +311,7 @@ class Jobs:
                     continue
                 completed += 1
                 self.publish(job, kind="seed_completed", algorithm_id=key, seed=seeds[completed - 1],
-                             completed=completed, total=len(seeds), message=f"{label} 已完成第{completed}轮评测。")
+                             completed=completed, total=len(seeds), message=f"{label} 已完成评测。")
         finally:
             transport.close()
             await transport.wait_closed()
