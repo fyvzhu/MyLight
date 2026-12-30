@@ -66,7 +66,39 @@ def registry():
         if item.get("checkpoint"):
             item["checkpoint"] = (ROOT / item["checkpoint"]).resolve()
         result[key] = item
+    section = CONFIG.get("baselines", {})
+    for key, label in section.get("algorithms", {}).items():
+        if (not re.fullmatch(r"[a-z][a-z0-9_]{0,47}", key) or key in result
+                or key in {"all", "recommend", "scenario"}):
+            raise ValueError(f"Invalid baseline ID: {key}")
+        result[key] = dict(id=key, name=label, kind="rl", baseline=True,
+                           enabled=bool(baseline_manifest(key)))
     return result
+
+
+def baseline_manifest(key):
+    section = CONFIG.get("baselines", {})
+    directory = os.environ.get("MYLIGHT_BASELINE_MODELS") or section.get("models")
+    if not directory or key not in section.get("algorithms", {}):
+        return None
+    return (ROOT / directory / key / "models/model_manifest.json").resolve()
+
+
+def compatible_network(upload):
+    grid = ROOT / "maps/grid_network_5_5/grid_network_5_5.net.xml"
+    return upload.stat().st_size == grid.stat().st_size and upload.read_bytes() == grid.read_bytes()
+
+
+def baseline_available(key):
+    path = baseline_manifest(key)
+    if not path or not path.is_file() or not (ROOT / "baselines/evaluation/service_worker.py").is_file():
+        return False
+    try:
+        from baselines.core.storage import manifest
+        manifest(path, key, service_seeds=SEEDS, catalog=True)
+        return True
+    except (OSError, ValueError, KeyError, TypeError):
+        return False
 
 
 @lru_cache(maxsize=32)
@@ -92,6 +124,8 @@ def _loadable(path, algorithm, modified_ns, size):
 
 
 def available(item):
+    if item.get("baseline"):
+        return baseline_available(item["id"])
     if not item["enabled"]:
         return False
     if item["kind"] == "rule":

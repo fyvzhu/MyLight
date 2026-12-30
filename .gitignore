@@ -11,6 +11,9 @@
 !/evaluate_outputs/
 !/evaluate_outputs/**
 
+# Keep the baseline integration suite local.
+/baselines/tests/
+
 # Machine-local environments, editor settings, credentials and Python caches.
 /.idea/
 .venv/
@@ -53,3 +56,16 @@ disppo.pkl
 
 # Local test runner cache, not required to reproduce experiments.
 .pytest_cache/
+
+# Shared uv build metadata and local baseline logs.
+*.egg-info/
+.ruff_cache/
+/log/
+/train_outputs/**/models/final_model.pt
+/train_outputs/**/models/final_model.pkl
+/train_outputs/**/models/checkpoints/training_rewards.jsonl.bak
+/train_outputs/**/validation/update_*/candidate_model.pt
+/train_outputs/**/validation/update_*/candidate_model.pkl
+/train_outputs/**/.*.tmp
+/train_outputs/**/.train.lock
+/.cache/

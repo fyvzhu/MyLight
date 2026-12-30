@@ -52,7 +52,18 @@ class RunOutputTests(unittest.TestCase):
                 update=next(node for node in unicorn_baseline_ast(text).body
                     if isinstance(node,ast.FunctionDef) and node.name=='calculate_gradients_ma_ppo')
                 # Policy clipping now intentionally varies; the second epoch loop is the critic.
-                functions.append([node for node in update.body if isinstance(node,ast.For)][-1])
+                loop = [node for node in update.body if isinstance(node,ast.For)][-1]
+                # The VAE-enabled driver names the same loss before backward().
+                # Inline only the adjacent assignment, still comparing its full expression.
+                for i, statement in enumerate(loop.body[:-1]):
+                    if (isinstance(statement, ast.Assign) and len(statement.targets) == 1
+                            and isinstance(statement.targets[0], ast.Name)
+                            and statement.targets[0].id == 'critic_loss'
+                            and ast.unparse(loop.body[i+1]) == 'critic_loss.backward()'):
+                        loop.body[i+1].value.func.value = statement.value
+                        del loop.body[i]
+                        break
+                functions.append(loop)
             self.assertEqual(ast.dump(functions[0]),ast.dump(functions[1]))
 
     def test_all_scenario_workspaces(self):

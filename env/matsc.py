@@ -83,11 +83,6 @@ class MATSC_Env(gym.Env, ABC):
         self.tls_individual_action_dim = None
         self.tls_individual_group_input_dim = None
         self.tls_individual_group_action_dim = None
-        self.tls_AttendLight_obs_space_n = None
-        self.tls_AttendLight_action_space_n = None
-        self.tls_AttendLight_feat_space_n = None
-        self.tls_AttendLight_agent_space = None
-        self.tls_AttendLight_max_num_parti_lane = None
 
         self.rl_step = 0
         self.sumo_step = 0
@@ -162,13 +157,6 @@ class MATSC_Env(gym.Env, ABC):
         for phase_type in self.tls_group_list:
             self.tls_individual_group_input_dim.append((self.tls_max_movement_dim, self.tls_movement_feat_dim))
             self.tls_individual_group_action_dim.append(int(phase_type.split('.')[0]))
-
-        # For AttendLight
-        self.tls_AttendLight_feat_space_n = 3
-        self.tls_AttendLight_max_num_parti_lane = 20
-        self.tls_AttendLight_agent_space = len(self.tls_list)
-        self.tls_AttendLight_obs_space_n = [self.tls_AttendLight_max_num_parti_lane, self.tls_AttendLight_feat_space_n]
-        self.tls_AttendLight_action_space_n = self.tls_max_phase_dim
 
         if self.net_file_name == 'grid_network_5_5' or self.net_file_name == 'monaco_network_30':
             self.tls_map_dataset = 'ma2c'
@@ -264,34 +252,6 @@ class MATSC_Env(gym.Env, ABC):
 
         return self.observe()
 
-    def reset_AttendLight(self):
-        """
-        Reset environment
-        @return: Initial observation -> dictionary -> key/tls id, value/ np.array
-        """
-        print('Worker {} || Reset Environment'.format(self.server_number))
-        # Set random seed for simulation
-        if self.random_seed:
-            reserved = set(VALIDATION_PARAMS.SEEDS) | set(EVALUATION_PARAMS.SEEDS)
-            self.seed = int(np.random.randint(0, 100000))
-            while self.seed in reserved:
-                self.seed = int(np.random.randint(0, 100000))
-        else:
-            self.seed += 1
-            while self.seed in set(VALIDATION_PARAMS.SEEDS) | set(EVALUATION_PARAMS.SEEDS):
-                self.seed += 1
-
-        # Start SUMO simulation
-        self.set_world(self.seed)
-        # Force each agent to choose the first phase at the initial step
-        for tls in self.tls_list:
-            self.tls_dict[tls].set_green_phase(0, self.sumo_steps_green_phase)
-
-        # Reset episode variables !
-        self.reset_vars()
-
-        return self.observe_AttendLight()
-
     def reset_vars(self):
         """
         Reset variables
@@ -353,54 +313,6 @@ class MATSC_Env(gym.Env, ABC):
 
         return next_obs_dict, rewards_dict, done, [avg_multi_agent_reward, avg_action_change]
 
-    def step_AttendLight(self, action_dict):
-        """
-        Interact with environment by executing actions
-        @param action_dict: dictionary, key/tls id, value/action/phase index
-        @return: next observation -> dictionary -> key/tls id, value/np.array
-        @return: reward -> dictionary -> key/tls id, value/float
-        @return: done -> bool -> terminal
-        @return: data: 1. Average reward for the whole net
-        @return: data: 2. Average number of action change
-        @return: data: 3. Traffic metric measurements
-        """
-        change_action_list = []
-        sum_action_change = 0
-
-        for tls in self.tls_list:
-            if self.pre_actions_dict[tls] is not None and self.pre_actions_dict[tls] != action_dict[tls]:
-                change_action_list.append(tls)
-                if tls in self.rl_tls_list:
-                    sum_action_change += 1
-
-        # Step a multi-agent rl step
-        for t in range(self.sumo_steps_green_phase):
-            for tls in self.tls_list:
-                if t == 0:
-                    if tls in change_action_list:
-                        self.tls_dict[tls].set_yellow_phase(pre_action=self.pre_actions_dict[tls],
-                                                            duration=self.sumo_steps_yellow_phase)
-                    else:
-                        self.tls_dict[tls].set_green_phase(action_dict[tls], duration=self.sumo_steps_green_phase)
-
-                elif t == self.sumo_steps_yellow_phase:
-                    if tls in change_action_list:
-                        self.tls_dict[tls].set_green_phase(action=action_dict[tls],
-                                                           duration=(self.sumo_steps_green_phase -
-                                                                     self.sumo_steps_yellow_phase))
-            self.step_a_sumo_step()
-
-        self.rl_step += 1
-        self.pre_actions_dict = action_dict
-
-        next_obs = self.observe_AttendLight()
-        rewards_dict = self.calculate_reward()
-        done = self.check_terminal()
-        avg_action_change = sum_action_change / int(len(self.rl_tls_list))
-        avg_multi_agent_reward = sum(rewards_dict.values()) / int(len(self.rl_tls_list))
-
-        return next_obs, rewards_dict, done, [avg_multi_agent_reward, avg_action_change]
-
     def step_a_sumo_step(self):
         """
         Interacting with sumo
@@ -450,61 +362,6 @@ class MATSC_Env(gym.Env, ABC):
             return total_observations
         else:
             return single_observations
-
-    def observe_AttendLight(self):
-        """
-        Get the observation vectors for each intersection and apply padding for batch training:
-        The observation dimension is [max_num_phase, max_num_parti_lane, lane_feat_dim]
-        return: dictionary, key/tls id, value/np.arrays (observation vectors, state mask vectors, action mask vectors)
-        """
-        single_observations = OrderedDict()
-        state_mask_dict = OrderedDict()
-        action_mask_dict = OrderedDict()
-        curr_phase_index_dict = self.get_current_phase_index_AttendLight()
-        for tls in self.rl_tls_list:
-            # get raw observation without padding
-            if self.tls_map_dataset == 'ma2c' or self.tls_map_dataset == 'gesa':
-                observation = self.tls_dict[tls].observe_AttendLight_ma2c_network()
-            elif self.tls_map_dataset == 'resco':
-                observation = self.tls_dict[tls].observe_AttendLight_resco_network()
-            elif self.tls_map_dataset == 'sg':
-                observation = self.tls_dict[tls].observe_AttendLight_resco_network()
-            else:
-                observation = self.tls_dict[tls].observe_AttendLight()
-            state_mask = []
-            for i, vec in enumerate(observation):
-                lane_pad_dim = self.tls_AttendLight_max_num_parti_lane - len(vec)
-                mask = [0] * len(vec) + [1] * lane_pad_dim
-                state_mask.append(mask)
-                # padding the features of participant lanes for each phase
-                observation[i] += [np.zeros_like((1, 1, self.tls_AttendLight_feat_space_n)).tolist()] * lane_pad_dim
-
-            phase_pad_dim = self.tls_max_phase_dim - len(observation)
-            action_mask = [0] * len(observation) + [1] * phase_pad_dim
-            # padding the single observation to the dimension of [max_num_phase, max_num_parti_lanes]
-            for _ in range(phase_pad_dim):
-                observation.append(np.zeros_like(observation[0]).tolist())
-                state_mask.append(np.zeros(self.tls_AttendLight_max_num_parti_lane, dtype=int).tolist())
-
-            single_observations[tls] = observation
-            state_mask_dict[tls] = state_mask
-            action_mask_dict[tls] = action_mask
-
-        return [single_observations, state_mask_dict, curr_phase_index_dict, action_mask_dict]
-
-    def get_current_phase_index_AttendLight(self):
-        """
-        Get the current activated phase index for each intersection
-        """
-        activated_phase_index_dict = OrderedDict()
-        for tls in self.rl_tls_list:
-            activated_phase = self.simulator.trafficlight.getRedYellowGreenState(tls)
-            if activated_phase not in self.tls_dict[tls].action_space:
-                self.simulator.trafficlight.setRedYellowGreenState(tls, self.tls_dict[tls].action_space[0])
-                activated_phase_index_dict[tls] = 0
-            else:
-                activated_phase_index_dict[tls] = self.tls_dict[tls].action_space.index(activated_phase)
-        return activated_phase_index_dict
 
     def get_phase_vec_mask_dict(self):
         """

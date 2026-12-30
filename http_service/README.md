@@ -20,10 +20,10 @@ test -r ../项目联动/测试模型/Unicorn/best_model.pkl && echo '模型文�
 .venv/bin/python -B -m http_service.main
 ```
 
-使用已有 Python 3.10 虚拟环境与 SUMO / libsumo 1.16.0。当前环境已安装所需依赖。如果迁移服务器，先按 [SUMO_SETUP.md](../md文档/SUMO_SETUP.md) 准备原生环境，再检查 [新增依赖记录](../sumo_requirements.txt) 末尾的 HTTP 服务段。仅在缺少依赖时安装该段，保留原生 libsumo。
+服务和所有学习算法使用同一个 Python 3.10 环境。迁移服务器时先按 [SUMO_SETUP.md](../md文档/SUMO_SETUP.md) 准备原生 SUMO 1.16.0，再从项目根目录安装依赖。
 
 ```bash
-sed -n '/^# 2026-12-24 MyLight HTTP service/,$p' sumo_requirements.txt | uv pip install --python .venv/bin/python -r -
+uv sync --locked
 uv pip check --python .venv/bin/python
 ```
 
@@ -77,6 +77,12 @@ npm run dev
 > 使用附件中的路网和车流，对比固定配时、最大压力、贪婪（greedy）与 Unicorn，固定配时为基准，主指标 ATT。仿真从 0 到 3600 秒，每个算法使用种子 42，保存到默认目录。
 
 核对策略、时段与输入，确认上传。应看到四种算法各完成 1/1。Agent 根据本次场景的 ATT 排名，并提供每种算法的指标、图表和回放。首次加载模型可能稍慢。
+
+## 可选的 基线控制器
+
+基线位于 [baselines](../baselines/README.md)。使用项目根目录的 uv 环境完成训练后，在启动本服务的终端设置 `MYLIGHT_BASELINE_MODELS`，或修改 [service_config.yaml](service_config.yaml) 的 `baselines.models`。值为部署根目录，每个算法使用 `<根目录>/<算法 ID>/models/model_manifest.json` 及同目录权重。请只注册来自受信任训练任务的最佳模型。两项都未设置时，这些基线全部禁用，原有控制器仍可用。
+
+服务核对训练更新次数、算法 ID、模型角色、种子隔离、Grid5 配时、路网映射及文件摘要。基线只接受与 `maps/grid_network_5_5/grid_network_5_5.net.xml` 字节相同的网络文件，可上传与它相容的车流。表单、认证、事件、结果与回放沿用 v1 接口，允许混合提交规则控制器和学习控制器。服务端在共享环境的独立进程中执行 CPU 推理，基线日志在 `log/baselines/<算法 ID>/service-*.log`。参见[部署示例](../baselines/README.md)和[联动测试](../baselines/tests/test_service.py)。
 
 ## 实现与运行边界
 

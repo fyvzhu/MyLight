@@ -31,3 +31,23 @@ algorithms:
     kind: rl
     enabled: false
     checkpoint: null
+
+# Trusted local deployments only. The optional MYLIGHT_BASELINE_MODELS directory
+# contains <id>/models/model_manifest.json. Absent models stay disabled.
+baselines:
+  models: null
+  algorithms:
+    ippo: IPPO
+    idqn: IDQN
+    presslight: PressLight
+    frap: FRAP
+    mplight: MPLight
+    advanced_mplight: Advanced-MPLight
+    attendlight: AttendLight
+    attentionlight: AttentionLight
+    colight: CoLight
+    efficient_colight: Efficient-CoLight
+    advanced_colight: Advanced-CoLight
+    sociallight: SocialLight
+    coslight: CoSLight
+    coordlight: CoordLight

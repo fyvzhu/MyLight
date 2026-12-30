@@ -129,7 +129,8 @@ class Jobs:
             for proc in Path("/proc").glob("[0-9]*"):
                 with suppress(OSError):
                     args = (proc / "cmdline").read_bytes().split(b"\0")
-                    if (len(args) > 5 and args[1:4] == [b"-B", b"-m", b"http_service.worker"]
+                    if (len(args) > 5 and args[1:3] == [b"-B", b"-m"]
+                            and args[3] in (b"http_service.worker", b"baselines.evaluation.service_worker")
                             and args[4] in directories
                             and os.getpgid(int(proc.name)) == int(proc.name)):
                         kill_group(int(proc.name))
@@ -250,6 +251,7 @@ class Jobs:
         # Fail early on incompatible model inputs even if the client put
         # every rule first. Keep the original order in the public manifest.
         rl = {item["id"] for item in settings.CONFIG.get("algorithms", []) if item["kind"] == "rl"}
+        rl.update(settings.CONFIG.get("baselines", {}).get("algorithms", {}))
         workers = {key: asyncio.create_task(self.worker(job, key, labels[key], params["seeds"]))
                    for key in sorted(params["algorithms"], key=lambda key: key not in rl)}
         try:
@@ -272,7 +274,9 @@ class Jobs:
         async with self.slots:
             self.db.execute("UPDATE jobs SET status='running' WHERE id=?", (job,))
             start = time.monotonic()
-            command = [sys.executable, "-B", "-m", "http_service.worker", str(self.root / job), key]
+            model = settings.baseline_manifest(key)
+            module = "baselines.evaluation.service_worker" if model else "http_service.worker"
+            command = [sys.executable, "-B", "-m", module, str(self.root / job), key]
             # SUMO output can contain user-controlled strings. Only the private
             # channel is parsed, and its messages are rebuilt from validated fields.
             reader, writer = socket.socketpair()
@@ -282,6 +286,10 @@ class Jobs:
                 env = {**os.environ, "MYLIGHT_EVENT_FD": str(fd)}
                 env.setdefault("OMP_NUM_THREADS", "1")
                 env.pop("MYLIGHT_API_KEY", None)
+                if model:
+                    env.pop("PYTHONPATH", None)
+                    env.update(MYLIGHT_MODEL_MANIFEST=str(model),
+                               CUDA_VISIBLE_DEVICES="")
                 process = subprocess.Popen(command, cwd=settings.ROOT, start_new_session=True,
                                            pass_fds=(fd,), env=env)
                 writer.close()

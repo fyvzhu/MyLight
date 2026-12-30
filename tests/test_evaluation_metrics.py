@@ -1,17 +1,14 @@
 """Metric edge cases, original LibSignal parity, and real SUMO evaluations."""
 import ast
-from collections import OrderedDict
 from pathlib import Path
 from types import SimpleNamespace
 import io
 import json
-import os
 import subprocess
 import sys
 import tarfile
 import tempfile
 import unittest
-import xml.etree.ElementTree as ET
 
 import numpy as np
 import pandas as pd
@@ -182,13 +179,17 @@ class RealMetricTests(unittest.TestCase):
     def test_historical_csv_only_command_preserves_data(self):
         import hashlib
         import shutil
-        historical=ROOT/'evaluate_outputs/Unicorn/Unicorn_20261120_100253_020581'
+        historical=ROOT/'evaluate_outputs/Unicorn/Unicorn_20261201_120056_961066'
         with tempfile.TemporaryDirectory(prefix='uhistory-') as directory:
             source=Path(directory)
             for name in ['summarize_evaluation.py','evaluation_metrics.py']:
                 shutil.copy2(ROOT/name,source/name)
             run=source/'historical'
             shutil.copytree(historical,run,ignore=shutil.ignore_patterns('simulation','metrics.json'))
+            # Recreate the pre-AQL CSV schema in the disposable copy only.
+            traffic_file = run/'data/grid_network_5_5_traffic.csv'
+            traffic = pd.read_csv(traffic_file, index_col=0)
+            traffic.drop(columns=['AQL']).to_csv(traffic_file)
             hashes={p.name:hashlib.sha256(p.read_bytes()).hexdigest() for p in (run/'data').glob('*.csv')}
             # No parameters.py, model, SUMO instance or tests package in this copy.
             output=command(source,['summarize_evaluation.py','--run-dir','historical'])

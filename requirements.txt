@@ -1,3 +1,7 @@
+# MyLight runtime on Linux x86_64, Python 3.10. For the locked environment use uv sync --locked.
+--index-url https://pypi.org/simple
+--extra-index-url https://download.pytorch.org/whl/cu117
+
 # Core
 numpy==1.24.2
 scipy==1.10.1
@@ -17,23 +21,42 @@ cloudpickle==2.2.1
 sumolib==1.16.0
 traci==1.16.0
 
+# PyTorch (CUDA 11.7)
+torch==1.13.0+cu117
+torchaudio==0.13.0+cu117
+torchvision==0.14.0+cu117
+
 # Deep Learning Utilities
 einops==0.6.0
 kmeans-pytorch==0.3
-tensorboard==2.13.0
+tensorboard==2.15.2
+
+# Baseline Algorithms
+tensorflow-cpu==2.15.1
+pfrl==0.4.0
 
 # Logging
 wandb==0.14.2
+sentry-sdk==2.78.0
 
 # Other
 requests==2.28.2
 click==8.1.3
 packaging==23.0
 filelock==3.11.0
+psutil==7.2.2
+tzdata==2026.6
+
+# Environment & Build Tools
+virtualenv==20.23.0
+setuptools==80.10.2
+wheel==0.45.1
 
 # libsumo
 swig==4.2.1
-libsumo==1.16.0
+# Build libsumo==1.16.0 from the project root with SUMO_HOME set.
+# See md文档/SUMO_SETUP.md for the native SUMO build prerequisites.
+./scripts
 
 # 2026-12-24 MyLight HTTP service. Installed only missing packages in Unicorn-main/.venv.
 # Existing click, idna, typing_extensions, PyYAML, requests, torch and SUMO reused.

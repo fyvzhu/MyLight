@@ -92,8 +92,6 @@ class TimingController:
                 env.tls_action_space_n[key] = tls.action_space_n
         if hasattr(env, 'tls_individual_action_dim'):
             env.tls_individual_action_dim = list(env.tls_action_space_n.values())
-        if hasattr(env, 'tls_AttendLight_action_space_n'):
-            env.tls_AttendLight_action_space_n = env.tls_max_phase_dim
         # Attributes are repeated natively using tls_max_phase_dim. Phase dicts
         # cannot have duplicate keys, hence phase vectors are generated below.
         env._phase_features = None

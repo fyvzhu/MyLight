@@ -1,0 +1,9 @@
+[project]
+name = "libsumo"
+version = "1.16.0"
+dependencies = ["traci==1.16.0", "sumolib==1.16.0"]
+
+[build-system]
+requires = ["swig==4.2.1", "setuptools==80.10.2", "wheel==0.45.1"]
+build-backend = "install_libsumo"
+backend-path = ["."]

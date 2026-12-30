@@ -43,15 +43,14 @@ def make_gif(env, f_name):
     print("wrote gif")
 
 
-def save_as_csv(file, data):
-    """
-    save the input data to a csv file
-    @param file: file path
-    @param data: input data
-    @return:
-    """
-    data = pd.DataFrame(data)
-    data.to_csv(file)
+def save_evaluation_csv(directory, env, prefix):
+    """Preserve the trip schema even when a short evaluation completes no trips."""
+    pd.DataFrame(env.traffic_data).to_csv(directory / f'{prefix}traffic.csv')
+    trips = pd.DataFrame(env.trip_data)
+    if not len(trips.columns):
+        trips = pd.DataFrame(columns=['episode', 'id', 'depart_sec', 'arrival_sec',
+                                      'duration_sec', 'wait_sec', 'wait_step', 'time_loss_sec'])
+    trips.to_csv(directory / f'{prefix}trip.csv')
 
 
 def save_as_pickle(file, data):

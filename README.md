@@ -57,15 +57,15 @@
 
 | Dependency  | Version            |
 |:------------|:-------------------|
-| Python      | ≥ 3.8              |
-| SUMO        | ≥ 1.16.0           |
+| Python      | 3.10               |
+| SUMO        | 1.16.0             |
 | PyTorch     | 1.13.0 (CUDA 11.7) |
-| Ray         | 2.3.1              |
+| Ray         | 2.10.0              |
 | Gym         | 0.26.2             |
 | SciPy       | 1.10.1             |
 | einops      | 0.6.0              |
 | NumPy       | 1.24.2             |
-| TensorBoard | 2.13.0             |
+| TensorBoard | 2.15.2             |
 
 > [!NOTE]
 > Different PyTorch and CUDA versions may affect training performance and reproducibility. The code is tested with **PyTorch 1.13.0 + CUDA 11.7**.
@@ -74,53 +74,22 @@
 
 ## Installation
 
-### Step 1: Clone the Repository
+### Shared MyLight environment
+
+Run from the repository root on Linux x86_64 with uv and a source build of SUMO 1.16.0. See [SUMO setup](md文档/SUMO_SETUP.md) for the native build prerequisites. Set `SUMO_HOME` to the compiled source tree. The first sync builds the Python binding against its native library.
 
 ```bash
-git clone https://github.com/marmotlab/Unicorn.git
-cd Unicorn
+cd /root/autodl-tmp/Unicorn-main
+source ../software/sumo-env.sh
+uv sync --locked
+uv pip check --python .venv/bin/python
+source .venv/bin/activate
+python -c 'import libsumo; print(libsumo.getVersion())'
 ```
 
-### Step 2: Create Conda Environment
+Run commands from the project root. uv runs MyLight directly from source, including `baselines.simulation`. When runtime dependencies change, update `pyproject.toml`, run `uv lock` and edit the corresponding groups in `requirements.txt` by hand. Keep the local `./scripts` entry for the SUMO binding. Use `uv sync --locked` to reproduce the full environment.
 
-```bash
-# Create a new conda environment
-conda create -n unicorn python=3.8 -y
-conda activate unicorn
-```
-
-### Step 3: Install PyTorch
-
-Install PyTorch **first**, selecting the command that matches your CUDA version:
-
-```bash
-# CUDA 11.6
-pip install torch==1.13.0+cu116 torchvision==0.14.0+cu116 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu116
-
-# CUDA 11.7
-pip install torch==1.13.0+cu117 torchvision==0.14.0+cu117 torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cu117
-
-# CPU only
-pip install torch==1.13.0+cpu torchvision==0.14.0+cpu torchaudio==0.13.0 --extra-index-url https://download.pytorch.org/whl/cpu
-```
-
-### Step 4: Install Other Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### Step 5: Install SUMO Traffic Simulator
-
-1. Download and install SUMO by following the official instructions at:
-   👉 [https://sumo.dlr.de/docs/Downloads.php](https://sumo.dlr.de/docs/Downloads.php)
-
-2. Set the environment variable `SUMO_HOME`. Refer to the [SUMO Basic Computer Skills guide](https://sumo.dlr.de/docs/Basics/Basic_Computer_Skills.html#linux) for detailed instructions on setting SUMO environment variables.
-
-3. Verify the installation:
-```bash
-sumo --version
-```
+Unicorn, HeteroLight, the [14 Grid5 baselines](baselines/README.md) and the [HTTP service](http_service/README.md) share this environment. Training and evaluation runs are grouped by algorithm under `train_outputs/` and `evaluate_outputs/`. Keep using `config.yaml` for Unicorn and `baselines/baselines_config.yaml` for baseline experiments.
 
 ---
 
@@ -134,7 +103,8 @@ Unicorn/
 ├── 📄 evaluator_non_rl.py       # Evaluation script for non-RL baselines (Fixed, Greedy, Pressure)
 ├── 📄 parameters.py             # All training, simulation & experiment configurations
 ├── 📄 utils.py                  # Utility functions
-├── 📄 requirements.txt          # Python dependencies
+├── 📄 pyproject.toml, uv.lock  # Shared environment
+├── 📂 baselines/                # Grid5 training, evaluation and comparison
 │
 ├── 📂 models/
 │   └── Unicorn.py               # Unicorn network architecture (Actor-Critic)

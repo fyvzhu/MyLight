@@ -9,8 +9,8 @@ from xml.etree import ElementTree as ET
 from loguru import logger
 
 from .settings import available, registry, setup_logging
-from .service_env import ServiceEnvironment, validate_input
-from .tls_exporter import write_config
+from .service_env import ServiceEnvironment, validate_demand
+from .results import notify, publish_data, snapshot
 from evaluation import seed_policy
 from model_io import checkpoint_schema, evaluation_model
 from run_paths import RunPaths
@@ -24,37 +24,6 @@ class AlgorithmUnavailable(ValueError):
     pass
 
 
-def notify(key, seed):
-    event = dict(kind="seed_completed", algorithm_id=key, seed=seed,
-                 completed=1, total=1)
-    line = json.dumps(event)
-    if "MYLIGHT_EVENT_FD" in os.environ:
-        os.write(int(os.environ["MYLIGHT_EVENT_FD"]), (line + "\n").encode())
-    else:
-        print("EVENT " + line, flush=True)
-    logger.info("{} 已完成单次评测 seed={}", key, seed)
-
-
-def snapshot(env, output, key):
-    spec = env.spec
-    destination = output / f"seed_{spec['replay_seed']}"
-    destination.mkdir()
-    root = ET.parse(env.network)
-    programs = {logic.get("programID") for logic in root.findall("tlLogic")}
-    program = "mylight_replay"
-    while program in programs:
-        program += "_"
-    tls = destination / f"{key}.tls.add.xml"
-    env.recorder.export(tls, env.max_test_step, program)
-    if spec["begin"]:
-        # The protocol carries zero-offset states. The Agent reanchors them at begin.
-        logger.info("回放起点 {} 秒，由客户端按 begin 重建配时偏移", spec["begin"])
-    extras = ["../../scenario/stops.add.xml"] if (env.scene / "stops.add.xml").exists() else []
-    write_config(destination / f"{key}.sumocfg", "../../scenario/network.net.xml",
-                 "../../scenario/traffic.rou.xml", [*extras, tls.name],
-                 spec["begin"], spec["end"], spec["replay_seed"])
-
-
 def evaluate(job, key):
     item = registry().get(key)
     if not item or not available(item):
@@ -62,9 +31,7 @@ def evaluate(job, key):
     spec = json.loads((job / "parameters.json").read_text())
     scene = job / "scenario"
     try:
-        validate_input(scene / "traffic.rou.xml", "routes")
-        if (scene / "stops.add.xml").exists():
-            validate_input(scene / "stops.add.xml", "additional")
+        validate_demand(scene)
     except ValueError as exc:
         raise InvalidDemand(str(exc)) from exc
 
@@ -97,12 +64,7 @@ def evaluate(job, key):
         finally:
             if env.simulator.isLoaded():
                 env.simulator.close()
-        (run.data / "metrics.json").replace(output / "metrics.json")
-        for kind in ("traffic", "trip"):
-            (run.data / f"external_{kind}.csv").replace(output / f"{kind}.csv")
-        if not env.trip_data:
-            (output / "trip.csv").write_text(
-                ",episode,id,depart_sec,arrival_sec,duration_sec,wait_sec,wait_step,time_loss_sec\n")
+        publish_data(run.data, output, "external_")
     notify(key, seed)
 
 

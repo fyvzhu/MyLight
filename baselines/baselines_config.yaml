@@ -1,0 +1,37 @@
+# Grid5. All timings follow the MyLight contract. Training and evaluation only use SUMO.
+algorithm: presslight
+network: grid_network_5_5
+device: cpu     # cuda supported for torch families, TF build is CPU only
+backend: libsumo
+output_ild: false
+seconds: 3600
+seed: 0
+validation_seeds: [2000,2100,2200,2300,2400,2500,2600,2700,2800,2900]
+validation_policy_seed: 2026
+evaluation_seeds: [1000,1100,1200,1300,1400,1500,1600,1700,1800,1900]
+evaluation_policy_seed: 21
+keep: 2
+validation_csv: false
+validation_simulation: false
+tensorboard: true
+convergence:
+  smoothing_window: 3
+  final_window: 5
+  relative_tolerance: 0.05
+  minimum_stable_ratio: 0.3333333333333333
+# Overrides of algorithms/<family>/DEFAULTS, applied before explicit CLI flags.
+algorithms:
+  ippo: {}
+  idqn: {}
+  presslight: {}
+  frap: {}
+  mplight: {}
+  advanced_mplight: {}
+  attentionlight: {}
+  attendlight: {}
+  colight: {}
+  efficient_colight: {}
+  advanced_colight: {}
+  sociallight: {}
+  coslight: {}
+  coordlight: {}

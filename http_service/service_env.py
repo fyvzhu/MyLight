@@ -38,6 +38,12 @@ def validate_input(path, root_tag):
     return root
 
 
+def validate_demand(scene):
+    validate_input(scene / "traffic.rou.xml", "routes")
+    if (scene / "stops.add.xml").exists():
+        validate_input(scene / "stops.add.xml", "additional")
+
+
 def prepare_network(source: Path, destination: Path) -> Path:
     root = validate_input(source, "net")
     changed = False

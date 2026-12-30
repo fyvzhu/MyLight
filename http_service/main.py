@@ -142,6 +142,10 @@ async def submit(request: Request):
         submitted = False
         try:
             await disk_work(save_upload, directory, form, params)
+            baseline_ids = settings.CONFIG.get("baselines", {}).get("algorithms", {})
+            if any(key in baseline_ids for key in params["algorithms"]):
+                if not await asyncio.to_thread(settings.compatible_network, directory / "scenario/network.net.xml"):
+                    raise HTTPException(422, "scene_incompatible")
             # Other requests can finish while an upload is in flight. Keep this
             # second check and the unique INSERT together on the owning loop.
             existing = jobs.lookup(token)

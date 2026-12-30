@@ -1,6 +1,4 @@
-from utils import save_as_csv
-import torch
-import numpy as np
+from utils import save_evaluation_csv
 from collections import OrderedDict
 from run_paths import RunPaths
 from evaluation import evaluation_settings, seed_policy
@@ -94,10 +92,7 @@ class Evaluator:
         Save the evaluation results (traffic data and trip data)
         @return:
         """
-        traffic_data_path = self.run.data / f'{self.env.net_file_name}_traffic.csv'
-        trip_data_path = self.run.data / f'{self.env.net_file_name}_trip.csv'
-        save_as_csv(file=traffic_data_path, data=self.env.traffic_data)
-        save_as_csv(file=trip_data_path, data=self.env.trip_data)
+        save_evaluation_csv(self.run.data, self.env, f'{self.env.net_file_name}_')
         self.metrics.save()
 
 

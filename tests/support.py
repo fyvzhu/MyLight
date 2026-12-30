@@ -19,6 +19,13 @@ def unicorn_baseline_ast(text):
         def visit_If(self, node):
             if isinstance(node.test, ast.Name) and node.test.id == 'distributional':
                 return [self.visit(child) for child in node.orelse]
+            test = node.test
+            if (isinstance(test, ast.Compare) and isinstance(test.left, ast.Name)
+                    and test.left.id == 'advanced_vae' and len(test.ops) == 1
+                    and isinstance(test.ops[0], (ast.Is, ast.IsNot))
+                    and isinstance(test.comparators[0], ast.Constant) and test.comparators[0].value is None):
+                branch = node.body if isinstance(test.ops[0], ast.Is) else node.orelse
+                return [self.visit(child) for child in branch]
             return self.generic_visit(node)
     return Baseline().visit(ast.parse(text))
 

@@ -71,15 +71,28 @@ def batch(model,clipping):
 class AESChecks(unittest.TestCase):
     def test_01_reference_formula_and_state_resume(self):
         path=ROOT.parent/'参考代码/AES改进/AES-main/cleanrl/cleanrl/aes.py'
-        spec=importlib.util.spec_from_file_location('aes_author',path)
-        author=importlib.util.module_from_spec(spec);sys.modules[spec.name]=author;spec.loader.exec_module(author)
         c=DEFAULT_CONFIG
-        expected=author.AESScheduler(author.AESConfig(q=c['q'],beta=c['ema_decay'],kappa=c['kappa'],lambda_min=c['minimum'],lambda_max=c['maximum']))
+        author_scheduler=None
+        if path.is_file():
+            spec=importlib.util.spec_from_file_location('aes_author',path)
+            author=importlib.util.module_from_spec(spec);sys.modules[spec.name]=author;spec.loader.exec_module(author)
+            author_scheduler=author.AESScheduler(author.AESConfig(q=c['q'],beta=c['ema_decay'],kappa=c['kappa'],lambda_min=c['minimum'],lambda_max=c['maximum']))
         actual=AdaptiveEntropy(c)
+        # Independent closed-form EMA weights also work without an external checkout.
+        samples, means = [], []
+        beta = c['ema_decay']
         for value in [1.,4.,.1,9.,0.]:
             td=torch.tensor([[value,-2*value],[value/3,0.]])
             actual.begin_batch(td)
-            for _ in range(6):self.assertEqual(actual.coefficient(torch.tensor(1.)),expected.update(td))
+            for _ in range(6):
+                samples.append(float(torch.quantile(td.abs(), c['q'])))
+                weighted = sum(v * beta**i for i, v in enumerate(reversed(samples[1:])))
+                means.append(samples[0] * beta**(len(samples)-1) + (1-beta) * weighted)
+                expected = c['kappa'] * math.sqrt(sum(means) / len(means))
+                coefficient = actual.coefficient(torch.tensor(1.))
+                self.assertAlmostEqual(coefficient, min(c['maximum'], max(c['minimum'], expected)), places=12)
+                if author_scheduler is not None:
+                    self.assertEqual(coefficient, author_scheduler.update(td))
         restored=AdaptiveEntropy(c);restored.load_state_dict(actual.state_dict())
         for s in (actual,restored):s.begin_batch(torch.ones(3,6)*3)
         for _ in range(6):self.assertEqual(actual.coefficient(torch.tensor(.3)),restored.coefficient(torch.tensor(.3)))

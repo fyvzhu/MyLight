@@ -16,15 +16,12 @@ import sysconfig
 import tempfile
 
 
-def install(sumo, log_dir):
+def _build(sumo, log_dir, wheel_dir):
     sumo = sumo.resolve()
     library = sumo / 'bin/libsumocpp.so'
     for path in [library, sumo / 'src/libsumo/libsumo.i', sumo / 'build/src/config.h']:
         if not path.is_file():
             raise FileNotFoundError(f'Required source-build file missing: {path}')
-    for package in ['traci', 'sumolib']:
-        if importlib.metadata.version(package) != '1.16.0':
-            raise RuntimeError(f'{package}==1.16.0 is required before building libsumo')
     version = subprocess.check_output([str(sumo / 'bin/sumo'), '--version'], text=True)
     if not version.splitlines()[0].endswith('Version 1.16.0'):
         raise RuntimeError(f'Expected SUMO 1.16.0, got {version.splitlines()[0]}')
@@ -65,6 +62,33 @@ def install(sumo, log_dir):
                 subprocess.run(command, cwd=tmp, env=build_env, stdout=log,
                                stderr=subprocess.STDOUT, check=True)
         wheel = next((tmp / 'dist').glob('*.whl'))
+        shutil.copy2(wheel, wheel_dir / wheel.name)
+        return wheel.name, commands
+
+
+def build_wheel(wheel_directory, config_settings=None, metadata_directory=None):
+    """PEP 517 entry point used by uv sync, linked to the local SUMO build."""
+    default = Path(__file__).resolve().parents[2] / 'software/sumo-1.16.0'
+    sumo = Path(os.environ.get('SUMO_HOME') or default)
+    with tempfile.TemporaryDirectory() as logs:
+        try:
+            return _build(sumo, Path(logs), Path(wheel_directory))[0]
+        except subprocess.CalledProcessError:
+            log = Path(logs) / 'build.log'
+            if log.exists():
+                print(log.read_text()[-4000:], file=sys.stderr)
+            raise
+
+
+def install(sumo, log_dir):
+    sumo = sumo.resolve()
+    library = sumo / 'bin/libsumocpp.so'
+    for package in ['traci', 'sumolib']:
+        if importlib.metadata.version(package) != '1.16.0':
+            raise RuntimeError(f'{package}==1.16.0 is required before building libsumo')
+    with tempfile.TemporaryDirectory() as dist:
+        name, commands = _build(sumo, log_dir, Path(dist))
+        wheel = Path(dist) / name
         subprocess.run(['uv', 'pip', 'install', '--python', sys.executable, '--no-deps',
                         str(wheel)], check=True)
     check_env = {**os.environ, 'SUMO_HOME': str(sumo)}

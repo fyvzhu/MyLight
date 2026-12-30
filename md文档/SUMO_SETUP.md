@@ -33,7 +33,11 @@ evaluation:
 每次初始化或启动仿真重新构造。所有探测器、trip、statistic等文件输出保留。
 libsumo在各Ray采样进程中独立运行，每个进程只运行一个SUMO仿真。
 
-## 安装同版本libsumo
+## 在统一环境中安装 libsumo
+
+准备好下文列出的 SUMO 源码和编译产物后，从项目根目录执行 `source ../software/sumo-env.sh`、`uv sync --locked`。uv 使用 `scripts/install_libsumo.py` 作为本地构建后端，绑定当前 SUMO 原生库。可用 `uv run --locked python -c 'import libsumo; print(libsumo.getVersion())'` 验证。移动或重编译 SUMO 后，请更新 `SUMO_HOME` 并执行 `uv sync --locked --reinstall-package libsumo`。
+
+## 手动安装同版本 libsumo（可选）
 
 本项目使用SUMO 1.16.0。运行时会检查实际引擎版本。Python 3.10环境中已
 存在的PyYAML、setuptools、wheel、traci和sumolib不需重新安装。

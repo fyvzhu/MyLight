@@ -8,7 +8,6 @@ import os
 import re
 import xml.etree.ElementTree as ET
 import yaml
-import parameters as settings
 
 PROJECT_ROOT = Path(__file__).resolve().parent
 LEARNING_ALGORITHMS = ('Unicorn', 'HeteroLight')
@@ -18,6 +17,19 @@ RULE_ALGORITHMS = ('FixedTime', 'Greedy', 'MaxPressure')
 def project_path(path):
     path = Path(path).expanduser()
     return path.resolve() if path.is_absolute() else (PROJECT_ROOT / path).resolve()
+
+
+def create_run_dir(stage, algorithm, path=None):
+    """Allocate one unique directory for a new native or baseline run."""
+    if stage not in ('train', 'evaluate'):
+        raise ValueError(f'Unknown stage: {stage}')
+    if path is None:
+        stamp = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y%m%d_%H%M%S_%f')
+        root = PROJECT_ROOT / f'{stage}_outputs' / algorithm / f'{algorithm}_{stamp}'
+    else:
+        root = Path(path).expanduser().resolve()
+    root.mkdir(parents=True, exist_ok=False)
+    return root
 
 
 def _public(cls):
@@ -37,11 +49,7 @@ class RunPaths:
         allowed = LEARNING_ALGORITHMS if stage == 'train' else LEARNING_ALGORITHMS + RULE_ALGORITHMS
         if algorithm not in allowed:
             raise ValueError(f'{algorithm} is not a {stage} algorithm')
-        parent = PROJECT_ROOT / ('train_outputs' if stage == 'train' else 'evaluate_outputs') / algorithm
-        parent.mkdir(parents=True, exist_ok=True)
-        stamp = datetime.now(ZoneInfo('Asia/Shanghai')).strftime('%Y%m%d_%H%M%S_%f')
-        root = parent / f'{algorithm}_{stamp}'
-        root.mkdir(exist_ok=False)
+        root = create_run_dir(stage, algorithm)
         run = cls(root, stage, algorithm)
         children = (run.model, run.tensorboard) if stage == 'train' else (run.data,)
         for child in (*children, run.simulation):
@@ -65,6 +73,7 @@ class RunPaths:
         return self.root / 'simulation'
 
     def save_config(self, checkpoint=None, model_source=None):
+        import parameters as settings
         sumo = _public(settings.SUMO_PARAMS)
         if self.stage == 'evaluate':
             sumo['NET_NAME'] = settings.EVALUATION_PARAMS.NETWORK
@@ -106,6 +115,7 @@ class RunPaths:
 
 def prepare_simulation(source, workspace):
     """Isolate outputs and apply the ild.out switch without removing detectors."""
+    import parameters as settings
     source, workspace = Path(source), Path(workspace)
     if workspace.resolve().is_relative_to(PROJECT_ROOT / 'maps'):
         raise ValueError('Simulation output must be outside the original maps directory')

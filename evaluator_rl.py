@@ -7,7 +7,7 @@ from evaluation_metrics import EvaluationReport
 from model_io import load_weights, evaluation_model, checkpoint_schema
 from parameters import EVALUATION_PARAMS
 from torch.distributions.categorical import Categorical
-from utils import convert_to_tensor, save_as_csv
+from utils import convert_to_tensor, save_evaluation_csv
 
 
 class Evaluator:
@@ -131,10 +131,7 @@ class Evaluator:
         Save the evaluation results (traffic data and trip data)
         @return:
         """
-        traffic_data_path = self.run.data / f'{self.env.net_file_name}_traffic.csv'
-        trip_data_path = self.run.data / f'{self.env.net_file_name}_trip.csv'
-        save_as_csv(file=traffic_data_path, data=self.env.traffic_data)
-        save_as_csv(file=trip_data_path, data=self.env.trip_data)
+        save_evaluation_csv(self.run.data, self.env, f'{self.env.net_file_name}_')
         self.metrics.save()
 
 

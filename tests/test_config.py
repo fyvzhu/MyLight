@@ -75,7 +75,7 @@ class ConfigTests(unittest.TestCase):
 
     def test_invalid_validation_seed_counts_have_no_fallback(self):
         defaults = yaml.safe_load((ROOT/'config.yaml').read_text())['validation']
-        invalid = [dict(defaults, num_seeds=v) for v in (0, -1, True, 1.5, '5', None, 10)]
+        invalid = [dict(defaults, num_seeds=v) for v in (0, -1, True, 1.5, '5', None, len(defaults['seeds']) + 1)]
         invalid.append({k: v for k, v in defaults.items() if k != 'num_seeds'})
         invalid.extend([dict(defaults, num_seeds=2, seeds=[23001, 23001]),
                         dict(defaults, num_seeds=1, seeds=[100000]),
